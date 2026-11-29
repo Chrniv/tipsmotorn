@@ -3,9 +3,9 @@
  "draw": 2629,
  "round": "Europatipset v 48, stänger 2026-11-29 14:59",
  "author": "Claude (schemalagd)",
- "updatedAt": 1795856164276,
+ "updatedAt": 1795942431170,
  "checkedAt": {
-  "d": "2026-11-28T09:56:04+01:00"
+  "d": "2026-11-29T09:53:51+01:00"
  },
  "matches": [
   {
@@ -14,12 +14,12 @@
    "away": "Manchester City",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Saka (lår) och Zubimendi (hamstring) borta till strax före jul. Raya (axel) frågetecken men Arteta säger att besvären lättat. Dowman tillbaka efter avstängning.",
-    "Bortalag: Fullt friskt utom Semenyo (knä).",
+    "Hemmalag: Saka (lår) och Zubimendi (hamstring) borta. Raya (axel) frågetecken men tränar – Arteta: 'de tränar alla'. Saliba tränar igen men väntas börja på bänken.",
+    "Bortalag: Bara Semenyo (knä) borta – Maresca: 'väldigt nära' men inte i tid; 'resten är okej'.",
     "Form/tabell: Arsenal 1:a, sex poäng före City; fem vinster och ett kryss senaste sex i ligan, alla fem hemmamatcher vunna. City har 1 poäng av senaste 12 (tre raka förluster, sedan 1–1 mot Fulham). Båda spelade 1–1/2–2 i CL i veckan."
    ],
    "lineup": "",
-   "take": "Arsenal favoriter med stark hemmaform mot ett City i formsvacka, men skadorna på Saka/Zubimendi är kända och prissatta. Strecket överspelar 1 (54 mot 49) och X (29 mot 25) medan 2:an är understreckad (17 mot 26).",
+   "take": "Inget nytt sedan i går utöver att Raya tränar. Odds ger ca 49/26/25; folket har 56/26/18 – ettan överstreckad, tvåan understreckad.",
    "suggest": [
     0,
     0,
@@ -33,6 +33,18 @@
     {
      "title": "Sports Mole (PL-skadelista omg 12), 27 nov 2026",
      "url": "https://www.sportsmole.co.uk/football/man-utd/injury-news/feature/premier-league-team-news-injuries-suspensions-and-doubts-for-gameweek-12_610012.html"
+    },
+    {
+     "title": "Sports Mole, 2026-11-28",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/arsenal-vs-man-city-injury-suspension-list-predicted-xis_610006.html"
+    },
+    {
+     "title": "The False 9, 2026-11-28",
+     "url": "https://thefalse9.com/2026/11/arsenal-vs-man-city-predicted-lineup-team-news-29-november.html"
+    },
+    {
+     "title": "Last Word on Sports, 2026-11-29",
+     "url": "https://lastwordonsports.com/football/2026/11/29/arsenal-vs-manchester-city-predicted-lineups/"
     }
    ]
   },
@@ -275,11 +287,11 @@
    "impact": "medium",
    "notes": [
     "Hemmalag: Elis Jäger och Ismet Lushaku klara för säsongen; Herman Magnusson osäker efter smäll mot GAIS. VSK 6:a (45 p) och har inget avgörande att spela för.",
-    "Bortalag: Hammarby 61 p, samma som Sirius men +15 bättre målskillnad – seger ger första SM-guldet på 25 år. Skyttekungen Paulos Abraham (krampkänning) tränade vid sidan torsdag; Boudri skadad.",
+    "Bortalag: Hammarby 61 p, samma som Sirius men +15 bättre målskillnad – seger ger första SM-guldet på 25 år. Rydström om Paulos Abraham (kramp): 'good to go', planen var full träning lördag. Noah Persson och Viktor Lind har lätta fotbesvär men tränar.",
     "Form/tabell: Omgång 30 av 30, alla matcher 15:00. Hammarby vann 3-1 mot IFK Göteborg i senaste."
    ],
    "lineup": "",
-   "take": "Maximal motivation för Hammarby mot ett VSK utan något att spela för; Abrahams status är enda frågetecknet. Streck 79 % mot 74 % odds – lätt överstreckad men rimlig spik.",
+   "take": "Abraham väntas spela, så ingen ny information. Odds ger ca 9/16/76; folket har 7/12/81 – tvåan något överstreckad.",
    "suggest": [
     0,
     0,
@@ -305,6 +317,10 @@
     {
      "title": "TVmatchen, 23 nov 2026",
      "url": "https://www.tvmatchen.nu/sport/fotboll/allsvenskan-resultat-23-november-2026/"
+    },
+    {
+     "title": "Bollsvenskan, 2026-11-26",
+     "url": "https://bollsvenskan.se/rydstrom-om-abraham-han-ar-good-to-go-tranar-lordag-ingen-oro-infor-vsk/"
     }
    ]
   },
@@ -383,11 +399,11 @@
    "impact": "high",
    "notes": [
     "Hemmalag: Degerfors sist (21 p) – måste vinna och samtidigt hoppas att Halmstad inte vinner mot Mjällby för att nå kval; annars direkt nedflyttning. Kaptenen Daniel Sundgren och Yiriyon Gideon avstängda; Pikkarainen och Hedén Lindskog skadade. Kazper Karlsson och Sebastian Ohlsson tillbaka från sjukdom.",
-    "Bortalag: Örgryte 14:e (23 p, kvalplats) – förlust betyder direkt nedflyttning, oavgjort ger kval om Halmstad inte vinner. Michael Parker skadade knät på fredagsträningen men är inte uträknad; Styffe tillbaka, Abukar långtidsskadad. Vann 3-2 mot Kalmar senast.",
-    "Form/tabell: Ren ödesmatch i botten, båda lagen behöver resultat."
+    "Bortalag: Örgryte 14:e (23 p, kvalplats) – förlust betyder direkt nedflyttning. Michael Parker osäker efter knäskada på fredagsträningen (startar i Hurbras förväntade elva); Styffe tillbaka; Abukar långtidsskadad. Vann 3-2 mot Kalmar senast.",
+    "Form/tabell: Degerfors utan vinst på nio ligamatcher, fyra raka hemmaförluster, 1 p senaste sex. Örgryte 8 p senaste sex men bara 7 bortapoäng. Halmstads resultat mot Mjällby avgör kval/nedflyttning."
    ],
    "lineup": "",
-   "take": "Degerfors har avstängningar och måste vinna, Örgryte kan i vissa lägen nöja sig med kryss. Strecket överskattar 2:an (34 % mot 25 %) och underskattar X (22 % mot 27 %).",
+   "take": "Parker är det enda oklara. Odds ger ca 48/26/26; folket har 44/24/32 – tvåan överstreckad, ettan något understreckad.",
    "suggest": [
     0,
     0,
@@ -409,6 +425,14 @@
     {
      "title": "HurBra, 26 nov 2026",
      "url": "https://hurbra.se/allsvenskan-29-november-2026/"
+    },
+    {
+     "title": "TVmatchen, 2026-11-29",
+     "url": "https://www.tvmatchen.nu/sport/fotboll/degerfors-orgryte-tv-stream-odds-2026/"
+    },
+    {
+     "title": "Hurbra, 2026-11-27",
+     "url": "https://hurbra.se/degerfors-orgryte-tv-29-november-2026/"
     }
    ]
   }
