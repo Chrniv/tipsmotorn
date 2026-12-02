@@ -3,9 +3,9 @@
  "draw": 2630,
  "round": "Europatipset v 49, stänger 2026-12-02 20:29",
  "author": "Claude (schemalagd)",
- "updatedAt": 1796115474116,
+ "updatedAt": 1796201460866,
  "checkedAt": {
-  "d": "2026-12-01T09:57:54+01:00"
+  "d": "2026-12-02T09:51:00+01:00"
  },
  "matches": [
   {
@@ -14,18 +14,26 @@
    "away": "Arsenal",
    "impact": "high",
    "notes": [
-    "Hemmalag: Igor Thiago avstängd (sista av tre). Callum Wilson (fot) och Yarmoliuk (smäll) osäkra. Collins, Hickey, Henry, Milambo borta.",
-    "Bortalag: Saka (lår) och Zubimendi (hamstring) borta. Rice osäker (lårkaka) – Arteta: 'en fråga om dagar', men uppgifterna går isär. Raya (axel) möjligt frågetecken. Arteta avstängd från sidlinjen.",
+    "Hemmalag: Igor Thiago avstängd (sista av tre). Callum Wilson (fot) skadad enligt Andrews, Yarmoliuk (smäll) osäker. Collins, Hickey, Henry, Furo borta.",
+    "Bortalag: Saka (lår) och Zubimendi (hamstring) borta. Rice tillbaka i träning efter lårkaka – Arteta: 'bättre' men 'inte säker'; Lewis-Skelly in om han saknas. Arteta avstängd från sidlinjen.",
     "Form/tabell: Arsenal 1:a (29 p) men tre raka oavgjorda i alla tävlingar, senast 2–2 mot City. Brentford 6:a efter två raka 4–0 (Everton, Man Utd borta), 4 av 6 hemmasegrar."
    ],
    "lineup": "",
-   "take": "Odds ca 22/26/52, folket 19/26/55 – tvåan något överstreckad. Avbräcken på båda sidor (Thiago resp. Saka/Zubimendi) är kända; Rice-beskedet kommer sent.",
+   "take": "Odds ca 22/26/52, folket 19/26/55 – tvåan något överstreckad. Avbräcken är kända; Rice-beskedet kommer först med elvan.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Flashscore, 2026-12-01",
+     "url": "https://www.flashscoreusa.com/news/who-s-missing-rice-remains-doubtful-for-arsenal-s-tricky-visit-to-brentford/ELRiINV6/"
+    },
+    {
+     "title": "Premier League News Now, 2026-12-02",
+     "url": "https://premierleaguenewsnow.com/2026/12/02/declan-rice-injury-update-arsenal-brentford/"
+    },
     {
      "title": "The False 9, 2026-12-01",
      "url": "https://thefalse9.com/2026/12/brentford-vs-arsenal-predicted-lineup-team-news-2-december.html"
@@ -50,7 +58,7 @@
    "away": "Leeds",
    "impact": "low",
    "notes": [
-    "Hemmalag: Semenyo (knä) tränar men startar troligen inte. Cherki väntas tillbaka i truppen efter att ha petats mot Arsenal. Nunes-status oklar.",
+    "Hemmalag: Semenyo (knä) borta. Cherki tillbaka i truppen – Maresca: petningen mot Arsenal gällde träningsinsatsen, han tränade bra igen. Några spelare trötta efter 2–2 mot Arsenal.",
     "Bortalag: Bogle avstängd (5 gula). Mateo Joseph borta (knä). Rodon tillbaka.",
     "Form/tabell: City 2:a (23 p) men fem raka ligamatcher utan seger (senast 2–2 mot Arsenal). Leeds 7:a (20 p), tre raka segrar (bl.a. 4–1 mot Chelsea, 3–0 mot Coventry), ligans bästa försvar."
    ],
@@ -62,6 +70,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 2026-12-01",
+     "url": "https://www.sportsmole.co.uk/football/man-city/news/its-not-tennis-maresca-confirms-cherki-stance-before-leeds-battle_610266.html"
+    },
     {
      "title": "The Hard Tackle, 2026-12-01",
      "url": "https://thehardtackle.com/round-up/2026/12/01/manchester-city-vs-leeds-united-preview-prediction-probable-lineups-tactics-team-news-key-stats"
@@ -82,8 +94,8 @@
    "away": "Sunderland",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Gravenberch (häl) osäker, Gakpo (vad) inte återställd. Ekitike, Bradley, Leoni långtidsskadade. Araujo väntas starta som högerback.",
-    "Bortalag: Meunier avstängd (rött mot Tottenham). Le Fée (knä) väntas missa. Xhaka, Diarra, Ballard, Mundle, Brobbey borta. Derby mot Newcastle på söndag – rotation möjlig.",
+    "Hemmalag: Gravenberch (häl) osäker men kan återkomma. Gakpo (vad), Ekitike, Bradley, Leoni, Nallo borta.",
+    "Bortalag: Meunier avstängd. Le Fée, Xhaka, Diarra, Ballard, Mundle, Brobbey borta; Alderete osäker (sjuk). Derby mot Newcastle på söndag.",
     "Form/tabell: Liverpool 4:a, 1–1 mot Everton senast, bara 2V-2O-2F hemma. Sunderland 18:e (9 p), 0–2 mot Tottenham, ligans färsta mål."
    ],
    "lineup": "",
@@ -94,6 +106,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "Flashscore, 2026-12-01",
+     "url": "https://www.flashscoreusa.com/news/who-s-missing-rice-remains-doubtful-for-arsenal-s-tricky-visit-to-brentford/ELRiINV6/"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html"
@@ -114,8 +130,8 @@
    "away": "Manchester United",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Joelinton och Jaouen borta. Steur (sjuk) och Fernandez-Pardo osäkra. Derby mot Sunderland på söndag.",
-    "Bortalag: Maguire avstängd (5 gula), De Ligt in. Mazraoui (sjuk) osäker – kunde inte träna måndag. Sesko, Ugarte, Baleba, Rashford borta. Shaw tillbaka.",
+    "Hemmalag: Fernandez-Pardo (häl) borta, Joelinton och Jaouen borta. Steur tillbaka i träning efter sjukdom (beslut i sista stund). Livramento och Elanga tillgängliga.",
+    "Bortalag: Maguire avstängd, De Ligt in. Mazraoui (sjuk) och Rashford (höft) osäkra. Sesko, Ugarte, Baleba borta.",
     "Form/tabell: Newcastle 12:e (16 p), obesegrade i tre, 1–0 borta mot Brighton; bara en hemmaseger på sex. Man Utd 19:e (8 p), tio raka utan seger, 0–4 mot Liverpool och Brentford, seglösa borta."
    ],
    "lineup": "",
@@ -126,6 +142,14 @@
     0
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 2026-12-01",
+     "url": "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-man-utd-injury-suspension-list-predicted-xis_610178.html"
+    },
+    {
+     "title": "The False 9, 2026-12-02",
+     "url": "https://thefalse9.com/2026/12/newcastle-news-today-2-december-2026.html"
+    },
     {
      "title": "The False 9, 2026-12-01",
      "url": "https://thefalse9.com/2026/11/newcastle-vs-man-utd-predicted-lineup-team-news-2-december.html"
@@ -146,8 +170,8 @@
    "away": "Crystal Palace",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Reece James, João Pedro, Lacroix (får ej spela mot gamla klubben) och Hato borta. Gittens osäker. Colwill tillbaka i elvan, Emegha väntas starta. Press på Alonso.",
-    "Bortalag: Thomas Frank ny tränare. Sarr och Riad borta, Disasi ej spelberättigad. Tomiyasu troligen inte redo. Mateta och Pino tillbaka från avstängning.",
+    "Hemmalag: Reece James, João Pedro (hamstring, Alonso bekräftat), Hato borta; Disasi får ej spela mot moderklubben. Gittens tillbaka i träning men osäker. Press på Alonso.",
+    "Bortalag: Thomas Frank ny tränare. Sarr, Riad, Lacroix och Tomiyasu borta. Mateta och Pino tillbaka från avstängning.",
     "Form/tabell: Chelsea 11:a (16 p), tre raka ligaförluster (senast 2–3 mot Forest). Palace i nedflyttningszonen, sex raka ligaförluster (2–3 mot Hull), sämsta försvaret."
    ],
    "lineup": "",
@@ -158,6 +182,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "LiveScore, ca 2026-12-01",
+     "url": "https://www.livescore.com/en/news/football/premier-league/chelsea-vs-crystal-palace-injury-news-as-8-sidelined-and-1-doubt-the-pride-of-london/"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/chelsea/relegation-battle/preview/chelsea-vs-crystal-palace-prediction-team-news-lineups_610183.html"
@@ -182,18 +210,22 @@
    "away": "Everton",
    "impact": "low",
    "notes": [
-    "Hemmalag: Onana (knä, länge) och Ruggeri borta. Wan-Bissaka osäker (missade Ipswich). Cash tillbaka.",
-    "Bortalag: Tarkowski avstängd (match 2 av 3). Norgaard-status oklar. Barry enda seniora anfallaren.",
+    "Hemmalag: Onana (knä) och Ruggeri borta (Ruggeri tillbaka i träning). Cash tillbaka.",
+    "Bortalag: Tarkowski avstängd. Norgaard borta – ska till specialist för hälsenan. Branthwaite väntas starta. Barry enda seniora anfallaren.",
     "Form/tabell: Villa 13:e (15 p), fyra raka oavgjorda i ligan, sju utan seger i alla tävlingar (2–2 mot Ipswich). Everton 10:e (17 p), 1–1 mot Liverpool; en bortaseger på sex."
    ],
    "lineup": "",
-   "take": "Inget nytt som inte är prisat. Odds ca 49/26/25, folket 49/31/20 – krysset något överstreckat.",
+   "take": "Evertons mittfält försvagat utan Norgaard, men nyheten kom i går. Odds ca 49/26/25, folket 49/31/20 – krysset något överstreckat.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Yahoo Sports, 2026-12-01",
+     "url": "https://sports.yahoo.com/soccer/articles/everton-predicted-xi-vs-aston-144818711.html"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-everton-prediction-team-news-lineups_610181.html"
@@ -215,17 +247,25 @@
    "impact": "high",
    "notes": [
     "Hemmalag: Kluivert avstängd (rött mot Fulham). Juanlu, Tóth, Araujo borta; Gannon-Doak sjuk.",
-    "Bortalag: Boscagli avstängd. Vušković och Wieffer (fotleder) osäkra – Hürzeler: 'fotleden var full av blod'. Dunk (höft) mindre problem. Mitoma, Ferguson, O'Riley m.fl. borta. Mittlåset kan bli helt nytt.",
+    "Bortalag: Boscagli avstängd och Dunk (höft) vilas – klubben: 'mindre problem, tas ingen risk'. Vušković och Wieffer (fotleder) osäkra, överraskning om någon startar. Struijk precis tillbaka efter sju veckor, Svoboda enda helt friska mittbacken. Hadjam, Mitoma, Ferguson, O'Riley borta.",
     "Form/tabell: Bournemouth 5:a (21 p), elva raka segrar i alla tävlingar. Brighton 3:a (22 p), två raka ligaförluster utan mål (0–1 mot Newcastle)."
    ],
    "lineup": "",
-   "take": "Brightons backlinje kan vara kraftigt decimerad. Odds ca 44/26/31, folket 46/25/29 – i linje med oddsen.",
+   "take": "Brighton kan sakna hela ordinarie mittlåset – Dunk-beskedet kom sent. Odds ca 44/26/31, folket 46/25/29; liten justering mot ettan.",
    "suggest": [
+    1,
     0,
-    0,
-    0
+    -1
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 2026-12-01",
+     "url": "https://www.sportsmole.co.uk/football/bournemouth/injury-news/team-news/bournemouth-vs-brighton-injury-suspension-list-predicted-xis_610180.html"
+    },
+    {
+     "title": "We Are Brighton, 2026-12-01",
+     "url": "https://www.wearebrighton.com/matchday/dunk-out-with-injury-but-hope-for-vuskovic-and-wieffer-bournemouth-v-brighton-team-news/"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-brighton-prediction-team-news-lineups_610179.html"
@@ -250,8 +290,8 @@
    "away": "Nottingham",
    "impact": "low",
    "notes": [
-    "Hemmalag: Kapten Coyle (lår) osäker – Jakirović hoppas på onsdag. Hughes och Ansah osäkra. Iroegbunam, Targett, Morita, Matazo, Gelhardt borta. Vaz petad mot Palace.",
-    "Bortalag: Inga nya skador. Bara Savona och Domínguez borta. Två extra vilodagar jämfört med Hull.",
+    "Hemmalag: Kapten Coyle (lår) vilades mot Palace som försiktighet och kan återkomma (ej bekräftat). Iroegbunam, Morita, Targett, Gelhardt borta. McBurnie har gjort mål i fem raka.",
+    "Bortalag: Glasner: inga nya skador. Savona och Domínguez borta.",
     "Form/tabell: Hull 9:e (17 p), två raka segrar (3–2 borta mot Palace), obesegrade i sex hemmamatcher. Forest 14:e (12 p), slog Chelsea 3–2 men har bara en bortaseger."
    ],
    "lineup": "",
@@ -262,6 +302,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "The False 9, 2026-12-02",
+     "url": "https://thefalse9.com/2026/12/hull-city-news-today-2-december-2026.html"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-nottm-forest-prediction-team-news-lineups_610184.html"
@@ -286,8 +330,8 @@
    "away": "Atlético Madrid",
    "impact": "medium",
    "notes": [
-    "Hemmalag: De Jong (vad, ca 5 v), Bardghji, Espart borta; Fermín avstängd (överklagan inväntar besked). Bernal troligen borta. Balde tränade fullt och är tillgänglig.",
-    "Bortalag: Pubill avstängd, Sørloth och Lookman skadade. Cristian Romero stort frågetecken (borta ~1,5 mån), annars Le Normand. Barrios tränade separat men väntas starta.",
+    "Hemmalag: Fermín avstängd – disciplinkommittén stod fast vid två matcher. De Jong, Bardghji, Espart borta. Balde (lätt stukning) och Christensen tränar men listas som osäkra.",
+    "Bortalag: Pubill avstängd, Cuti Romero borta (Simeone bekräftat), Sørloth och Lookman skadade. Le Normand bredvid Hancko. Barrios tränade med gruppen och väntas starta.",
     "Form/tabell: Barça 1:a (39 p), sex raka segrar, 5–1 mot Deportivo. Atlético 2:a (34 p), tre raka segrar, ligans bästa försvar. Titelmatch."
    ],
    "lineup": "",
@@ -298,6 +342,18 @@
     0
    ],
    "sources": [
+    {
+     "title": "OKDiario, 2026-12-02",
+     "url": "https://okdiario.com/deportes/alineacion-del-atletico-contra-barcelona-simeone-solo-hara-cambio-del-equipo-que-perdio-metropolitano-21320951"
+    },
+    {
+     "title": "El Gol Digital, 2026-12-01",
+     "url": "https://www.elgoldigital.com/futbol/atletico-de-madrid/cuti-romero-le-normand-barcelona/"
+    },
+    {
+     "title": "SI (es), 2026-12-02",
+     "url": "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-barcelona-y-el-atletico-de-madrid-2-12-2026"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-atletico-prediction-team-news-lineups_610194.html"
@@ -318,7 +374,7 @@
    "away": "Cremonese",
    "impact": "low",
    "notes": [
-    "Hemmalag: Kean och Jesús Rodríguez borta; Kambwala, Milla, Valle osäkra. Rotation väntas – Paz och Douvikas kan vila (Sports Mole), men Tuttosport tror Douvikas startar.",
+    "Hemmalag: Kean och Jesús Rodríguez borta. Fabregas förbereder rotation – Diretta tippar bl.a. Sanchez, Lahdo, Liberali, Baturina, Diao.",
     "Bortalag: Cremonese (Serie B) saknar Gerli, Vogliacco, Elia. Bonazzoli tillbaka och avgjorde mot Sampdoria.",
     "Form/tabell: Como i toppen av Serie A, 3–0 mot Juventus. Cremonese ojämnt i Serie B (6 förluster på 14)."
    ],
@@ -330,6 +386,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "Diretta.it, 2026-12-01",
+     "url": "https://www.diretta.it/news/coppa-italia-le-probabili-formazioni-di-como-cremonese-fabregas-prepara-il-turnover/nRqgoxp3/"
+    },
     {
      "title": "Sports Mole, 2026-11-30",
      "url": "https://www.sportsmole.co.uk/football/como/coppa-italia/preview/como-vs-cremonese-prediction-team-news-lineups_610226.html"
@@ -351,17 +411,25 @@
    "impact": "low",
    "notes": [
     "Hemmalag: Can Uzun frisk igen (Hütter: 'fit und einsatzbereit'). Koch inte avstängd (rött drogs tillbaka). Inga andra frånvaron.",
-    "Bortalag: Karetsas (fot) osäker efter Leverkusen-matchen, MR-besked ej publicerat. Kovac brukar köra Kobel även i cupen.",
+    "Bortalag: Karetsas (ledband i fotleden) och Sabitzer (vad) borta enligt Kovac. Kovac tillbaka mot gamla klubben.",
     "Form/tabell: Frankfurt 7:a, 2–2 i Stuttgart. BVB leder Bundesliga men förlorade 1–2 mot Leverkusen och har sex raka utan seger. BVB slog ut Frankfurt på straffar förra året."
    ],
    "lineup": "",
-   "take": "Odds ca 28/24/49, folket 20/26/54 – tvåan överstreckad trots BVB:s formsvacka; ettan understreckad.",
+   "take": "BVB utan två mittfältare och i formsvacka. Odds ca 28/24/49, folket 20/26/54 – tvåan överstreckad; ettan understreckad.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "LigaInsider, 2026-12-01",
+     "url": "https://www.ligainsider.de/konstantinos-karetsas_38406/karetsas-verpasst-pokalspiel-ndash-derby-einsatz-offen-421453/"
+    },
+    {
+     "title": "Sport1, 2026-12-01",
+     "url": "https://www.sport1.de/news/fussball/dfb-pokal/2026/12/kovac-zurueck-in-frankfurt-karetsas-faellt-aus"
+    },
     {
      "title": "Sportschau/hr, 2026-12-01",
      "url": "https://www.sportschau.de/regional/hr/hr-dfb-pokal-gegen-dortmund-eintracht-frankfurt-heiss-auf-fight-gegen-bvb-100.html"
@@ -386,8 +454,8 @@
    "away": "Augsburg",
    "impact": "low",
    "notes": [
-    "Hemmalag: Mittbacken Mets borta (ansiktsfraktur), Karademir väntas ersätta.",
-    "Bortalag: Banks, Matsima, Massengo, Gouweleeuw, Mounié borta. Brackelmann tillbaka. Köln väntar i ligan på lördag – viss rotation möjlig.",
+    "Hemmalag: Mets (ansiktsfraktur) och Drakas borta, Karademir in i mittförsvaret.",
+    "Bortalag: Banks, Matsima, Massengo, Mounié, Breithaupt borta. Brackelmann tillbaka. Tre matcher på sex dagar – rotation möjlig.",
     "Form/tabell: Bochum (2. Bundesliga) 4 vinster på 5, 2–0 mot Darmstadt, slog ut Augsburg i cupen 2025. Augsburg vann 4–0 i Hoffenheim."
    ],
    "lineup": "",
@@ -398,6 +466,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "kicker",
+     "url": "https://www.kicker.de/bochum-gegen-augsburg-2026-dfb-pokal-5275755/aufstellung"
+    },
     {
      "title": "Sports Mole, 2026-12-01",
      "url": "https://www.sportsmole.co.uk/football/vfl-bochum/dfb-pokal/preview/vfl-bochum-vs-augsburg-prediction-team-news-lineups_610249.html"
