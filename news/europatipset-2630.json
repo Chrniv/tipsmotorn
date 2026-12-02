@@ -3,9 +3,10 @@
  "draw": 2630,
  "round": "Europatipset v 49, stänger 2026-12-02 20:29",
  "author": "Claude (schemalagd)",
- "updatedAt": 1796201460866,
+ "updatedAt": 1796238561464,
  "checkedAt": {
-  "d": "2026-12-02T09:51:00+01:00"
+  "d": "2026-12-02T09:51:00+01:00",
+  "l": "2026-12-02T20:09:21+01:00"
  },
  "matches": [
   {
@@ -18,7 +19,7 @@
     "Bortalag: Saka (lår) och Zubimendi (hamstring) borta. Rice tillbaka i träning efter lårkaka – Arteta: 'bättre' men 'inte säker'; Lewis-Skelly in om han saknas. Arteta avstängd från sidlinjen.",
     "Form/tabell: Arsenal 1:a (29 p) men tre raka oavgjorda i alla tävlingar, senast 2–2 mot City. Brentford 6:a efter två raka 4–0 (Everton, Man Utd borta), 4 av 6 hemmasegrar."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Odds ca 22/26/52, folket 19/26/55 – tvåan något överstreckad. Avbräcken är kända; Rice-beskedet kommer först med elvan.",
    "suggest": [
     0,
@@ -62,7 +63,7 @@
     "Bortalag: Bogle avstängd (5 gula). Mateo Joseph borta (knä). Rodon tillbaka.",
     "Form/tabell: City 2:a (23 p) men fem raka ligamatcher utan seger (senast 2–2 mot Arsenal). Leeds 7:a (20 p), tre raka segrar (bl.a. 4–1 mot Chelsea, 3–0 mot Coventry), ligans bästa försvar."
    ],
-   "lineup": "",
+   "lineup": "City oförändrad elva (Haaland, Doku, Ndiaye, Fernández); Cherki och Semenyo (tillbaka efter knäskada) på bänken. Leeds 3-4-2-1 med Rodon in för avstängde Bogle; Gudmundsson utanför truppen, Bard vänsterwingback.",
    "take": "Odds ca 60/22/18, folket 66/21/13 – ettan överstreckad trots Citys svaga form och Leeds fina; tvåan understreckad.",
    "suggest": [
     0,
@@ -70,6 +71,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 2026-12-02",
+     "url": "https://www.sportsmole.co.uk/football/man-city/news/man-city-leeds-confirmed-lineups-cherki-semenyo-decisions-made-by-maresca_610358.html"
+    },
     {
      "title": "Sports Mole, 2026-12-01",
      "url": "https://www.sportsmole.co.uk/football/man-city/news/its-not-tennis-maresca-confirms-cherki-stance-before-leeds-battle_610266.html"
@@ -98,14 +103,18 @@
     "Bortalag: Meunier avstängd. Le Fée, Xhaka, Diarra, Ballard, Mundle, Brobbey borta; Alderete osäker (sjuk). Derby mot Newcastle på söndag.",
     "Form/tabell: Liverpool 4:a, 1–1 mot Everton senast, bara 2V-2O-2F hemma. Sunderland 18:e (9 p), 0–2 mot Tottenham, ligans färsta mål."
    ],
-   "lineup": "",
-   "take": "Sunderland mycket decimerat. Odds ca 73/17/10, folket 88/9/3 – ettan kraftigt överstreckad; krysset understreckat.",
+   "lineup": "Liverpool roterar fyra: Tsimikas, Muñoz, Araújo och unge Nyoni in; Mac Allister, Kerkez, Frimpong och Barcola på bänken. Ngumoha startar, Isak och Wirtz med. Gravenberch ej i truppen.",
+   "take": "Ganska roterad Liverpool-elva mot decimerat Sunderland. Odds ca 73/17/10, folket 88/9/3 – ettan kraftigt överstreckad; rotationen ger liten flytt mot kryss.",
    "suggest": [
-    0,
-    0,
+    -2,
+    2,
     0
    ],
    "sources": [
+    {
+     "title": "LFC Globe, 2026-12-02",
+     "url": "https://lfcglobe.co.uk/liverpool-vs-sunderland-starting-xi-2-december-2026/"
+    },
     {
      "title": "Flashscore, 2026-12-01",
      "url": "https://www.flashscoreusa.com/news/who-s-missing-rice-remains-doubtful-for-arsenal-s-tricky-visit-to-brentford/ELRiINV6/"
@@ -134,7 +143,7 @@
     "Bortalag: Maguire avstängd, De Ligt in. Mazraoui (sjuk) och Rashford (höft) osäkra. Sesko, Ugarte, Baleba borta.",
     "Form/tabell: Newcastle 12:e (16 p), obesegrade i tre, 1–0 borta mot Brighton; bara en hemmaseger på sex. Man Utd 19:e (8 p), tio raka utan seger, 0–4 mot Liverpool och Brentford, seglösa borta."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Odds ca 41/25/34, folket 51/24/25 – ettan överstreckad, tvåan understreckad. Uniteds försvarskris är känd sedan helgen.",
    "suggest": [
     0,
@@ -174,14 +183,18 @@
     "Bortalag: Thomas Frank ny tränare. Sarr, Riad, Lacroix och Tomiyasu borta. Mateta och Pino tillbaka från avstängning.",
     "Form/tabell: Chelsea 11:a (16 p), tre raka ligaförluster (senast 2–3 mot Forest). Palace i nedflyttningszonen, sex raka ligaförluster (2–3 mot Hull), sämsta försvaret."
    ],
-   "lineup": "",
-   "take": "Mateta tillbaka stärker Palace. Odds ca 61/21/19, folket 75/16/9 – ettan klart överstreckad trots Chelseas tre raka förluster.",
+   "lineup": "Chelsea: Fofana petad till bänken, Caicedo mittback bredvid Colwill, Emegha på topp före Welbeck, Palmer startar. Palace: fyra byten – Mateta och Pino tillbaka, Disasi ute, Khalaili och Canvot in.",
+   "take": "Experimentell Chelsea-backlinje (Caicedo mittback) mot Palace med Mateta tillbaka. Odds ca 61/21/19, folket 75/16/9 – ettan klart överstreckad; elvorna ändrar inte bilden nog för justering.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 2026-12-02",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-crystal-palace-starting-lineups-confirmed-fofana-decision-made-amid-alonso-sack-talk_610357.html"
+    },
     {
      "title": "LiveScore, ca 2026-12-01",
      "url": "https://www.livescore.com/en/news/football/premier-league/chelsea-vs-crystal-palace-injury-news-as-8-sidelined-and-1-doubt-the-pride-of-london/"
@@ -214,7 +227,7 @@
     "Bortalag: Tarkowski avstängd. Norgaard borta – ska till specialist för hälsenan. Branthwaite väntas starta. Barry enda seniora anfallaren.",
     "Form/tabell: Villa 13:e (15 p), fyra raka oavgjorda i ligan, sju utan seger i alla tävlingar (2–2 mot Ipswich). Everton 10:e (17 p), 1–1 mot Liverpool; en bortaseger på sex."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Evertons mittfält försvagat utan Norgaard, men nyheten kom i går. Odds ca 49/26/25, folket 49/31/20 – krysset något överstreckat.",
    "suggest": [
     0,
@@ -250,7 +263,7 @@
     "Bortalag: Boscagli avstängd och Dunk (höft) vilas – klubben: 'mindre problem, tas ingen risk'. Vušković och Wieffer (fotleder) osäkra, överraskning om någon startar. Struijk precis tillbaka efter sju veckor, Svoboda enda helt friska mittbacken. Hadjam, Mitoma, Ferguson, O'Riley borta.",
     "Form/tabell: Bournemouth 5:a (21 p), elva raka segrar i alla tävlingar. Brighton 3:a (22 p), två raka ligaförluster utan mål (0–1 mot Newcastle)."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Brighton kan sakna hela ordinarie mittlåset – Dunk-beskedet kom sent. Odds ca 44/26/31, folket 46/25/29; liten justering mot ettan.",
    "suggest": [
     1,
@@ -294,14 +307,18 @@
     "Bortalag: Glasner: inga nya skador. Savona och Domínguez borta.",
     "Form/tabell: Hull 9:e (17 p), två raka segrar (3–2 borta mot Palace), obesegrade i sex hemmamatcher. Forest 14:e (12 p), slog Chelsea 3–2 men har bara en bortaseger."
    ],
-   "lineup": "",
-   "take": "Odds ca 23/26/50, folket 37/29/34 – ettan kraftigt överstreckad och tvåan understreckad, trots att Forest har nästan full trupp.",
+   "lineup": "Hull: Coyle tillbaka från start, McBurnie på topp. Forest: Gibbs-White och Delap startar; Milenkovic saknas helt i truppen (okänd orsak), Diomande in.",
+   "take": "Coyle tillbaka för Hull, Milenkovic oväntat borta för Forest. Odds ca 23/26/50, folket 37/29/34 – ettan kraftigt överstreckad; liten flytt från tvåan.",
    "suggest": [
+    1,
     0,
-    0,
-    0
+    -1
    ],
    "sources": [
+    {
+     "title": "Dave.sport, 2026-12-02",
+     "url": "https://dave.sport/news/hull-vs-nottingham-forest-line-ups-december-2026/"
+    },
     {
      "title": "The False 9, 2026-12-02",
      "url": "https://thefalse9.com/2026/12/hull-city-news-today-2-december-2026.html"
@@ -334,7 +351,7 @@
     "Bortalag: Pubill avstängd, Cuti Romero borta (Simeone bekräftat), Sørloth och Lookman skadade. Le Normand bredvid Hancko. Barrios tränade med gruppen och väntas starta.",
     "Form/tabell: Barça 1:a (39 p), sex raka segrar, 5–1 mot Deportivo. Atlético 2:a (34 p), tre raka segrar, ligans bästa försvar. Titelmatch."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Avbräcken väger ungefär jämnt. Odds ca 69/16/14, folket 71/17/12 – i linje med oddsen.",
    "suggest": [
     0,
@@ -378,7 +395,7 @@
     "Bortalag: Cremonese (Serie B) saknar Gerli, Vogliacco, Elia. Bonazzoli tillbaka och avgjorde mot Sampdoria.",
     "Form/tabell: Como i toppen av Serie A, 3–0 mot Juventus. Cremonese ojämnt i Serie B (6 förluster på 14)."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Stor nivåskillnad men cuprotation. Odds ca 80/14/6, folket 89/7/4 – ettan överstreckad, krysset understreckat.",
    "suggest": [
     0,
@@ -414,7 +431,7 @@
     "Bortalag: Karetsas (ledband i fotleden) och Sabitzer (vad) borta enligt Kovac. Kovac tillbaka mot gamla klubben.",
     "Form/tabell: Frankfurt 7:a, 2–2 i Stuttgart. BVB leder Bundesliga men förlorade 1–2 mot Leverkusen och har sex raka utan seger. BVB slog ut Frankfurt på straffar förra året."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "BVB utan två mittfältare och i formsvacka. Odds ca 28/24/49, folket 20/26/54 – tvåan överstreckad; ettan understreckad.",
    "suggest": [
     0,
@@ -458,7 +475,7 @@
     "Bortalag: Banks, Matsima, Massengo, Mounié, Breithaupt borta. Brackelmann tillbaka. Tre matcher på sex dagar – rotation möjlig.",
     "Form/tabell: Bochum (2. Bundesliga) 4 vinster på 5, 2–0 mot Darmstadt, slog ut Augsburg i cupen 2025. Augsburg vann 4–0 i Hoffenheim."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Odds ca 32/25/43, folket 30/25/45 – i linje med oddsen.",
    "suggest": [
     0,
@@ -498,7 +515,7 @@
     "Bortalag: Dijksteel (hamstring) borta. Tränaren McLeish under press efter 0 poäng i november.",
     "Form/tabell: St Johnstone 5:a, vann 7–2 i Dundee Utd. St Mirren 11:e, fyra raka förluster (1–4 mot Kilmarnock), ingen seger sedan 24/10."
    ],
-   "lineup": "",
+   "lineup": "Startelvorna inte släppta vid kontrollen.",
    "take": "Odds ca 46/26/28, folket 61/24/15 – ettan klart överstreckad, tvåan understreckad.",
    "suggest": [
     0,
