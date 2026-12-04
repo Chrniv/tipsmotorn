@@ -1,0 +1,368 @@
+{
+ "game": "Stryktipset",
+ "draw": 4982,
+ "round": "Stryktipset v 49, stänger 2026-12-05 15:59",
+ "author": "Claude (schemalagd)",
+ "updatedAt": 1796374552149,
+ "checkedAt": {
+  "d": "2026-12-04T09:55:52+01:00"
+ },
+ "matches": [
+  {
+   "n": 1,
+   "home": "Brentford",
+   "away": "Manchester City",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Collins, Furo, Henry, Hickey, Milambo och C. Wilson borta. Igor Thiago tillbaka efter avstängning.",
+    "Bortalag: Elliot Anderson osäker (enligt uppgift inget allvarligt); Semenyo spelklar igen.",
+    "Form/tabell: Brentford 6:e (21 p), 1–1 mot Arsenal i veckan, stark hemma. City 2:a (26 p), 2–0 mot Leeds i veckan."
+   ],
+   "lineup": "",
+   "take": "Inga nya avgörande avbräck. Strecket underbetar 2:an (42 % mot 47 %) och överbetar 1:an (32 % mot 28 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/brentford-vs-man-city-prediction-05-12-2026/"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "home": "Manchester United",
+   "away": "Coventry",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Baleba, Rashford, Šeško, Ugarte och Shaw borta. Fernandes, Mazraoui, Lacey och Diallo listas som osäkra (sjukdom/skada). Maguire tillbaka från avstängning.",
+    "Bortalag: Amenda, Awoniyi, Eccles, Woolfenden, Wright och Mason-Clark borta; Yirenkyi osäker.",
+    "Form/tabell: United 19:e (8 p), LDLLL, senast 1–2 mot Newcastle. Coventry 14:e (15 p), 2–0 mot Ipswich men tre raka bortaförluster."
+   ],
+   "lineup": "",
+   "take": "Om Fernandes missar är det ett klart avbräck – bevaka startelvorna. Strecket underbetar 1:an (58 % mot 63 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/manchester-united-vs-coventry-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/manchester-united-vs-coventry"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Onana och Ruggeri borta; Kamara osäker (knä). Cash listad borta (hjärnskakning) enligt Starting11. Madjo pockar på startplats efter matchvinnaren mot Everton.",
+    "Bortalag: Riad, Sarr och Tomiyasu borta; Mingueza osäker. Disasi tillbaka efter att ha varit ospelbar mot moderklubben Chelsea.",
+    "Form/tabell: Villa 12:e (18 p), 2–1 mot Everton i veckan. Palace sist (7 p), fem raka ligaförluster, 1–2 mot Chelsea."
+   ],
+   "lineup": "",
+   "take": "Palace i fritt fall men det är känt sedan länge. Strecket överbetar 1:an (66 % mot 59 %), X och 2 är underbetade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/aston-villa-vs-crystal-palace-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/aston-villa-vs-crystal-palace"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "home": "Leeds",
+   "away": "Ipswich",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Joseph borta (knä); Gudmundsson osäker (rygg). Obesegrade hemma.",
+    "Bortalag: Davis osäker (fotled). O'Neil väntas ändra i elvan.",
+    "Form/tabell: Leeds 7:e (20 p), förlorade 0–2 mot City i veckan. Ipswich 16:e (12 p), DLLDL, ingen seger på fem bortamatcher."
+   ],
+   "lineup": "",
+   "take": "Inget nytt som rubbar bilden. Strecket överbetar 1:an (73 % mot 66 %); X är underbetat (15 % mot 20 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/leeds-united-vs-ipswich-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/leeds-vs-ipswich"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "home": "Nottingham",
+   "away": "Brighton",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Delap avstängd. Savona, Domínguez och Hudson-Odoi borta; Milenković (sjuk) väntas saknas, Diomande ersätter. McAtee osäker.",
+    "Bortalag: Långt skadeläge – Dunk, Mitoma, Ferguson, O'Riley, Tzimas, Yalcouyé, Yohanna, Azeez borta; Wieffer osäker. Boscagli tillbaka från avstängning.",
+    "Form/tabell: Forest 15:e (13 p) men har slagit City och Chelsea hemma. Brighton 4:e (23 p), 0–0 mot Bournemouth i veckan."
+   ],
+   "lineup": "",
+   "take": "Avbräck på båda sidor, Forest saknar både Delap och Milenković. Strecket ligger nära oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/nottingham-forest-vs-brighton-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/nottingham-forest-vs-brighton"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "home": "Bournemouth",
+   "away": "Hull",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Araujo, Sánchez och Tóth borta. Tavernier och Christie tillbaka i elvan efter vila i veckan.",
+    "Bortalag: McBurnie avstängd. Gelhardt, Hughes, Iroegbunam, Matazo, Morita, Targett och Ansah borta; Coyle osäker (vad).",
+    "Form/tabell: Bournemouth 5:e (22 p), elva raka segrar innan 0–0 mot Brighton. Hull 10:e (18 p), svagt borta."
+   ],
+   "lineup": "",
+   "take": "Hull saknar många, inklusive McBurnie. Strecket underbetar 1:an något (66 % mot 69 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/bournemouth-vs-hull-city-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/bournemouth-vs-hull-city"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "home": "Cardiff",
+   "away": "Lincoln",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Chambers, I. Davies, Lawlor och Osho borta; Ng osäker.",
+    "Bortalag: Darikwa (korsband) och Melia borta.",
+    "Form/tabell: Cardiff 19:e (18 p), DWLLL men 2,0 p/match hemma. Lincoln 21:a (16 p), LLLLD. Lincoln vann båda mötena förra säsongen."
+   ],
+   "lineup": "",
+   "take": "Bottenmöte utan nya avbräck. Strecket ligger nära oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/cardiff-vs-lincoln-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/cardiff-vs-lincoln"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "home": "Charlton",
+   "away": "Birmingham",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Sichenje, Chalobah, Apter, Mbick, Mitchell och Mannion borta; Coventry avstängd. Ramsay och Rankin-Costello osäkra.",
+    "Bortalag: Beadle avstängd (rött kort) och Cochrane avstängd (gula kort). Leonard och Lund borta; Laird osäker.",
+    "Form/tabell: Charlton 16:e (20 p), LWLWL. Birmingham 5:e (32 p), 2,1 p/match senaste tio."
+   ],
+   "lineup": "",
+   "take": "Birmingham saknar två avstängda men är fortsatt favoriter. Strecket ligger nära oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/charlton-vs-birmingham-city-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/charlton-vs-birmingham"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "home": "Norwich",
+   "away": "Wrexham",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Ahmed (korsband), Diallo, Touré, Topić och Crnac/Forsyth borta.",
+    "Bortalag: Broadhead, S. Smith och Windass borta; Cacace, O'Hare och Revan osäkra.",
+    "Form/tabell: Norwich 12:e (26 p), WWWDD. Wrexham 14:e (25 p), WDWDW men 1,0 p/match borta."
+   ],
+   "lineup": "",
+   "take": "Jämna lag i tabellen, Norwich i form. Strecket ligger nära oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/norwich-vs-wrexham-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/norwich-vs-wrexham"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "home": "Portsmouth",
+   "away": "West Bromwich",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Tio spelare borta, bl.a. Bishop, Swift, Ogilvie, Milovanović, Kosznovszky och Anderson.",
+    "Bortalag: Collyer, Diakité, Galves och Johnston (benbrott) borta.",
+    "Form/tabell: Portsmouth 13:e (26 p), WLDWL, starkt hemma. West Brom 3:e (35 p), en förlust på tio."
+   ],
+   "lineup": "",
+   "take": "Portsmouths långa skadelista är känd sedan tidigare. Strecket ligger nära oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/portsmouth-vs-west-bromwich-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/portsmouth-vs-west-brom"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "home": "Stoke",
+   "away": "Queens Park Rangers",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Cissé, Cresswell och Ampah borta; Soumaré osäker.",
+    "Bortalag: Mbengue, Dunne och Lloyd borta; Smyth osäker (magbesvär).",
+    "Form/tabell: Stoke 4:e (35 p), WWWWL. QPR 8:e (29 p), DWWDD, men bara 1,0 p/match borta."
+   ],
+   "lineup": "",
+   "take": "Inga stora nyheter. Strecket överbetar 1:an kraftigt (50 % mot 38 %) och underbetar 2:an (23 % mot 35 %) – värde på X/2.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/stoke-city-vs-qpr-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/stoke-city-vs-qpr"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "home": "Wolverhampton",
+   "away": "Southampton",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Jiménez och Konan borta (knä); Bellegarde osäker.",
+    "Bortalag: Downes avstängd (gula kort), Schlotterbeck borta (axel); Kayi Sanda och Jander osäkra.",
+    "Form/tabell: Wolves 2:a (35 p), 2,1 p/match. Southampton 6:e (31 p), bästa målskillnaden (+18)."
+   ],
+   "lineup": "",
+   "take": "Saints saknar Downes och Schlotterbeck, känt sedan några dagar. Strecket ligger nära oddsen, 2:an något underbetad (20 % mot 23 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/championshippredictions/wolves-vs-southampton-prediction-05-12-2026/"
+    },
+    {
+     "title": "Starting11, 4 dec",
+     "url": "https://starting11.com/fixtures/wolves-vs-southampton"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "home": "Peterborough ",
+   "away": "Oxford",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: B. Woods och Adebisi borta (knä).",
+    "Bortalag: McDonnell borta (baksida lår).",
+    "Form/tabell: Enligt FootballPredictions är Peterborough 23:e (13 p, DLWLL) och Oxford 3:e (33 p, DWWDW) – oddsen är dock nästan jämna, så ta tabelluppgiften med viss försiktighet."
+   ],
+   "lineup": "",
+   "take": "Inga avbräck av vikt. Strecket underbetar 1:an (30 % mot 36 %) och överbetar 2:an (42 % mot 38 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FootballPredictions.com, uppd. 30 nov–3 dec",
+     "url": "https://footballpredictions.com/footballpredictions/league-1-predictions/peterborough-vs-oxford-united-prediction-05-12-2026/"
+    }
+   ]
+  }
+ ]
+}
