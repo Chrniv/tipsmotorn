@@ -3,9 +3,9 @@
  "draw": 2631,
  "round": "Europatipset v 49, stänger 2026-12-06 14:59",
  "author": "Claude (schemalagd)",
- "updatedAt": 1796460998738,
+ "updatedAt": 1796547399143,
  "checkedAt": {
-  "d": "2026-12-05T09:56:38+01:00"
+  "d": "2026-12-06T09:56:39+01:00"
  },
  "matches": [
   {
@@ -14,12 +14,12 @@
    "away": "Arsenal",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Tel (fotled), Savio (baksida lår), Mudryk (fotled), Xavi Simons och Odobert (långtidsskadade) borta. Maddison och Solanke spelklara; Van de Ven undvek femte gula kortet och kan spela. Spelade 1-1 mot Fulham i torsdags (kortare vila).",
-    "Bortalag: Saka borta (lår/quadriceps), Zubimendi borta (baksida lår, tillbaka tidigast nästa vecka). Rice (lårkaka) och Saliba tillbaka i truppen, Arteta har inte bestämt om de startar. Timber och Calafiori väntas tillbaka.",
-    "Form/tabell: Arsenal leder med 30 poäng (4 före City) men har fyra raka oavgjorda i alla tävlingar. Spurs 8:a på 19 p, bara en förlust på åtta ligamatcher. Arsenal har vunnit de fem senaste derbyna."
+    "Hemmalag: Tel, Savio, Mudryk, Xavi Simons och Odobert borta, Richarlison ej spelbar. Maddison och Solanke spelklara enligt De Zerbi; Bergvall tillbaka efter sjukdom. Van de Ven kan spela. Inga nya skador efter 1-1 mot Fulham i torsdags.",
+    "Bortalag: Saka (lår, borta till runt jul) och Zubimendi (baksida lår) borta. Saliba spelade 90 min mot Brentford, Rice hoppade in efter lårkaka – oklart om båda startar. Timber och Calafiori kan vara tillbaka. Arteta: 'alla tillgängliga att träna'.",
+    "Form/tabell: Arsenal leder med 30 p men har fyra raka oavgjorda i alla tävlingar. Spurs 8:a på 19 p. Arsenal har vunnit de fem senaste derbyna."
    ],
    "lineup": "",
-   "take": "Arsenal saknar Saka och Zubimendi och har tappat fart med fyra raka kryss, men det är känt sedan tidigare. Streck ligger nära oddsen (2 49 mot 47, X 29 mot 27, 1 22 mot 26), så etta är något understreckad.",
+   "take": "Inget nytt sedan i går; det enda öppna är om Rice och Saliba startar, vilket avgörs vid laguppställningen. Strecket överspelar tvåan något (55 % mot 49 % i oddsen) och underspelar ettan (17 % mot 24 %).",
    "suggest": [
     0,
     0,
@@ -27,16 +27,16 @@
    ],
    "sources": [
     {
-     "title": "Yahoo Sports (Evening Standard), 2026-12-04",
-     "url": "https://www.aol.co.uk/articles/tottenham-xi-vs-arsenal-confirmed-120022000.html"
+     "title": "Yahoo Sports, 6 dec",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-vs-arsenal-team-news-060039047.html"
     },
     {
-     "title": "Yahoo Sports, 2026-12-04",
-     "url": "https://sports.yahoo.com/soccer/articles/tottenham-vs-arsenal-team-news-150700091.html"
+     "title": "LastWordOnSports, 6 dec",
+     "url": "https://lastwordonsports.com/football/2026/12/06/tottenham-vs-arsenal-predicted-lineups/"
     },
     {
-     "title": "VAVEL, 2026-12-04",
-     "url": "https://www.vavel.com/en/football/2026/12/04/arsenal/1282208-tottenham-hotspur-vs-arsenal-four-draws-and-a-derby.html"
+     "title": "now.arsenal, 5 dec",
+     "url": "https://www.nowarsenal.com/fixtures/arsenal-predicted-line-up-v-tottenham-as-mikel-arteta-faces-william-saliba-decision/"
     }
    ]
   },
@@ -46,12 +46,12 @@
    "away": "Sunderland",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Joelinton osäker, beslut tas på söndag enligt tränaren Jaissle; Fernandez-Pardo och Steur tillbaka i träning. Inga avstängningar rapporterade.",
-    "Bortalag: Xhaka (vad), Le Fée, Ballard och Mundle borta, Meunier avstängd. Brobbey, Diarra och Mukiele osäkra.",
-    "Form/tabell: Newcastle 12:a på 16 p, två raka segrar och fyra matcher utan förlust. Sunderland 18:e i nedflyttningsstrecket, men Newcastle har förlorat åtta av nio PL-möten mot Sunderland."
+    "Hemmalag: Joelinton osäker – Jaissle tar beslut på matchdagen; ersätts av Miley, Ramsey eller Nico Gonzalez om han inte spelar. Steur och Fernandez-Pardo tillbaka i träning, oklart om de är med.",
+    "Bortalag: Xhaka (vad), Le Fée, Ballard och Mundle borta, Meunier avstängd. Brobbey och Diarra osäkra, Alderete stor frågetecken efter sjukdom; Le Bris optimistisk om Mukiele.",
+    "Form/tabell: Newcastle 12:a på 16 p, fyra matcher utan förlust. Sunderland 18:e men har vunnit åtta av nio PL-möten mot Newcastle."
    ],
    "lineup": "",
-   "take": "Sunderland har en lång frånvarolista med Xhaka i spetsen, vilket talar för Newcastle, men ettan är kraftigt överstreckad (76 % mot 54 % i oddsen). Kryss och tvåa är understreckade och kan ge värde som gardering.",
+   "take": "Sunderland har lång frånvarolista och nu även Alderete i tvivelsmål, men det mesta var känt. Ettan är kraftigt överstreckad (71 % mot 55 %), så kryss och tvåa är understreckade och kan ge värde som gardering.",
    "suggest": [
     0,
     0,
@@ -59,12 +59,16 @@
    ],
    "sources": [
     {
-     "title": "dave.sport, 2026-12-05",
-     "url": "https://dave.sport/daily-talking-points/newcastle-talking-points-5-december-2026/"
+     "title": "dave.sport, 4 dec",
+     "url": "https://dave.sport/news/newcastle-sunderland-team-news/"
     },
     {
-     "title": "Yahoo Sports (BBC), 2026-12-04",
-     "url": "https://sports.yahoo.com/soccer/articles/jaissle-joelinton-momentum-tyne-wear-160337739.html"
+     "title": "TheFalse9, 5 dec",
+     "url": "https://thefalse9.com/2026/12/newcastle-news-today-5-december-2026.html"
+    },
+    {
+     "title": "Sunderland Echo, dec",
+     "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/regis-le-bris-sunderland-news-newcastle-united-9434978"
     }
    ]
   },
@@ -74,12 +78,12 @@
    "away": "Fulham",
    "impact": "low",
    "notes": [
-    "Hemmalag: Tarkowski avstängd (sista matchen av tre), Nørgaard borta (hälsena). Inga nya skador enligt Moyes. Spelade borta mot Aston Villa i onsdags (förlust).",
-    "Bortalag: Bobb (ljumske) och Lecomte borta; Smith Rowe (höft) och Andersen troligen ej spelklara. Arbeloa lovar rotation efter 1-1 mot Spurs i torsdags. Muniz har gjort mål fyra matcher i rad.",
-    "Form/tabell: Everton 13:e på 17 p, tre ligamatcher utan seger. Fulham 16:e på 12 p, bara två segrar på 13 matcher."
+    "Hemmalag: Tarkowski avstängd (sista av tre matcher), Nørgaard borta (hälsena). Målvakten Travers osäker med en smäll, saknades mot Villa. Inga övriga nyheter från Moyes.",
+    "Bortalag: Bobb (opererad) och Lecomte borta; Smith Rowe och Andersen troligen ej spelklara. Sports Mole väntar sig i stort samma elva som mot Spurs, ingen bekräftad storrotation.",
+    "Form/tabell: Everton 13:e på 17 p, tre ligamatcher utan seger. Fulham 16:e på 12 p."
    ],
    "lineup": "",
-   "take": "Everton saknar Tarkowski och Nørgaard och Fulham roterar efter torsdagsmatchen, men inget av det är oväntat. Ettan är överstreckad (54 % mot 41 %) medan tvåan är tydligt understreckad (16 % mot 31 %).",
+   "take": "Inga sena nyheter av vikt. Ettan är överstreckad (55 % mot 42 %) och tvåan kraftigt understreckad (15 % mot 31 %), så Fulham är en billig gardering.",
    "suggest": [
     0,
     0,
@@ -87,12 +91,16 @@
    ],
    "sources": [
     {
-     "title": "The False 9, 2026-12-05",
-     "url": "https://thefalse9.com/2026/12/everton-vs-fulham-predicted-lineup-team-news-6-december.html"
+     "title": "Sports Mole, 4 dec",
+     "url": "https://www.sportsmole.co.uk/football/everton/preview/everton-vs-fulham-prediction-team-news-lineups_610516.html"
     },
     {
-     "title": "The False 9, 2026-12-05",
-     "url": "https://thefalse9.com/2026/12/everton-news-today-5-december-2026.html"
+     "title": "Yahoo Sports, 4 dec",
+     "url": "https://sports.yahoo.com/articles/everton-vs-fulham-team-news-190000422.html"
+    },
+    {
+     "title": "TheFalse9, 6 dec",
+     "url": "https://thefalse9.com/2026/12/everton-news-today-6-december-2026.html"
     }
    ]
   },
@@ -102,12 +110,12 @@
    "away": "Atalanta",
    "impact": "low",
    "notes": [
-    "Hemmalag: Marusic, Nuno Tavares och Sutalo borta; Taylor tillbaka efter muskeltrötthet men osäker om start. Inga avstängda.",
-    "Bortalag: Hien, Raspadori och målvakten Carnesecchi borta (Sportiello i mål), även Kossounou och Pompei uppges saknas. Krstovic har näsbensfraktur och spelar med mask. Inga avstängda.",
-    "Form/tabell: Lazio serieledare med 35 p efter 13 omgångar (vann i Turin). Atalanta 10:a på 18 p före segern i Lecce (2-1)."
+    "Hemmalag: Marusic, Nuno Tavares, Sutalo och Taylor borta. Inga avstängda. Väntad 4-3-3 med Zaccagni och Isaksen på kanterna.",
+    "Bortalag: Hien, Raspadori (vila av försiktighet) och målvakten Carnesecchi borta – Sportiello i mål. Kossounou tillbaka i truppen men startar troligen inte; Pompei inte med. Krstovic spelar med mask efter näsbensfraktur.",
+    "Form/tabell: Lazio serieledare och obesegrat med 35 p. Atalanta (Sarri) 10:a på 18 p efter 2-1 i Lecce."
    ],
    "lineup": "",
-   "take": "Inga avgörande nyheter; Atalanta saknar ordinarie målvakt och mittback Hien. Ettan är något överstreckad (54 % mot 48 %) och tvåan understreckad (18 % mot 27 %).",
+   "take": "Inga avgörande nyheter. Ettan är överstreckad (61 % mot 49 %) och tvåan kraftigt understreckad (14 % mot 28 %).",
    "suggest": [
     0,
     0,
@@ -115,16 +123,12 @@
    ],
    "sources": [
     {
-     "title": "Sky Sport Italia, 2026-12-04",
-     "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news"
+     "title": "BergamoNews, 6 dec",
+     "url": "https://www.bergamonews.it/2026/12/06/atalanta-super-sfida-contro-il-passato-di-sarri-dea-in-casa-della-lazio-capolista-e-imbattuta/942688"
     },
     {
-     "title": "Bottadiculo, 2026-12-02",
-     "url": "https://www.bottadiculo.it/lazio-atalanta-probabili-formazioni-krstovic-e-noslin-favoriti-tutti-gli-indisponibili/"
-    },
-    {
-     "title": "TuttoAtalanta, 2026-11-30",
-     "url": "https://www.tuttoatalanta.com/serie-a/serie-a-13a-giornata-risultati-classifica-aggiornata-atalanta-domani-lecce-lazio-espugna-torino-rest-142804"
+     "title": "Tuttosport, 4 dec",
+     "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153026684/lazio-atalanta_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming"
     }
    ]
   },
@@ -134,12 +138,12 @@
    "away": "Udinese",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Kolo Muani avstängd (två matcher); Yildiz, Thuram, Locatelli och Grabara borta. Cabal skadade knät i Coppa Italia (enligt Tuttosport säsongen över). Nico González tillbaka i träning. Spelade cupmatch mot Sassuolo 3 dec.",
-    "Bortalag: Gueye, Bertola, Piotrowski och Davis borta; Palma och Alaba möjligen inhopp. Inga avstängda.",
-    "Form/tabell: Juventus 7:a på 21 p efter förlust mot Como, vann sedan cupmatchen. Udinese 17:e på 9 p."
+    "Hemmalag: Kolo Muani avstängd (första av två), Cabal borta 2–3 månader (senskada, operation), Yildiz siktar på comeback efter nyår. Kelly med i truppen trots fotledssmäll. Nico González och Milik tillbaka – González kan leda anfallet. Spalletti höll ingen presskonferens inför matchen.",
+    "Bortalag: Davis och Piotrowski borta. Alaba nära speltid men startar troligen inte; Zanetti väntas köra samma elva som senast.",
+    "Form/tabell: Juventus 7:a på 21 p, tunt i anfallet och på vänsterkanten. Udinese 17:e på 9 p."
    ],
    "lineup": "",
-   "take": "Juventus saknar flera nyckelspelare (Yildiz, Thuram, Locatelli, Kolo Muani) men frånvaron är redan känd. Ettan är kraftigt överstreckad (86 % mot 69 %), så kryss och tvåa är understreckade.",
+   "take": "Juventus är försvagade i anfallet men frånvaron är känd. Ettan är kraftigt överstreckad (81 % mot 68 %), så kryss och tvåa är understreckade.",
    "suggest": [
     0,
     0,
@@ -147,16 +151,16 @@
    ],
    "sources": [
     {
-     "title": "Sky Sport Italia, 2026-12-04",
-     "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news"
+     "title": "QS Quotidiano Sportivo, 5 dec",
+     "url": "https://sport.quotidiano.net/calcio/juventus/domani-ce-ludinese-juve-cabal-bdc3da82?_fcb=1796538915"
     },
     {
-     "title": "Tuttosport, 2026-12-04",
-     "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/04-153035417/probabili_formazioni_juve-udinese_la_certezza_woltemade_e_i_ballottaggi_di_spalletti"
+     "title": "JuveLive, 5 dec",
+     "url": "https://www.juvelive.it/2026/12/05/conferenza-luciano-spalletti-il-tecnico-non-parla-prima-di-juventus-udinese/"
     },
     {
-     "title": "TuttoAtalanta (tabell), 2026-11-30",
-     "url": "https://www.tuttoatalanta.com/serie-a/serie-a-13a-giornata-risultati-classifica-aggiornata-atalanta-domani-lecce-lazio-espugna-torino-rest-142804"
+     "title": "SOS Fanta, 4 dec",
+     "url": "https://www.sosfanta.com/news/zanetti-conferenza-juventus-udinese/"
     }
    ]
   },
@@ -166,12 +170,12 @@
    "away": "Parma",
    "impact": "low",
    "notes": [
-    "Hemmalag: Saelemaekers, Gabbia, Chukwueze och Loftus-Cheek borta. Modric tillbaka i träning, osäker om start; Pulisic kan vila. Pavlovic och Bartesaghi tillbaka från skada.",
-    "Bortalag: Romero, Drobnic och Britschgi (lårsträckning) borta/osäkra. Bernabé och Diego Carlos tillbaka. Troilo ett kort från avstängning.",
-    "Form/tabell: Milan 4:a–5:a med ca 30 p. Parma 19:e på 8 p och förlorade senast."
+    "Hemmalag: NYTT – mittbacken Mario Gila ej uttagen (knäkänning), försiktighetsåtgärd. Saelemaekers, Gabbia, Chukwueze, Loftus-Cheek och Terracciano borta. Modric, Pavlovic och Bartesaghi tillbaka; Modric väntas starta, Pulisic i väntad elva.",
+    "Bortalag: Romero och Drobnic med i truppen igen, bara Britschgi borta.",
+    "Form/tabell: Milan (Amorim) 4:a–5:a med ca 30 p. Parma 19:e på 8 p."
    ],
    "lineup": "",
-   "take": "Inga nyheter som rubbar Milans favoritskap mot bottenlaget Parma. Ettan är överstreckad (87 % mot 78 %).",
+   "take": "Gila saknas sent men Milan har Modric och Pavlovic tillbaka, så favoritskapet står sig. Ettan är överstreckad (88 % mot 79 %).",
    "suggest": [
     0,
     0,
@@ -179,12 +183,16 @@
    ],
    "sources": [
     {
-     "title": "Sky Sport Italia, 2026-12-04",
-     "url": "https://sport.sky.it/calcio/serie-a/2026/12/04/probabili-formazioni-serie-a-giornata-14-ultime-news"
+     "title": "Tuttosport, 5 dec",
+     "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/05-153052178/amorim_perde_un_titolare_per_milan-parma_non_sar_convocato_cosa_successo_pavlovic_e_modric_"
     },
     {
-     "title": "CalcioNews.eu, december 2026",
-     "url": "https://www.calcionews.eu/formazioni/probabili-formazioni-milan-parma-serie-a-2026-2027/"
+     "title": "Gazzetta di Parma, 5 dec",
+     "url": "https://www.gazzettadiparma.it/parma-calcio/2026/12/05/news/i-convocati-di-gilardino-per-la-sfida-domani-di-san-siro-contro-il-milan-985948/"
+    },
+    {
+     "title": "Sports Mole, 5 dec",
+     "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-parma-prediction-team-news-lineups_610512.html"
     }
    ]
   },
@@ -194,12 +202,12 @@
    "away": "Real Madrid",
    "impact": "low",
    "notes": [
-    "Hemmalag: Ruiz de Galarreta avstängd (gula kort). Guruzeta och Egiluz (korsband) borta, Vivian (vad) i praktiken uträknad, Sannadi (baksida lår) borta. Yuri Berchiche tillbaka i truppen.",
-    "Bortalag: Konaté (vad), Asencio (opererad), Endrick (adduktor) och Rodrygo (korsband) borta. Bellingham tillbaka efter avstängning.",
-    "Form/tabell: Athletic 9:a på 19 p, slog Málaga och tog sig vidare i cupen. Real Madrid 2:a på 36 p, sex bakom Barcelona; förlorade 1-2 hemma mot Alavés men vann sedan 4-0 mot Real Sociedad."
+    "Hemmalag: Ruiz de Galarreta avstängd. Guruzeta, Egiluz (korsband) och Sannadi borta, Vivian (vad) i praktiken uträknad. Yuri Berchiche tillbaka i truppen.",
+    "Bortalag: Konaté, Asencio och Rodrygo inte uttagna; Endrick med i truppen. Bellingham tillbaka efter avstängning. Väntad elva med Mbappé, Vinícius och Güler.",
+    "Form/tabell: Athletic 9:a på 19 p. Real Madrid 2:a på 36 p, sex bakom Barcelona; vann senast 4-0 mot Real Sociedad."
    ],
    "lineup": "",
-   "take": "Athletic saknar Galarreta och Vivian, medan Real har Bellingham tillbaka; inget oväntat. Tvåan är något överstreckad (66 % mot 60 %) och ettan understreckad (13 % mot 19 %).",
+   "take": "Inget oväntat i truppen. Tvåan är överstreckad (69 % mot 62 %) och ettan understreckad (10 % mot 17 %).",
    "suggest": [
     0,
     0,
@@ -207,7 +215,15 @@
    ],
    "sources": [
     {
-     "title": "VAVEL España, 2026-12-05",
+     "title": "realmadrid.com, 5 dec",
+     "url": "https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-athletic-club-05-12-2026"
+    },
+    {
+     "title": "Defensa Central, 5 dec",
+     "url": "https://defensacentral.com/real-madrid-noticias/oficial-mourinho-convoca-endrick-deja-fuera-konate-rodrygo-asencio-bilbao_347510_102.html"
+    },
+    {
+     "title": "VAVEL, 5 dec",
      "url": "https://www.vavel.com/es/futbol/2026/12/05/real-madrid/1282245-san-mames-pone-a-prueba-al-real-madrid-de-mourinho.html"
     }
    ]
@@ -218,12 +234,12 @@
    "away": "Valencia",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Juanmi och Uche (knä) borta, Carvajal (muskel) tveksam; Djene tillbaka efter avstängning. Bordalás väntas köra 5-3-2.",
-    "Bortalag: Guido Rodríguez avstängd (gula kort); Canós (korsband), Diego López (knä) och Vázquez borta, Dieng tveksam. Enligt starting11 spelade båda lagen cupmatch tre dagar innan, så rotation är möjlig.",
-    "Form/tabell: Bottenmöte – Getafe 17:e och Valencia 16:e, båda med 13 poäng efter 14 matcher. Getafe har förlorat fyra av sina fem senaste matcher i alla tävlingar (0-0 mot Espanyol), Valencia spelade 1-1 mot Osasuna."
+    "Hemmalag: Carvajal (vad) nu bekräftat borta, liksom Juanmi och Uche; Mario Martín osäker. Djene tillbaka från avstängning men har haft känningar. Getafe har inte gjort mål på sex matcher och Bordalás är i konflikt med klubbpresidenten.",
+    "Bortalag: Guido Rodríguez avstängd; Dieng (baksida lår), Canós, Diego López och Vázquez borta. Sadiq tränade trots lårkänning och väntas starta. Aguirre kan enligt FútbolFantasy rotera kraftigt (obekräftat).",
+    "Form/tabell: Bottenmöte – Getafe 17:e och Valencia 16:e, båda 13 p. Valencia har tre bortasegrar."
    ],
    "lineup": "",
-   "take": "Jämnt och målsnålt bottenmöte, och Valencia saknar Guido Rodríguez på mitten. Streck överspelar 2:an (39 % mot 29 % i oddsen) och underspelar 1:an och X, så hemmaseger eller kryss ger värde.",
+   "take": "Jämnt och målsnålt; Getafes måltorka talar för kryss. Strecket ligger nära oddsen (1 32 % mot 38 %, X 35 % mot 32 %, 2 33 % mot 30 %), med ettan något understreckad.",
    "suggest": [
     0,
     0,
@@ -231,16 +247,12 @@
    ],
    "sources": [
     {
-     "title": "footballpredictions.com, 2026-12-01",
-     "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/getafe-vs-valencia-prediction-06-12-2026/"
+     "title": "FútbolFantasy, 5 dec",
+     "url": "https://www.futbolfantasy.com/partidos/22594-getafe-valencia"
     },
     {
-     "title": "starting11.com, december 2026",
-     "url": "https://starting11.com/fixtures/getafe-vs-valencia"
-    },
-    {
-     "title": "docsports.com, 2026-11-30",
-     "url": "https://www.docsports.com/free-picks/soccer/2026/getafe-vs-valencia-prediction-12-6-2026-soccer-pick-tips-and-odds.html"
+     "title": "VAVEL, 5 dec",
+     "url": "https://www.vavel.com/es/futbol/2026/12/05/valencia-cf/1282355-getafe-vs-valencia-una-final-por-el-descenso.html"
     }
    ]
   },
@@ -250,12 +262,12 @@
    "away": "Real Betis",
    "impact": "low",
    "notes": [
-    "Hemmalag: Lookman (knä), Sørloth (vad) och C. Romero (muskel) borta. Väntad 4-4-2 med Julián Álvarez i anfallet.",
-    "Bortalag: Lo Celso (knä) borta och Losada utanför på tränarbeslut. Isco och Antony väntas starta.",
-    "Form/tabell: Atlético är 3:a med 34 poäng (form VFVVF), Betis 4:a med 27 poäng (OVVOF) och förlorade senast 0-1 mot Rayo."
+    "Hemmalag: Lookman och Sørloth borta till 2027. Cuti Romero tillbaka i truppen men väntas inte starta. Pubill tillbaka från avstängning, Grimaldo spelklar; väntade ändringar med Jonathan David och Cardoso in.",
+    "Bortalag: Lo Celso (skadad) och Losada (tränarbeslut) borta. Betis spelade cupmatch i veckan (3-1 mot Extremadura).",
+    "Form/tabell: Atlético 3:a med 34 p men förlorade 1-2 mot Barcelona. Betis 4:a med 27 p."
    ],
    "lineup": "",
-   "take": "Atlético är klara favoriter hemma trots att Lookman och Sørloth saknas. Streck överspelar 1:an något (63 % mot 59 %) och underspelar tvåan kraftigt (14 % mot 20 %), så Betis är en billig gardering.",
+   "take": "Inga sena nyheter av vikt. Ettan är överstreckad (69 % mot 59 %) och tvåan kraftigt understreckad (10 % mot 19 %), så Betis är en billig gardering.",
    "suggest": [
     0,
     0,
@@ -263,8 +275,16 @@
    ],
    "sources": [
     {
-     "title": "footballpredictions.com, 2026-12-01",
-     "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/atletico-madrid-vs-betis-prediction-06-12-2026/"
+     "title": "ElDesmarque, 5 dec",
+     "url": "https://www.eldesmarque.com/futbol/liga-1a-division/20261205/simeone-prepara-novedades-atletico-betis-confirma-cuti-grimaldo_18_020904067.html"
+    },
+    {
+     "title": "Mucho Deporte, 5 dec",
+     "url": "https://www.muchodeporte.com/real-betis/el-betis-viaja-al-metropolitano-con-cuatro-bajas-en-su-convocatoria/"
+    },
+    {
+     "title": "Esto es Atleti, 5 dec",
+     "url": "https://www.estoesatleti.es/liga/alineacion-probable-atletico-madrid-real-betis-laliga/20261205080000043831.html"
     }
    ]
   },
@@ -274,12 +294,12 @@
    "away": "Dortmund",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Becker, Ebimbe, Lasme, Schallenberg, Vozár och Wöber borta. Schalke föll 1-8 mot Paderborn, och Muslić kallade insatsen 'en skam'. Laget har efteråt haft en krismiddag och vill 'börja om'. Schalke har inte gjort mål hemma den här säsongen.",
-    "Bortalag: Emre Can, Sabitzer, Inácio, Karetsas, Konstantelias och Lerma borta. BVB förlorade sin första match för säsongen, 1-2 hemma mot Leverkusen, men leder fortfarande ligan.",
-    "Form/tabell: Schalke 16:e med 7 poäng efter 11 matcher (form OFFOF), Dortmund 1:a med 24 poäng. Första Revierderbyt på tre år, med derbystämning på Veltins-Arena."
+    "Hemmalag: Ebimbe, Lasme, Wöber och Emil Höjlund (häl) borta; Becker, Schallenberg och Vozár saknar träning. Efter 1-8 mot Paderborn: krismöte och 'vi börjar om' (Karaman). Schalke har inte gjort mål hemma i år.",
+    "Bortalag: Sabitzer tillbaka ('Sabi ist zurück', Kovač). Emre Can, Konstantelias (korsband), Inácio, Lerma, Karetsas (fotled) och Kaba (axel) borta.",
+    "Form/tabell: Schalke 16:e med 7 p, Dortmund 1:a med 24 p trots första förlusten (1-2 mot Leverkusen). Första Revierderbyt på tre år."
    ],
    "lineup": "",
-   "take": "Dortmund är klara favoriter mot ett Schalke i kris, men derbyt kan ge hemmalaget extra energi. Streck överspelar tvåan kraftigt (68 % mot 58 %) och underspelar 1:an och X, så en gardering med X ger värde.",
+   "take": "Sabitzers comeback stärker BVB något, men det var känt sedan fredag. Tvåan är kraftigt överstreckad (74 % mot 58 %), så kryss och etta är understreckade.",
    "suggest": [
     0,
     0,
@@ -287,12 +307,16 @@
    ],
    "sources": [
     {
-     "title": "Bundesliga.com, 2026-12-04",
-     "url": "https://www.bundesliga.com/en/bundesliga/news/schalke-redemption-borussia-dortmund-revierderby-muslic-paderborn-40233"
+     "title": "90min.de, 4 dec",
+     "url": "https://www.90min.de/gute-schlechte-bvb-nachrichten-vor-dem-derby-kovac-sorgt-fur-klarheit"
     },
     {
-     "title": "footballpredictions.com, 2026-12-02",
-     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/schalke-04-vs-borussia-dortmund-prediction-06-12-2026/"
+     "title": "DAZN, 5 dec",
+     "url": "https://www.dazn.com/de-DE/news/fussball/schalke-04-borussia-dortmund-aufstellung-kader-ausfaelle-alles-zum-revierderby-bundesliga/1sjbb581u8gyq1njrz9qpobirz"
+    },
+    {
+     "title": "Sports Mole, 4 dec",
+     "url": "https://www.sportsmole.co.uk/football/schalke-04/bundesliga-title-race/preview/schalke-vs-dortmund-prediction-team-news-lineups_610545.html"
     }
    ]
   },
@@ -302,12 +326,12 @@
    "away": "Stuttgart",
    "impact": "low",
    "notes": [
-    "Hemmalag: Campbell (fotled), Mickelson (knä) och Seifert (fotled) borta; Wagner väntas göra ändringar i laget.",
-    "Bortalag: Chabot (lår) och Spalt (höft) borta, Jeltsch tveksam. Führich väntas tillbaka efter cupsegern mot Dynamo Dresden (2-1) i veckan.",
-    "Form/tabell: Elversberg 13:e med 13 poäng och dålig form (FVFFF, senast 0-5 mot Köln). Stuttgart 9:a med 14 poäng (FVVOO, senast 2-2 mot Frankfurt) men ojämnt på bortaplan (2-1-3)."
+    "Hemmalag: Campbell, Mickelson, Seifert och Darvich borta.",
+    "Bortalag: Chabot (lår, troligen året ut), Spalt (höft) och Diehl borta; Jeltsch osäker efter cupmatchen – beslut efter lördagens träning. Mittlåset blir troligen Jaquez–Hendriks, ett försvagat försvar.",
+    "Form/tabell: Elversberg har förlorat fem av sex (senast 0-5 mot Köln). Stuttgart 9:a, El Khannouss i form."
    ],
    "lineup": "",
-   "take": "Stuttgart är rimliga favoriter mot ett formsvagt Elversberg men har ett cupmöte i benen. Strecket ligger nära oddsen, med X något överspelat (26 % mot 22 %).",
+   "take": "Stuttgarts nödlösning i mittförsvaret är en liten osäkerhet, men Elversbergs form är svag. Tvåan är något överstreckad (59 % mot 52 %) och ettan understreckad (18 % mot 25 %).",
    "suggest": [
     0,
     0,
@@ -315,8 +339,16 @@
    ],
    "sources": [
     {
-     "title": "footballpredictions.com, 2026-12-02",
-     "url": "https://footballpredictions.com/footballpredictions/bundesligapredictions/elversberg-vs-stuttgart-prediction-06-12-2026/"
+     "title": "VfB.de, 5 dec",
+     "url": "https://www.vfb.de/de/vfb/aktuell/neues/profis/2627/pressekonferenz-vor-sv-elversberg-gegen-vfb-stuttgart/"
+    },
+    {
+     "title": "Sportschau/SWR, 5 dec",
+     "url": "https://www.sportschau.de/regional/swr/swr-zwischen-saeulenbruch-und-siegesdruck-die-sorgenfalten-des-vfb-stuttgart-100.html"
+    },
+    {
+     "title": "The Stats Zone, 4 dec",
+     "url": "https://www.thestatszone.com/elversberg-vs-stuttgart-preview-team-news-prediction-246133"
     }
    ]
   },
@@ -326,12 +358,12 @@
    "away": "Nice",
    "impact": "low",
    "notes": [
-    "Hemmalag: Cornelius (höft) och Emerson (knä) borta, Kondogbia (sena) tveksam.",
-    "Bortalag: Abergel (korsband), Mendy (korsband) och Bombito (ben) borta. Wahi gjorde hattrick i 4-1-segern mot Troyes.",
-    "Form/tabell: Marseille 3:a med 21 poäng (form VVVFV, senast 2-0 mot Auxerre), Nice 6:a med 20 poäng (VVVFV). Båda lagen är i bra form."
+    "Hemmalag: Cornelius och Emerson borta. Kondogbia tränat normalt sedan torsdag och lutar åt spel; unge mittbacken Koum osäker (knä).",
+    "Bortalag: Abergel, Mendy (korsband) och Bombito (benbrott) borta; Abdul Samed och Abdelmonem osäkra enligt Sports Mole.",
+    "Form/tabell: Marseille (Genesio) 3:a med 21 p, Nice 6:a med 20 p – båda i bra form."
    ],
    "lineup": "",
-   "take": "Ett jämnt toppmöte där Marseille har hemmafördel. Streck överspelar X (28 % mot 24 %) och underspelar Nice (21 % mot 25 %), medan 1:an är korrekt streckad.",
+   "take": "Inget avgörande nytt. Ettan är överstreckad (58 % mot 49 %) och tvåan understreckad (17 % mot 26 %).",
    "suggest": [
     0,
     0,
@@ -339,8 +371,16 @@
    ],
    "sources": [
     {
-     "title": "footballpredictions.com, 2026-12-02",
-     "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/marseille-vs-nice-prediction-06-12-2026/"
+     "title": "FootMercato, 5 dec",
+     "url": "https://www.footmercato.net/a655987450817236926-om-geoffrey-kondogbia-sur-le-retour-inquietude-pour-alexi-koum"
+    },
+    {
+     "title": "Football Club de Marseille, 5 dec",
+     "url": "https://www.footballclubdemarseille.fr/om-actualites/om-quel-onze-face-nice-6-decembre-2026.html"
+    },
+    {
+     "title": "Sports Mole, 5 dec",
+     "url": "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-nice-prediction-team-news-lineups_610489.html"
     }
    ]
   },
@@ -348,23 +388,31 @@
    "n": 13,
    "home": "Rennes",
    "away": "Brest",
-   "impact": "low",
+   "impact": "medium",
    "notes": [
-    "Hemmalag: M. Camara (fotled) och Samba borta, D. Cissé tveksam.",
-    "Bortalag: Chardonnet (vad) och Le Guen (benbrott) borta.",
-    "Form/tabell: Rennes 11:e med 17 poäng och svag form (VFFOF, senast 2-3 mot Toulouse). Brest 4:a med 21 poäng och fyra raka ligasegrar (senast 1-0 mot Paris FC). Bretonskt derby."
+    "Hemmalag: NYTT – vänsterbacken Merlin borta (adduktor) och ett virus har gått genom truppen i veckan (Szymański tränade separat men väntas spela). Camara och Samba (höftoperation) borta. D. Cissé, Cresswell och Thomasson tillbaka. Interimstränaren Tambouret leder laget mitt i en tränarkris.",
+    "Bortalag: Le Guen (vadben) och Diambou (lår, troligen till 2027) borta; Chardonnet tillbaka i truppen men startar troligen inte.",
+    "Form/tabell: Rennes 11:e med 17 p och svag form. Brest 4:a med 21 p och fyra raka ligasegrar. Bretonskt derby."
    ],
    "lineup": "",
-   "take": "Formen talar för Brest, men oddsen gör ändå Rennes till favoriter på hemmaplan. Streck underspelar 1:an (41 % mot 48 %) och överspelar X (31 % mot 25 %), så hemmasegern ger spelvärde.",
+   "take": "Merlins skada, viruset och tränarkrisen gör Rennes sårbara, och det rapporteras mest i franska nischmedier. Strecket ligger nära oddsen (1 44 % mot 47 %, X 29 % mot 25 %, 2 27 % mot 28 %).",
    "suggest": [
-    0,
-    0,
-    0
+    -2,
+    1,
+    1
    ],
    "sources": [
     {
-     "title": "footballpredictions.com, 2026-12-02",
-     "url": "https://footballpredictions.com/footballpredictions/ligue1predictions/rennes-vs-brest-prediction-06-12-2026/"
+     "title": "Stade Rennais Online, 4 dec",
+     "url": "https://www.stade-rennais-online.com/Stade-rennais-Brest-Merlin-forfait-plusieurs-retours.html"
+    },
+    {
+     "title": "Footeo, 4 dec",
+     "url": "https://news.footeo.com/2026/12/04/brest-une-bonne-nouvelle-tombe-avant-le-derby-a-rennes-19396"
+    },
+    {
+     "title": "Morning-Foot, 4 dec",
+     "url": "https://morning-foot.com/ligue-1/rennes/stade-rennais-cresswell-thomasson-cisse-retours-brest/"
     }
    ]
   }
