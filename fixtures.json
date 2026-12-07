@@ -1,3 +1,218 @@
 {
- "rounds": []
+ "rounds": [
+  {
+   "id": "europatipset-2632",
+   "game": "Europatipset",
+   "draw": 2632,
+   "name": "Europatipset v 50, stänger 2026-12-09 20:44",
+   "close": "2026-12-09T20:44:00+01:00",
+   "matches": [
+    {
+     "n": 1,
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": [
+      2.28,
+      3.9,
+      3.1
+     ],
+     "streck": [
+      27,
+      29,
+      44
+     ]
+    },
+    {
+     "n": 2,
+     "home": "Liverpool",
+     "away": "Porto",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      71,
+      13,
+      16
+     ]
+    },
+    {
+     "n": 3,
+     "home": "Dortmund",
+     "away": "Inter",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      47,
+      24,
+      29
+     ]
+    },
+    {
+     "n": 4,
+     "home": "PSV Eindhoven",
+     "away": "Atlético Madrid",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": [
+      3.6,
+      4.1,
+      1.98
+     ],
+     "streck": [
+      28,
+      20,
+      52
+     ]
+    },
+    {
+     "n": 5,
+     "home": "Stuttgart",
+     "away": "Lille",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": [
+      1.74,
+      4.6,
+      4.4
+     ],
+     "streck": [
+      53,
+      25,
+      22
+     ]
+    },
+    {
+     "n": 6,
+     "home": "LASK Linz",
+     "away": "Fenerbahçe",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": [
+      2.8,
+      3.95,
+      2.43
+     ],
+     "streck": [
+      25,
+      34,
+      41
+     ]
+    },
+    {
+     "n": 7,
+     "home": "Lens",
+     "away": "Bodö/Glimt",
+     "league": "Champions League",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": [
+      2.33,
+      4,
+      2.9
+     ],
+     "streck": [
+      44,
+      28,
+      28
+     ]
+    },
+    {
+     "n": 8,
+     "home": "Southampton",
+     "away": "Burnley",
+     "league": "Championship",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": [
+      1.73,
+      4.2,
+      4.6
+     ],
+     "streck": [
+      71,
+      13,
+      16
+     ]
+    },
+    {
+     "n": 9,
+     "home": "Derby",
+     "away": "Bristol City",
+     "league": "Championship",
+     "kickoff": "2026-12-09T20:45:00+01:00",
+     "odds": [
+      2.88,
+      3.35,
+      2.55
+     ],
+     "streck": [
+      40,
+      34,
+      26
+     ]
+    },
+    {
+     "n": 10,
+     "home": "Lincoln",
+     "away": "Stoke",
+     "league": "Championship",
+     "kickoff": "2026-12-09T20:45:00+01:00",
+     "odds": [
+      3.2,
+      3.4,
+      2.38
+     ],
+     "streck": [
+      15,
+      21,
+      64
+     ]
+    },
+    {
+     "n": 11,
+     "home": "Preston",
+     "away": "Portsmouth",
+     "league": "Championship",
+     "kickoff": "2026-12-09T20:45:00+01:00",
+     "odds": [
+      3.15,
+      3.4,
+      2.4
+     ],
+     "streck": [
+      36,
+      28,
+      36
+     ]
+    },
+    {
+     "n": 12,
+     "home": "Granada",
+     "away": "Tenerife",
+     "league": "La Liga 2",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      63,
+      25,
+      12
+     ]
+    },
+    {
+     "n": 13,
+     "home": "FC Andorra",
+     "away": "Mallorca",
+     "league": "La Liga 2",
+     "kickoff": "2026-12-09T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      29,
+      18,
+      53
+     ]
+    }
+   ]
+  }
+ ]
 }
