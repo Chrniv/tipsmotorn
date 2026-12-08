@@ -1,0 +1,476 @@
+{
+ "game": "Europatipset",
+ "draw": 2632,
+ "round": "Europatipset v 50, stänger 2026-12-09 20:44",
+ "author": "Claude (schemalagd)",
+ "updatedAt": 1796719941701,
+ "checkedAt": {
+  "d": "2026-12-08T09:52:21+01:00"
+ },
+ "matches": [
+  {
+   "n": 1,
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Saka (lår, borta till ca 27/12) och Zubimendi (baksida lår) saknas. Inga avstängda; Madueke bär anfallet utan Saka.",
+    "Bortalag: Rodrygo (knä) och Asencio (stressfraktur) borta. Mbappé (lårkänning) tränade inte med laget 7/12 men väntas enligt LiveScore 8/12 vara tillgänglig. Konaté tillbaka och väntas starta.",
+    "Form/tabell: Arsenal fem raka oavgjorda i alla tävlingar men obesegrade i Europa, ca 11 p i CL. Real 15/15 i CL men 1–1 mot Athletic och 8 p efter Barcelona i ligan."
+   ],
+   "lineup": "",
+   "take": "Mbappés status är den stora frågan och avgörs först i startelvan. Strecket underspelar ettan (36 % mot 44 % i oddsen) och överspelar krysset (30 % mot 25 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 6 dec",
+     "url": "https://sportsmole.co.uk/football/arsenal/champions-league/injuries-and-suspensions/saka-zubimendi-updates-arsenal-injury-suspension-list-vs-real-madrid_610637.html"
+    },
+    {
+     "title": "Sports Mole, 7 dec",
+     "url": "https://www.sportsmole.co.uk/football/real-madrid/injury-news/injuries-and-suspensions/konate-rodrygo-asencio-updates-real-madrid-injury-suspension-news-vs-arsenal_610653.html"
+    },
+    {
+     "title": "Get Football News Spain, 7 dec",
+     "url": "https://getfootballnewsspain.com/real-madrid-star-sits-out-training-before-arsenal/"
+    },
+    {
+     "title": "LiveScore, 8 dec",
+     "url": "https://www.livescore.com/en/news/football/team/real-madrid/daily/tuesday-real-madrid-daily-news-20261208/"
+    },
+    {
+     "title": "VAVEL, 7 dec",
+     "url": "https://www.vavel.com/en/football/2026/12/07/arsenal/1282657-arsenal-owe-mikel-arteta-a-response-against-real-madrid.html"
+    },
+    {
+     "title": "UEFA.com, 7 dec",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "home": "Liverpool",
+   "away": "Porto",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Gravenberch, Ekitiké, Bradley och Leoni borta. Gakpo (vad) borta/tveksam, Frimpong (sjuk) tveksam. Barcola och Mac Allister avstängda bara i ligan och får spela. Viss rotation möjlig inför Leeds på lördag.",
+    "Bortalag: Vasco Sousa borta till januari, Smalling ej i CL-truppen, Giménez (fotled) tveksam.",
+    "Form/tabell: Liverpool föll 0–3 mot Chelsea, 5:a i CL med 12 p. Porto leder Primeira Liga, nio raka utan förlust, men 22:a i CL med 6 p och behöver poäng."
+   ],
+   "lineup": "",
+   "take": "Lång skadelista och svag senaste insats hos Liverpool, men allt var känt i helgen. Strecket överspelar ettan kraftigt (78 % mot 64 %) – tvåan och krysset är understreckade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 7 dec",
+     "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
+    },
+    {
+     "title": "Goal, 8 dec",
+     "url": "https://goal.com/en/news/liverpool-fc-porto-uefa-champions-league-preview/blt485f6051e30f2512"
+    },
+    {
+     "title": "Beloud, 7 dec",
+     "url": "https://www.beloud.com/news/151120331"
+    },
+    {
+     "title": "UEFA.com, 7 dec",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "home": "Dortmund",
+   "away": "Inter",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Svensson (höft), Ryerson och Anton (sjuka) missade Schalke-matchen och är tveksamma, Karetsas (fotled) tveksam. Reggiani, Inácio, Kaba, Can och Konstantelias borta.",
+    "Bortalag: Bastoni och Çalhanoğlu borta. Carlos Augusto (lätt vadsträckning) nytt avbräck enligt footy.de 8/12, Bisseck tveksam. Improviserad backlinje; Lautaro kan vila.",
+    "Form/tabell: Dortmund leder Bundesliga en poäng före Bayern, 10:a i CL (10 p). Inter 3–4:a i Serie A efter 4–4 mot Frosinone, 12:a i CL (9 p). Båda jagar topp 8."
+   ],
+   "lineup": "",
+   "take": "Frånvaro på båda sidor; Inters backproblem och Dortmunds sjuka spelare tar ut varandra tills startelvorna är kända. Strecket ligger nära oddsen (41/28/31 mot 38/25/37), tvåan något understreckad.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "footy.de, 7 dec",
+     "url": "https://footy.de/2026/12/07/vor-inter-kracher-bvb-bangt-um-drei-wichtige-stammspieler"
+    },
+    {
+     "title": "footy.de, 8 dec",
+     "url": "https://footy.de/2026/12/08/gute-nachrichten-fuer-den-bvb-inter-reist-mit-defensiv-sorgen-nach-dortmund"
+    },
+    {
+     "title": "Sports Mole, 7 dec",
+     "url": "https://www.sportsmole.co.uk/football/borussia-dortmund/champions-league/preview/dortmund-vs-inter-milan-prediction-team-news-lineups_610717.html"
+    },
+    {
+     "title": "Khel Now, 7 dec",
+     "url": "https://khelnow.com/football/borussia-dortmund-vs-inter-milan-preview-champions-league-202612"
+    },
+    {
+     "title": "UEFA.com, 7 dec",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "home": "PSV Eindhoven",
+   "away": "Atlético Madrid",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Mauro Júnior och Ouaissa borta; Sports Mole listar även Nagalo, Plea och Schouten. Oklart om Mijnans (vad) – källorna går isär.",
+    "Bortalag: Lookman (knä) och Sørloth borta. Le Normand, Grimaldo, Koke och Álvarez väntas tillbaka i elvan.",
+    "Form/tabell: PSV leder Eredivisie (35 p) men har bara 4 p i CL. Atlético 3:a i La Liga efter förluster mot Barça och Betis, 18:e i CL med 7 p; aldrig förlorat mot PSV på sju möten."
+   ],
+   "lineup": "",
+   "take": "Inga färska nyheter. Strecket överspelar tvåan (58 % mot 49 %) och underspelar ettan (17 % mot 28 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 7 dec",
+     "url": "https://www.sportsmole.co.uk/football/atletico-madrid/champions-league/preview/psv-vs-atletico-prediction-team-news-lineups_610691.html"
+    },
+    {
+     "title": "UEFA.com, 7 dec",
+     "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "home": "Stuttgart",
+   "away": "Lille",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Spalt, Mittelstädt, Jeltsch och Chabot skadade enligt starting11; Stergiou, Drljača och Zagadou utanför truppen.",
+    "Bortalag: Igamane, Nianzou, Santos (korsband) och Ueda borta. Inga avstängningar hittade.",
+    "Form/tabell: Stuttgart i svag form (2–5 mot Elversberg 6/12), 12:a i Bundesliga och 17:e i CL (7 p). Lille 6:a i Ligue 1, 29:e i CL (4 p). Båda behöver poäng."
+   ],
+   "lineup": "",
+   "take": "Inga färska nyheter, men Stuttgarts form är svag. Strecket överspelar ettan (66 % mot 54 %) – krysset och tvåan är understreckade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, dec",
+     "url": "https://starting11.com/es/fixtures/vfb-stuttgart-vs-lille"
+    },
+    {
+     "title": "FotMob Stuttgart, 8 dec",
+     "url": "https://www.fotmob.com/teams/10269/overview"
+    },
+    {
+     "title": "FotMob Lille, 7 dec",
+     "url": "https://www.fotmob.com/teams/8639/overview/lille"
+    },
+    {
+     "title": "Bundesliga.com CL-tabell, 7 dec",
+     "url": "https://www.bundesliga.com/en/champions-league/matchday/2026-2027/6/vfb-stuttgart-vs-losc-lille-metropole/table"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "home": "LASK Linz",
+   "away": "Fenerbahçe",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Harakaté (korsband) och Andrade (fotled) borta; Cheikne och Smakaj utanför truppen.",
+    "Bortalag: Oosterwolde, Asensio och Aké borta; Diouf och İrfan Can utanför truppen. Tränare Emre Belözoğlu sedan november. Trabzonspor 13/12 kan ge viss rotation (obekräftat).",
+    "Form/tabell: LASK 3:a i österrikiska ligan och i god form, 21:a i CL (6 p). Fenerbahçe 5:a i Süper Lig, 16:e i CL (8 p). Båda slåss om topp 24."
+   ],
+   "lineup": "",
+   "take": "Inga färska nyheter. Strecket överspelar tvåan (49 % mot 41 %) och underspelar ettan (24 % mot 34 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, dec",
+     "url": "https://starting11.com/fixtures/lask-linz-vs-fenerbahce"
+    },
+    {
+     "title": "Milli Gazete, 3 dec",
+     "url": "https://www.milligazete.com.tr/lask-linz-fenerbahce-maci-hangi-gun-saat-kacta-9-aralik-sampiyonlar-ligi-trt-1-yayin-bilgileri"
+    },
+    {
+     "title": "FotMob LASK, 7 dec",
+     "url": "https://www.fotmob.com/teams/9977/overview/lask"
+    },
+    {
+     "title": "FotMob Fenerbahçe, 7 dec",
+     "url": "https://www.fotmob.com/teams/8695/overview/fenerbahce"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "home": "Lens",
+   "away": "Bodö/Glimt",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Nawrocki, Sima, Édouard och Aguilar skadade, Baidoo sjuk, Soares tveksam. Rotation möjlig inför Nice 12/12.",
+    "Bortalag: Mikkelsen (ljumske) och Evjen (knä) borta, Kitolano tveksam. Leder Eliteserien med 71 p mot Vikings 68 inför sista omgången 13/12 – guldet ej klart.",
+    "Form/tabell: Lens 34:e i CL (3 p), fyra raka CL-förluster inkl. 1–9 mot Como, i praktiken utslaget; 11:a i Ligue 1. Bodø 20:e i CL (7 p), stark ligaform."
+   ],
+   "lineup": "",
+   "take": "Lens har lite att spela för och stor frånvaro, men Bodø kan prioritera guldmatchen. Kolla startelvorna. Strecket ligger nära oddsen (41/23/36 mot 43/24/33).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, dec",
+     "url": "https://starting11.com/fixtures/lens-vs-bodo-glimt"
+    },
+    {
+     "title": "UEFA.com (fr), 4 dec",
+     "url": "https://fr.uefa.com/uefachampionsleague/news/02ac-223abde42b81-f3f07a04e5c7-1000--ligue-des-champions-journee-6-les-faits-et-stats-de-lens-/"
+    },
+    {
+     "title": "FotMob Lens, 8 dec",
+     "url": "https://www.fotmob.com/uk/teams/8588/overview/lens"
+    },
+    {
+     "title": "FotMob Bodø/Glimt, 8 dec",
+     "url": "https://www.fotmob.com/th/teams/8402/overview"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "home": "Southampton",
+   "away": "Burnley",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Ryan Manning avstängd (gula kort), Sanda tveksam. Downes tillbaka efter avstängning. Laget roterar ofta.",
+    "Bortalag: Lång frånvarolista: Trésor, Broja, Barnes, Satpaev, Obafemi, Amos, Mejbri, Sambo och Larsen.",
+    "Form/tabell: Southampton i toppstriden men föll 1–4 mot Wolves 5/12. Burnley i botten med bara två ligasegrar, senast 1–1 mot Preston."
+   ],
+   "lineup": "",
+   "take": "Inget nytt utöver Mannings avstängning. Strecket överspelar ettan kraftigt (81 % mot 56 %) – krysset och tvåan är tydligt understreckade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, 7 dec",
+     "url": "https://starting11.com/fixtures/southampton-vs-burnley"
+    },
+    {
+     "title": "Sports Mole, 6 dec",
+     "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-southampton-prediction-team-news-lineups_610344.html"
+    },
+    {
+     "title": "Sports Mole, 7 dec",
+     "url": "https://www.sportsmole.co.uk/football/burnley/preview/burnley-vs-preston-prediction-team-news-lineups_610455.html"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "home": "Derby",
+   "away": "Bristol City",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Ozoh avstängd enligt starting11 (gula kort; status något osäker). Skadade: Wilson, Meister, Forsyth, Taylor, Murkin, Travis och Langås. Agyemang, Clarke och Szmodics tillbaka.",
+    "Bortalag: Pring och McNally borta; Atkinson (krock med stolpen) och Eissat (avstängd 5/12) oklara. Tränaren Skubala under hård press efter 2–4 mot Swansea.",
+    "Form/tabell: Derby sist men tog 1–1 hos serieledande Middlesbrough. Bristol City sex matcher utan seger (fem förluster), ca fem poäng över strecket."
+   ],
+   "lineup": "",
+   "take": "Bristol City i fritt fall; ett tränarbyte före matchen vore ny information. Strecket överspelar ettan (43 % mot 35 %) och underspelar tvåan (28 % mot 36 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, 7 dec",
+     "url": "https://starting11.com/fixtures/derby-vs-bristol-city"
+    },
+    {
+     "title": "Sky Sports, 5 dec",
+     "url": "https://www.skysports.com/football/middlesbrough-vs-derby/report/560719"
+    },
+    {
+     "title": "Sky Sports, 5 dec",
+     "url": "https://www.skysports.com/football/bristol-city-vs-swansea-city/report/560715"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "home": "Lincoln",
+   "away": "Stoke",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Darikwa borta länge (korsband), i övrigt frisk trupp. Cohen sparkad i slutet av november; Shaun Pearson tillfällig tränare.",
+    "Bortalag: Cissé borta, Soumaré tveksam, Ampah borta inför helgen. Tränare Mark Robins.",
+    "Form/tabell: Lincoln 21:a, en seger på elva, 2–3 mot Cardiff. Stoke 3:a efter 1–0 mot QPR, fem segrar på sex."
+   ],
+   "lineup": "",
+   "take": "Inga färska nyheter. Strecket överspelar tvåan kraftigt (75 % mot 41 %) – ettan (11 % mot 30 %) och krysset är klart understreckade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, 7 dec",
+     "url": "https://starting11.com/fixtures/lincoln-vs-stoke-city"
+    },
+    {
+     "title": "Sky Sports, 5 dec",
+     "url": "https://www.skysports.com/football/cardiff-vs-lincoln/report/560717"
+    },
+    {
+     "title": "Sky Sports, 5 dec",
+     "url": "https://www.skysports.com/football/stoke-vs-qpr/report/560723"
+    },
+    {
+     "title": "Sports Mole, 4 dec",
+     "url": "https://www.sportsmole.co.uk/football/stoke-city/preview/stoke-vs-qpr-prediction-team-news-lineups_610415.html"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "home": "Preston",
+   "away": "Portsmouth",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Jordan Thompson avstängd. McCann, Gibbs, Erabi, Kenny, Valentín och Gibson skadade; Lindsay (hjärnskakning) och Mills oklara.",
+    "Bortalag: Stor försvarskris: Dia avstängd efter utvisning mot West Brom, och enligt The News kanske bara en frisk försvarare. Lång skadelista (bl.a. Bielica, Shaughnessy, Ogilvie, Swift, Waddingham).",
+    "Form/tabell: Preston i nedflyttningsstriden men fyra matcher utan förlust. Portsmouth 13:e, två raka förluster."
+   ],
+   "lineup": "",
+   "take": "Portsmouths försvarskris är känd sedan helgen men kan vara underskattad; bekräftas den i startelvan talar det för ettan. Strecket ligger jämnt (35/32/33) medan oddsen favoriserar tvåan (41 %).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, 7 dec",
+     "url": "https://starting11.com/fixtures/preston-vs-portsmouth"
+    },
+    {
+     "title": "The News Portsmouth, 5 dec",
+     "url": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-fc-news-pompey-west-brom-championship-9487919"
+    },
+    {
+     "title": "Sports Mole, 3 dec",
+     "url": "https://www.sportsmole.co.uk/football/portsmouth/preview/portsmouth-vs-west-brom-prediction-team-news-lineups_610438.html"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "home": "Granada",
+   "away": "Tenerife",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Granada (Pacheta) obesegrade i sex raka, senast 0–0 mot Sporting. Ingen aktuell skadelista hittad.",
+    "Bortalag: Anfallsnavet Enric Gallego fick direkt rött mot Eldense 5/12 och väntas saknas. Fyra matcher på tolv dagar – viss rotation möjlig.",
+    "Form/tabell: Granada på playoffplats. Tenerife 15:e, en ligaseger på sex. Uppskjuten match efter Jesús de Miguels död – känslig stämning."
+   ],
+   "lineup": "",
+   "take": "Gallegos avstängning försvagar Tenerife men är känd sedan helgen. Strecket överspelar ettan kraftigt (81 % mot 48 %) – krysset och tvåan är understreckade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 7 dec",
+     "url": "https://www.sportsmole.co.uk/football/segunda-division/granada-vs-tenerife_game_261806.html"
+    },
+    {
+     "title": "Radio Marca Tenerife, 6 dec",
+     "url": "https://radiomarcatenerife.com/2026/12/cervera-pierde-a-su-referencia-ofensiva/"
+    },
+    {
+     "title": "Radio Marca Tenerife, dec",
+     "url": "https://radiomarcatenerife.com/2026/12/cuatro-partidos-para-el-cd-tenerife-antes-de-cerrar-el-ano/"
+    },
+    {
+     "title": "El Gol Digital, 5 dec",
+     "url": "https://www.elgoldigital.com/futbol/tenerife/tenerife-eldense-resultado-cronica-gallego-roberto-lopez-jornada-17/"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "home": "FC Andorra",
+   "away": "Mallorca",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Målvakten Owono avstängd (12 matcher). Le Normand skadad enligt 4/12. Bröt förlustsviten med 1–0 mot Oviedo.",
+    "Bortalag: Vann 1–0 mot Celta Fortuna efter fyra raka oavgjorda. Tränaren Luis García sitter löst. Puigmal bör vara tillbaka efter avstängning (obekräftat).",
+    "Form/tabell: Andorra 21:a (14 p), på nedflyttningsplats. Mallorca 6:a (28 p), strax utanför playoff efter Córdobas seger."
+   ],
+   "lineup": "",
+   "take": "Inga färska nyheter. Strecket överspelar tvåan kraftigt (61 % mot 35 %) – ettan (15 % mot 37 %) är klart understreckad. Konstgräs i Encamp.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Última Hora, 8 dec",
+     "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/08/2765263/andorra-impulso-para-levantar-vuelo.html"
+    },
+    {
+     "title": "Última Hora, 7 dec",
+     "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/07/2765713/real-mallorca-sale-del-playoff-ascenso.html"
+    },
+    {
+     "title": "Última Hora, 6 dec",
+     "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/06/2764975/valjent-salva-cabeza-luis-garcia.html"
+    },
+    {
+     "title": "El Gol Digital, 5 dec",
+     "url": "https://www.elgoldigital.com/futbol/oviedo/andorra-real-oviedo-resultado-cronica-hugo-lopez-raul-gonzalez-jornada-17/"
+    },
+    {
+     "title": "LaLiga, 7 dec",
+     "url": "https://www.laliga.com/en-GB/match/temporada-2026-2027-laliga-hypermotion-fc-andorra-rcd-mallorca-13"
+    }
+   ]
+  }
+ ]
+}
