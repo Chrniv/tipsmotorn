@@ -3,9 +3,10 @@
  "draw": 2632,
  "round": "Europatipset v 50, stänger 2026-12-09 20:44",
  "author": "Claude (schemalagd)",
- "updatedAt": 1796806295792,
+ "updatedAt": 1796843414280,
  "checkedAt": {
-  "d": "2026-12-09T09:51:35+01:00"
+  "d": "2026-12-09T09:51:35+01:00",
+  "l": "2026-12-09T20:10:14+01:00"
  },
  "matches": [
   {
@@ -18,14 +19,30 @@
     "Bortalag: Mbappé (vänster ben) uttagen och gav enligt Mourinho 'en positiv signal' – han spelar om han inte själv säger nej. Rüdiger reste men missade öppna delen av träningen 7–8/12 (tveksam). Rodrygo och Asencio borta, Konaté tillbaka.",
     "Form/tabell: Arsenal fem raka oavgjorda men 20 CL-matcher utan förlust. Real 15/15 i CL men 1–1 mot Athletic och 8 p efter i ligan; tränaren Mourinho under press kring Vinícius och Bernardo."
    ],
-   "lineup": "",
-   "take": "Mbappé ser ut att spela, vilket stärker Real något jämfört med igår, men det är fortfarande obekräftat tills startelvan. Strecket underspelar ettan (36 % mot 44 % i oddsen) och överspelar krysset (30 % mot 25 %).",
+   "lineup": "Arsenal: Raya; Timber, Konsa, Gabriel, Hincapié; Rice, Lewis-Skelly, Ødegaard; Madueke, Tzolis, Gyökeres – Saliba, Eze, Havertz och Merino på bänken. Real: Mbappé startar, Vinícius på bänken; Courtois, Valverde, Huijsen, Cucurella, Tchouaméni, Camavinga, Güler, Bellingham, Diomande (uppgifter om Rüdiger/Konaté går isär).",
+   "take": "Vinícius på bänken är en färsk försvagning för Real, medan Arsenal roterar men har kärnan kvar. Liten justering mot ettan; strecket underspelar redan ettan (36 % mot 44 %).",
    "suggest": [
+    1,
     0,
-    0,
-    0
+    -1
    ],
    "sources": [
+    {
+     "title": "now.arsenal, 9 dec",
+     "url": "https://www.nowarsenal.com/fixtures/arsenal-line-up-vs-real-madrid-confirmed-as-mikel-arteta-makes-five-changes/"
+    },
+    {
+     "title": "Madrid Universal, 9 dec",
+     "url": "https://madriduniversal.com/confirmed-real-madrid-starting-lineup-against-arsenal-mbappe-in-vinicius-out/"
+    },
+    {
+     "title": "SportsDunia, 9 dec",
+     "url": "https://www.sportsdunia.com/football-news/real-madrid-lineup-vs-arsenal-confirmed-ucl-9th-december-2026"
+    },
+    {
+     "title": "Yahoo Sports, 9 dec",
+     "url": "https://sports.yahoo.com/soccer/articles/confirmed-lineups-arsenal-vs-real-185354721.html"
+    },
     {
      "title": "Sports Mole, 8 dec",
      "url": "https://www.sportsmole.co.uk/football/arsenal/champions-league/news/bad-and-great-news-for-arsenal-as-arteta-gives-zubimendi-update_610772.html"
@@ -52,20 +69,28 @@
    "n": 2,
    "home": "Liverpool",
    "away": "Porto",
-   "impact": "medium",
+   "impact": "high",
    "notes": [
     "Hemmalag: Gakpo tränade med laget 8/12 och kan göra comeback; Frimpong tillbaka i träning. Gravenberch (häl), Ekitiké, Bradley och Leoni borta; Chiesa och Endo ej i CL-truppen. Barcola och Mac Allister avstängda bara mot Leeds – får spela.",
     "Bortalag: Giménez och Vasco Sousa skadade, Smalling ej uttagen i 24-mannatruppen.",
     "Form/tabell: Liverpool (tränare Iraola) föll 0–3 mot Chelsea, 5:a i CL (12 p). Porto leder Primeira Liga men 22:a i CL (6 p) och behöver poäng."
    ],
-   "lineup": "",
-   "take": "Liverpool får tillbaka Gakpo och Frimpong, Porto saknar sin anfallare Giménez – små plus för ettan men kända sedan igår. Strecket överspelar ettan kraftigt (78 % mot 64 %); krysset och tvåan är understreckade.",
+   "lineup": "Liverpool kraftigt roterat: Alisson; Araujo, Gomez, Jacquet, Tsimikas; Mac Allister, Nyoni; Barcola, Wirtz, Ngumoha, Koumas. Szoboszlai, Isak, Gakpo, Frimpong och Kerkez på bänken, Van Dijk inte i truppen.",
+   "take": "Stor rotation hos Liverpool med unga Nyoni, Koumas och Ngumoha från start och Van Dijk borta – sannolikt inte prisat. Strecket överspelar redan ettan kraftigt (78 % mot 64 %); flytta mot kryss och tvåa.",
    "suggest": [
-    0,
-    0,
-    0
+    -4,
+    2,
+    2
    ],
    "sources": [
+    {
+     "title": "Inside Futbol, 9 dec",
+     "url": "https://insidefutbol.com/2026/12/09/alexander-isak-on-bench-liverpool-team-vs-fc-porto-confirmed/734859/"
+    },
+    {
+     "title": "Liverpool.com, 9 dec",
+     "url": "https://www.liverpool.com/liverpool-fc-news/features/team-confirmed-porto-nyoni-koumas-35033211"
+    },
     {
      "title": "Liverpool FC, 8 dec",
      "url": "https://www.liverpoolfc.com/news/liverpool-v-fc-porto-team-news-champions-league"
@@ -90,14 +115,18 @@
     "Bortalag: Bastoni, Çalhanoğlu och Carlos Augusto (borta till ca 22/12) saknas – båda vänstra mittbackarna borta. Väntad elva 3-5-2 med Akanji/Bisseck bak och Lautaro + Pio Esposito på topp, Thuram på bänken.",
     "Form/tabell: Dortmund leder Bundesliga men förlorat mot Leverkusen och åkt ur cupen (2–5 mot Frankfurt); 10 p i CL. Inter släppt in 11 mål på tre matcher (1–3, 4–4, 4–4), 9 p i CL."
    ],
-   "lineup": "",
-   "take": "Inters försvar är försvagat och i dålig form, Dortmund har också avbräck. Inget nytt sedan igår som flyttar oddsen. Strecket ligger nära oddsen (41/28/31 mot 38/25/37), tvåan något understreckad.",
+   "lineup": "Dortmund: Kobel; Gadou, Mane, Schlotterbeck; Ryerson, Nmecha, Veerman, Bensebaini; Nwaneri, Chukwuemeka; Guirassy. Inter (3-5-2): J. Martínez; Pavard, Akanji, Bisseck; Diouf, Barella, Sučić, Zieliński, Dimarco; Thuram, Lautaro.",
+   "take": "Ryerson tillbaka hos Dortmund; Inter startar Thuram i stället för Pio Esposito och byter målvakt till Martínez – inga stora överraskningar. Strecket nära oddsen (41/28/31 mot 38/25/37).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Gianluca Di Marzio, 9 dec",
+     "url": "https://www.gianlucadimarzio.com/news-calcio/borussia-dortmund-inter-formazioni-ufficiali-champions-league-2026-2027-500507"
+    },
     {
      "title": "FC Inter 1908, 8 dec",
      "url": "https://www.fcinter1908.it/formazioni/fcin1908-borussia-dortmund-inter-le-probabili-formazioni-chivu-cambia-in-ogni-reparto/"
@@ -130,7 +159,7 @@
     "Bortalag: Lookman (knä) och Sørloth borta. Le Normand, Grimaldo, Koke och Álvarez väntas tillbaka.",
     "Form/tabell: PSV leder Eredivisie (vann 2–1 mot AZ) men bara 4 p i CL. Atlético 3:a i La Liga efter två ligaförluster, 18:e i CL (7 p)."
    ],
-   "lineup": "",
+   "lineup": "Inte bekräftat vid kontrollen; väntad PSV-elva med Pepi på topp i stället för Mijnans.",
    "take": "Mijnans frånvaro är ett avbräck för PSV men känd sedan helgen. Strecket överspelar tvåan (58 % mot 49 %) och underspelar ettan (17 % mot 28 %).",
    "suggest": [
     0,
@@ -138,6 +167,10 @@
     0
    ],
    "sources": [
+    {
+     "title": "opstellingvandaag.nl, 8 dec",
+     "url": "https://opstellingvandaag.nl/champions-league/psv-atletico-madrid-09-12-2026/"
+    },
     {
      "title": "PSVFans, 8 dec",
      "url": "https://www.psvfans.nl/bosz-vertelt-over-blessure-mijnans-dan-houd-je-je-hart-vast/"
@@ -162,14 +195,18 @@
     "Bortalag: Igamane, Nianzou, Santos (korsband) och Ueda borta enligt tidigare uppgifter.",
     "Form/tabell: Stuttgart föll 2–5 mot Elversberg, 17:e i CL (7 p). Lille 29:e i CL (4 p, 6–11 i mål). Båda behöver poäng."
    ],
-   "lineup": "",
-   "take": "Stuttgarts försvarsproblem är det tydligaste minuset; avgörs i startelvan. Strecket överspelar ettan (66 % mot 54 %) – krysset och tvåan är understreckade.",
+   "lineup": "Stuttgart: Seimen; Al-Dakhil, Jaquez, Hendriks; Vagnoman, Nartey, Stiller, Führich, El Khannouss, Undav; Demirović – Hendriks startar, Jeltsch på bänken, Mittelstädt saknas. Lille: Özer; Ngoy, Alexsandro, Cossier, Perraud; Mukau, Bentaleb, Diaoune, André, Haraldsson; Ueda.",
+   "take": "Hendriks hann bli klar, men Stuttgart saknar fortfarande Mittelstädt – ungefär som väntat. Strecket överspelar ettan (66 % mot 54 %).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "kicker, 9 dec",
+     "url": "https://www.kicker.de/stuttgart-gegen-lille-2026-champions-league-5264441/aufstellung"
+    },
     {
      "title": "Absolut Fussball, 8 dec",
      "url": "https://www.absolutfussball.com/deutschland/vfb-stuttgart/vfb-gegen-lille-hoeness-plant-ohne-mittelstaedt-jeltsch-und-hendriks-94629227.html"
@@ -188,20 +225,24 @@
    "n": 6,
    "home": "LASK Linz",
    "away": "Fenerbahçe",
-   "impact": "low",
+   "impact": "medium",
    "notes": [
     "Hemmalag: Andrade borta, målvakten Jungwirth tveksam. Harakaté (korsband) borta sedan tidigare.",
     "Bortalag: Asensio och Mimović inte med i 22-mannatruppen; Aké och İrfan Can är med. Oosterwolde saknas i truppen. Tränare Emre Belözoğlu.",
     "Form/tabell: LASK 21:a i CL (6 p). Fenerbahçe 16:e (8 p) men bara en seger på de 13 senaste bortamatcherna."
    ],
-   "lineup": "",
-   "take": "Inga avgörande nyheter; Fenerbahçes svaga bortaform talar lite emot den streckade tvåan. Strecket överspelar tvåan (49 % mot 41 %) och underspelar ettan (24 % mot 34 %).",
+   "lineup": "Fenerbahçe: Ederson; Mert, Škriniar, Aké, Brown; Kanté, İsmail, Guendouzi; Nene, Greenwood, Muriqi – Kerem, Lukaku, Semedo och Oğuz på bänken. LASK: Schützenauer; Mbuyamba, Tornich, Freckleton, Jørgensen; Horvath, Bogarde, Dibango; Usor, Adeniran, Ljubičić.",
+   "take": "Fenerbahçe bänkar Kerem och Lukaku – en viss försvagning av den streckade tvåan. Strecket överspelar redan tvåan (49 % mot 41 %).",
    "suggest": [
+    1,
     0,
-    0,
-    0
+    -1
    ],
    "sources": [
+    {
+     "title": "Politikam, 9 dec",
+     "url": "https://www.politikam.com/lask-fenerbahce-macinda-ilk-11ler-aciklandi-mert-muldur-guendouzi-ve-nene-sahada-kerem-ile-lukaku-yedekte"
+    },
     {
      "title": "Sporx, 8 dec",
      "url": "https://www.sporx.com/www.sporx.com/fenerbahce-nin-lask-linz-kadrosu-belli-oldu-iki-eksik-SXHBQ1185737SXQ"
@@ -226,14 +267,18 @@
     "Bortalag: Mikkelsen och Evjen borta enligt tidigare uppgifter. Leder Eliteserien inför sista omgången 13/12 – rotation möjlig men inget bekräftat.",
     "Form/tabell: Lens 34:e i CL (3 p) efter fyra raka förluster. Bodø 20:e (7 p)."
    ],
-   "lineup": "",
-   "take": "Lens trupp är betydligt friskare än igår antogs, vilket stärker ettan något. Strecket ligger nära oddsen (41/23/36 mot 43/24/33).",
+   "lineup": "Lens (3-4-3): Risser; Ganiou, Baidoo, Todibo; Abdulhamid, Bulatović, Titraoui, Udol; Thauvin, Ivanović, Sotoca. Bodø/Glimt: Haikin; Bjørkan, Aleesami, Bjørtuft, Sjøvold; Fet, Berg, Auklend; Hauge, Brynhildsen, Blomberg – ingen tydlig rotation.",
+   "take": "Bodø ställer upp med sin ordinarie stomme trots ligafinalen; inget som flyttar oddsen. Strecket nära oddsen (41/23/36 mot 43/24/33).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Africa Top Sports, 9 dec",
+     "url": "https://africatopsports.com/football/ligue-des-champions-uefa-le-rc-lens-et-bodo-glimt-devoilent-leurs-compositions/"
+    },
     {
      "title": "Lensois.com, 8 dec",
      "url": "https://www.lensois.com/rc-lens-bodo-glimt-un-groupe-lensois-avec-baidoo-hazard-et-antonio-de-retour-pour-la-ligue-des-champions/"
@@ -262,7 +307,7 @@
     "Bortalag: Lång skadelista; Ekdal tveksam efter att ha gått av mot Preston. Ramsey och Amdouni kan starta. Tränare Celestini.",
     "Form/tabell: Southampton 7:a, föll 1–4 mot Wolves, två segrar på sex. Burnley bara två ligasegrar."
    ],
-   "lineup": "",
+   "lineup": "Inte bekräftat vid kontrollen.",
    "take": "Downes borta är ett avbräck på mittfältet men Southampton är starka hemma. Strecket överspelar ettan kraftigt (81 % mot 56 %) – krysset och tvåan är tydligt understreckade.",
    "suggest": [
     0,
@@ -290,14 +335,18 @@
     "Bortalag: Eile skadad mot Swansea, Atkinson väntas tillbaka. Tickle i mål. Skubala väntas sitta kvar matchen men kan ryka inom några dagar.",
     "Form/tabell: Derby i nedflyttningszonen (12 p, två segrar). Bristol City sex utan seger, fem förluster."
    ],
-   "lineup": "",
-   "take": "Två tränare under hård press och båda i dålig form. Strecket överspelar ettan (43 % mot 35 %) och underspelar tvåan (28 % mot 36 %).",
+   "lineup": "Derby: Zetterström; Clarke, Agyemang, Clark, Morris, Robinson, Mowatt, Ward, Hedges, Sanderson, Fraulo – fyra byten, Agyemang startar för första gången sedan april, Mowatt in för Ozoh. Bristol Citys elva ej hittad.",
+   "take": "Väntade byten hos Derby; inget som ändrar bilden. Strecket överspelar ettan (43 % mot 35 %).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Derby County, 9 dec",
+     "url": "https://www.dcfc.co.uk/news/2026/12/team-news-derby-county-vs-bristol-city-202627"
+    },
     {
      "title": "Sports Mole, 8 dec",
      "url": "https://www.sportsmole.co.uk/football/bristol-city/preview/derby-vs-bristol-city-prediction-team-news-lineups_610657.html"
@@ -322,14 +371,18 @@
     "Bortalag: Soumaré och Cissé skadade. Väntas spela samma elva som slog QPR. Tränare Mark Robins.",
     "Form/tabell: Lincoln fem förluster och en oavgjord på sex, en poäng över strecket. Stoke delar toppen (38 p), fyra segrar på sex."
    ],
-   "lineup": "",
-   "take": "Tränarbytet hos Lincoln är den enda nyheten och är svårt för oddsen att prisa. Strecket överspelar tvåan kraftigt (75 % mot 41 %) – ettan (11 % mot 30 %) och krysset är klart understreckade.",
+   "lineup": "Lincoln (Sheehans första match): Wickens; Reach, Coubis, Hackett, Bradley, Jefferies, House, Varfolomeev, Elerewe, Oyegoke, Draper – Ladefoged, Konak och Ogbene på bänken. Stokes elva ej hittad.",
+   "take": "Tre byten i Sheehans debut, Ladefoged på bänken. Strecket överspelar tvåan kraftigt (75 % mot 41 %).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Lincoln City, 9 dec",
+     "url": "https://www.weareimps.com/news/team-news-stoke-city-h"
+    },
     {
      "title": "Sports Mole, 8 dec",
      "url": "https://www.sportsmole.co.uk/football/stoke-city/preview/lincoln-vs-stoke-prediction-team-news-lineups_610685.html"
@@ -354,7 +407,7 @@
     "Bortalag: 13 spelare otillgängliga enligt Lancashire Post; Dia avstängd. Zak Swanson väntas få hoppa in i backlinjen och Brentford-lånet Benjy Arthur är tillbaka från skada.",
     "Form/tabell: Preston i nedflyttningsstriden men fyra matcher utan förlust. Portsmouth 13:e, två raka förluster."
    ],
-   "lineup": "",
+   "lineup": "Inte bekräftat vid kontrollen.",
    "take": "Portsmouths försvarskris kvarstår och talar för ettan, men är känd sedan helgen. Strecket ligger jämnt (35/32/33) medan oddsen favoriserar tvåan (41 %).",
    "suggest": [
     0,
@@ -390,7 +443,7 @@
     "Bortalag: Skyttekungen Enric Gallego avstängd (rött kort 5/12). Gomis väntas leda anfallet. Tre ligamatcher utan seger (2 av 9 p).",
     "Form/tabell: Granada på playoffplats. Tenerife 15:e (20 p), fem poäng över strecket. Uppskjuten match efter Jesús de Miguels död."
    ],
-   "lineup": "",
+   "lineup": "Inte bekräftat vid kontrollen.",
    "take": "Granada saknar tre ytterbackar men har stark form; Tenerife utan Gallego. Allt känt sedan helgen. Strecket överspelar ettan kraftigt (81 % mot 48 %) – krysset och tvåan är understreckade.",
    "suggest": [
     0,
@@ -422,7 +475,7 @@
     "Bortalag: Jan Salas, Lunas, Antonio Sánchez, Morlanes och Roca borta; Raíllo reser inte (knä, försiktighet). Tränaren Luis García sitter löst.",
     "Form/tabell: Andorra 21:a (14 p). Mallorca 6:a (28 p), strax utanför playoff. Kallt i Andorra, konstgräs."
    ],
-   "lineup": "",
+   "lineup": "Inte bekräftat vid kontrollen.",
    "take": "Mallorca saknar flera spelare inklusive Morlanes och Raíllo, men det mesta var känt. Strecket överspelar tvåan kraftigt (61 % mot 35 %) – ettan (15 % mot 37 %) är klart understreckad.",
    "suggest": [
     0,
