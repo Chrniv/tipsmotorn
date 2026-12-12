@@ -3,9 +3,9 @@
  "draw": 4983,
  "round": "Stryktipset v 50, stänger 2026-12-12 15:59",
  "author": "Claude (schemalagd)",
- "updatedAt": 1796979433311,
+ "updatedAt": 1797065844373,
  "checkedAt": {
-  "d": "2026-12-11T09:57:13+01:00"
+  "d": "2026-12-12T09:57:24+01:00"
  },
  "matches": [
   {
@@ -14,12 +14,12 @@
    "away": "Chelsea",
    "impact": "low",
    "notes": [
-    "Hemmalag: Kovacic (muskel) spelar troligen inte. Nunes (känning) spelade 66 min mot Barcelona i tisdags. Uppgifter om att Cherki är sjuk och Anderson (höft) är skadad finns bara hos starting11 och är osäkra. Rotation möjlig efter 1–2 mot Barcelona i CL.",
-    "Bortalag: James, Hato och Anselmino är borta. João Pedro (lår) hinner troligen inte bli klar och Lacroix är tveksam. Chelsea har inte spelat i veckan och är utvilade.",
-    "Form/tabell: City 2:a (27 p) men bara 1 vinst på de senaste 7 ligamatcherna, senast 1–1 mot Brentford. Chelsea 7:a (22 p) efter två raka vinster, men 4 förluster på 6 bortamatcher."
+    "Hemmalag: Kovacic (muskel) är fortsatt tveksam. Semenyo är tillbaka efter knäskadan. Nunes och Khusanov startade mot Barcelona i CL, så viss rotation är möjlig. Uppgifterna om att Cherki är sjuk och Anderson skadad är fortfarande obekräftade. Maresca möter sin gamla klubb.",
+    "Bortalag: Lacroix (baksida lår) är tillbaka i truppen enligt Alonsos presskonferens på fredagen. James, Hato, Anselmino och João Pedro är borta, och João Pedro väntas tillbaka i träning först nästa vecka. Chelsea har inte spelat i veckan och är utvilade.",
+    "Form/tabell: City 2:a (27 p) men bara 1 vinst på de senaste 7 ligamatcherna, senast 1–2 mot Barcelona i CL. Chelsea 7:a (22 p) efter två raka vinster, men 4 förluster på 6 bortamatcher."
    ],
    "lineup": "",
-   "take": "Inga nya stora avbräck. Strecket underbetar 1:an (57 % mot oddsens 62 %), så 1:an är spelvärd som singel/spik.",
+   "take": "Det finns små plus åt båda hållen: Lacroix är tillbaka för Chelsea och Semenyo för City. Det ändrar inte bilden. Strecket underbetar 1:an (57 % mot oddsens 62 %), så 1:an är spelvärd.",
    "suggest": [
     0,
     0,
@@ -27,20 +27,24 @@
    ],
    "sources": [
     {
+     "title": "Sports Mole, 11 dec",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/hes-in-the-squad-alonso-delivers-major-chelsea-injury-boost-ahead-of-man-city-game_611008.html"
+    },
+    {
+     "title": "Evening Standard/Yahoo, 11 dec",
+     "url": "https://sports.yahoo.com/articles/man-city-xi-vs-chelsea-204255867.html"
+    },
+    {
+     "title": "ESPN, 11 dec",
+     "url": "https://espn.com/soccer/story/_/id/50740391/manchester-city-vs-chelsea-team-news-injury-updates"
+    },
+    {
      "title": "Sports Mole, 10 dec",
      "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-chelsea-prediction-team-news-lineups_610876.html"
     },
     {
-     "title": "Sports Mole, 8 dec",
-     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-handed-major-injury-boost-ahead-of-man-city-pl-clash_610764.html"
-    },
-    {
      "title": "The Analyst, 10 dec",
      "url": "https://theanalyst.com/articles/man-city-vs-chelsea-prediction-premier-league-preview-12-2026"
-    },
-    {
-     "title": "Man City, 9 dec",
-     "url": "https://www.mancity.com/news/mens/city-v-chelsea-match-preview-pl-12-dec-63932350"
     }
    ]
   },
@@ -50,33 +54,37 @@
    "away": "Leeds",
    "impact": "high",
    "notes": [
-    "Hemmalag: Mac Allister (gula kort) och Barcola (rött kort) är avstängda. Ekitike, Bradley, Leoni och Jaros är borta. Van Dijk (svullet knä, missade CL) och Gravenberch (häl) är tveksamma. Laget förlorade 1–2 mot Porto i onsdags och risken för trötthet är stor.",
-    "Bortalag: Dan James och Mateo Joseph är borta. Okafor (vad) är tveksam och Harry Wilson är alternativet. Leeds har inte spelat i veckan.",
+    "Hemmalag: Mac Allister (gula kort) och Barcola (rött kort) är avstängda. Gravenberch (häl) är borta enligt Iraola på fredagen, liksom Ekitike, Bradley, Leoni och Jaros. Van Dijk (knä) tränade inte i torsdags och beskedet tas från dag till dag, så han är mycket osäker. Liverpool förlorade 1–2 mot Porto i onsdags och risken för trötthet är stor.",
+    "Bortalag: Okafor (adduktor) är borta enligt Farke i fredags. Aaronson har en fraktur i mellanfoten, ska opereras och är borta i cirka 3 månader, vilket är en ny och viktig förlust. Dan James är tillbaka först nästa vecka. Nmecha (sjuk) och Stach (höft) är tveksamma, men Farke är optimistisk. Leeds har inte spelat i veckan.",
     "Form/tabell: Liverpool 3:a (25 p) med två raka förluster i alla tävlingar. Leeds 5:a (23 p) med 4 vinster på de 5 senaste i ligan, men svagt på bortaplan."
    ],
    "lineup": "",
-   "take": "Liverpool har flera centrala avbräck och Van Dijk är osäker. Hans skada rapporterades sent och beskeden från fredagens presskonferens är troligen inte inprisade. Strecket överbetar 1:an (58 % mot 54 %), så gardera.",
+   "take": "Liverpool saknar tre centrala spelare och Van Dijk är tveksam, men Leeds har också tappat två offensiva spelare (Aaronson och Okafor). Strecket överbetar 1:an (58 % mot 54 %), så gardera med X/2.",
    "suggest": [
-    -3,
+    -2,
     1,
-    2
+    1
    ],
    "sources": [
+    {
+     "title": "The Independent/AOL, 11 dec",
+     "url": "https://www.aol.co.uk/articles/andoni-iraola-gives-virgil-van-115720000.html"
+    },
+    {
+     "title": "All Football, 11 dec",
+     "url": "https://m.dongqiudi.com/en/news/398399"
+    },
+    {
+     "title": "Leeds United, 11 dec",
+     "url": "https://www.leedsunited.com/en/news/daniel-farke-reveals-injury-update-ahead-of-liverpool-with-attackers-out-and-surgery-required"
+    },
     {
      "title": "Sports Mole, 10 dec",
      "url": "https://www.sportsmole.co.uk/football/liverpool/top-four-race/preview/liverpool-vs-leeds-prediction-team-news-lineups_610957.html"
     },
     {
-     "title": "Sports Mole, 10 dec",
-     "url": "https://www.sportsmole.co.uk/football/liverpool/predicted-lineups/who-replaces-mac-allister-and-barcola-predicted-liverpool-xi-vs-leeds_610959.html"
-    },
-    {
      "title": "Yorkshire Evening Post, 10 dec",
      "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-predicted-line-up-liverpool-noah-okafor-sean-longstaff-brenden-aaronson-harry-wilson-9495438"
-    },
-    {
-     "title": "The Leeds Press, 10 dec",
-     "url": "https://www.theleedspress.com/liverpool-vs-leeds-united-team-news-54913"
     }
    ]
   },
@@ -86,12 +94,12 @@
    "away": "Newcastle",
    "impact": "low",
    "notes": [
-    "Hemmalag: Palacios (hamstring) är borta och Furlong (knä) är tveksam.",
-    "Bortalag: Dedić är avstängd (rött kort) och Livramento och Jaouen är borta. Wissa är tillbaka i träning efter sjukdom. Steur är tveksam med sjukdom och Joelinton räcker till bänken.",
+    "Hemmalag: Furlong (knä) och Palacios (hamstring) missar matchen enligt O'Neil i fredags. Ouattara (vad) och Lukic är klara, och Kipre är tillbaka i träning.",
+    "Bortalag: Dedić är avstängd (rött kort) och Livramento (hamstring) och Jaouen är borta. Wissa är tillbaka i träning efter sjukdom. Fernández-Pardo är spelklar men inte i full form, och Joelintons speltid begränsas.",
     "Form/tabell: Ipswich 17:e (12 p) med 8 ligamatcher utan vinst. Newcastle 12:a (19 p), senast 0–1 i derbyt mot Sunderland."
    ],
    "lineup": "",
-   "take": "Inga stora nyheter. Strecket underbetar 2:an något (43 % mot 47 %).",
+   "take": "Furlong är bekräftat borta, men det väger lätt. Strecket underbetar 2:an något (43 % mot 47 %).",
    "suggest": [
     0,
     0,
@@ -99,16 +107,20 @@
    ],
    "sources": [
     {
+     "title": "TWTD, 11 dec",
+     "url": "https://www.twtd.co.uk/ipswich-town-news/53370/oneil-ouattara-fine-after-calf-injury"
+    },
+    {
+     "title": "dave.sport, 11 dec",
+     "url": "https://dave.sport/news/ipswich-v-newcastle-injury-news-december-2026/"
+    },
+    {
+     "title": "Hayters, 10 dec",
+     "url": "https://hayters.com/jaissle-on-livramentos-latest-setback-and-other-newcastle-injury-worries/"
+    },
+    {
      "title": "The False 9, 11 dec",
      "url": "https://thefalse9.com/2026/12/ipswich-vs-newcastle-lineups-team-news-miley-wissa-12-december.html"
-    },
-    {
-     "title": "Premier League News Now, 11 dec",
-     "url": "https://premierleaguenewsnow.com/2026/12/11/newcastle-predicted-lineup-ipswich-town-miley/"
-    },
-    {
-     "title": "Squawka, 9 dec",
-     "url": "https://www.squawka.com/us/news/premier-league/match-preview-ipswich-town-vs-newcastle-12-12-26-premier-league/"
     }
    ]
   },
@@ -118,18 +130,30 @@
    "away": "Brentford",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Kaptenen Bassey är avstängd (gula kort). Sessegnon, Larsson och King skadades mot Everton och är troligen borta. Andersen och Smith Rowe är tveksamma, och Bobb och Lecomte är borta. Försvaret och mittfältet är decimerade.",
-    "Bortalag: Igor Thiago är tillbaka efter avstängning. Hickey, Collins, Wilson och Milambo är borta, men Henry och Furo kan vara tillbaka.",
+    "Hemmalag: Kaptenen Bassey är avstängd (gula kort). Enligt Arbeloa i fredags är King borta cirka 6 veckor och Sessegnon cirka 8. Larsson missar troligen matchen. Andersen, Smith Rowe (höft), Bobb och Lecomte är borta. Unga akademispelare kan komma in i truppen.",
+    "Bortalag: Igor Thiago är tillbaka. Furo har tränat hela veckan, men Schuster fick en smäll i tisdags och Henry är inte klar. Collins, Hickey och Wilson är borta. Alla som spelade mot City är friska.",
     "Form/tabell: Fulham 16:e (13 p) med 6 ligamatcher utan vinst. Brentford har 22 p och bara en bortaförlust."
    ],
    "lineup": "",
-   "take": "Fulhams avbräck är kända sedan i söndags och bör vara inprisade. Strecket underbetar 2:an (37 % mot 41 %), så 2:an är värd att luta åt.",
+   "take": "Fulhams skadeläge bekräftades som värre på fredagen: King och Sessegnon är långtidsskadade, Larsson och Andersen är troligen borta och försvaret är tunt. Strecket underbetar 2:an (37 % mot 41 %), så luta åt 2:an.",
    "suggest": [
+    -1,
     0,
-    0,
-    0
+    1
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 11 dec",
+     "url": "https://www.sportsmole.co.uk/football/fulham/injury-news/news/fulham-dealt-major-setback-as-arbeloa-confirms-double-injury-blow-ahead-of-brentford-meeting_611046.html"
+    },
+    {
+     "title": "The False 9, 11 dec",
+     "url": "https://thefalse9.com/2026/12/fulham-vs-brentford-lineups-team-news-bassey-cuenca-12-december.html"
+    },
+    {
+     "title": "Brentford FC, 11 dec",
+     "url": "https://www.brentfordfc.com/en/news/first-team-keith-andrews-injury-update-jannik-schuster-kaye-furo-rico-henry-fulham"
+    },
     {
      "title": "Sports Mole, 10 dec",
      "url": "https://www.sportsmole.co.uk/football/fulham/west-london-derby/preview/fulham-vs-brentford-prediction-team-news-lineups_610875.html"
@@ -137,14 +161,6 @@
     {
      "title": "West London Sport, 6 dec",
      "url": "https://www.westlondonsport.com/fulham/injury-concerns-for-fulham-after-draw-at-everton"
-    },
-    {
-     "title": "Brentford FC, 9 dec",
-     "url": "https://www.brentfordfc.com/en/news/match-previews-fulham-v-brentford-premier-league-12-12-2026"
-    },
-    {
-     "title": "beIN Sports, 9 dec",
-     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arbeloa-calls-on-fulham-to-improve-against-very-physical-teams-like-brentford-2026-12-09"
     }
    ]
   },
@@ -154,12 +170,12 @@
    "away": "Derby",
    "impact": "low",
    "notes": [
-    "Hemmalag: Interimtränaren Damien Johnson leder laget efter att Mowbray klev av. Afolayan (6 mål) kan vara tillbaka efter en lättare skada. Atcheson trycker på för en plats.",
-    "Bortalag: Morsy är avstängd. Ozoh (cirka 4 mån), Charlie Taylor, Forsyth och Langas är borta. Tränaren Eustace möter sin gamla klubb.",
+    "Hemmalag: Interimtränaren Damien Johnson leder laget. Afolayan och Atcheson (lår) är nära comeback och avgörs sent. Carter är borta ungefär en vecka till. Miller, Wharton och Jørgensen är långtidsskadade. Det är oklart vilket lag den avstängde Morsy tillhör: dave.sport placerar honom i Blackburn, gårdagens noter i Derby.",
+    "Bortalag: Ozoh (knä, 3–4 mån), Charlie Taylor, Forsyth och Langas är borta. Agyemang, Hedges och Ward var tillbaka i 3–0 mot Bristol City. Tränaren Eustace möter sin gamla klubb.",
     "Form/tabell: Blackburn 12:e i en tät mittgrupp, senast 2–2 mot Norwich. Derby har lämnat botten och vann senast 3–0 mot Bristol City."
    ],
    "lineup": "",
-   "take": "Strecket överbetar 1:an kraftigt (60 % mot 47 %). X och 2 är understreckade, så det är ett bra garderingsobjekt.",
+   "take": "Inga avgörande nyheter. Strecket överbetar 1:an kraftigt (60 % mot 47 %). X och 2 är understreckade, så det är ett bra garderingsobjekt.",
    "suggest": [
     0,
     0,
@@ -167,12 +183,20 @@
    ],
    "sources": [
     {
-     "title": "Sports Mole, 10 dec",
-     "url": "https://www.sportsmole.co.uk/football/blackburn-rovers/preview/blackburn-vs-derby-prediction-team-news-lineups_610886.html"
+     "title": "the72, 11 dec",
+     "url": "https://the72.co.uk/2026/12/11/blackburn-rovers-injury-latest-atcheson-afolayan-carter/"
     },
     {
-     "title": "Soccernet NG, 10 dec",
-     "url": "https://soccernet.ng/2026/12/dapo-afolayan-blackburn-injury-derby-damien-johnson.html"
+     "title": "dave.sport, 11 dec",
+     "url": "https://dave.sport/news/blackburn-v-derby-injury-news-december-2026/"
+    },
+    {
+     "title": "BBC/Yahoo, 11 dec",
+     "url": "https://sports.yahoo.com/general/articles/blackburn-defender-carter-miss-eustace-160156071.html"
+    },
+    {
+     "title": "Sports Mole, 10 dec",
+     "url": "https://www.sportsmole.co.uk/football/blackburn-rovers/preview/blackburn-vs-derby-prediction-team-news-lineups_610886.html"
     },
     {
      "title": "the72, 7 dec",
@@ -186,12 +210,12 @@
    "away": "Southampton",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Skadekris i backlinjen. Fish (bruten arm), Chambers, Osho, Lawlor och Isaak Davies är borta och Perry Ng är osäker. Colwill eller Kpakio kan spela högerback.",
-    "Bortalag: Manning är tillbaka efter avstängning. Dobbin (muskel) kan missa matchen. Scienza är nära comeback och Downes är långtidsskadad.",
-    "Form/tabell: Cardiff är starka hemma (19 p på 10 matcher) men utan seger i 10 bortamatcher. Southampton 7:a, men bara 2 bortasegrar på 10 matcher."
+    "Hemmalag: Bielik är den enda friska seniora mittbacken. Fish (arm), Chambers, Osho, Lawlor och Ng är borta. Isaak Davies är däremot klar igen enligt Barry-Murphy, och Robertson är tillbaka efter avstängning. Joel Colwill väntas spela högerback.",
+    "Bortalag: Scienza väntas vara tillbaka efter fem missade matcher. Bree (sena) är tveksam och Downes (stressfraktur) är borta länge. Manning är tillbaka efter avstängning, och Dobbin har gjort mål i två raka matcher.",
+    "Form/tabell: Cardiff är starka hemma (19 p på 10 matcher). Southampton 7:a, men bara 2 bortasegrar på 10 matcher och två raka 1–1."
    ],
    "lineup": "",
-   "take": "Cardiffs försvarsavbräck är kända sedan 9 dec. Strecket underbetar 2:an något (40 % mot 44 %).",
+   "take": "Cardiffs backkris är känd, och att Davies är tillbaka väger lite åt andra hållet. Strecket underbetar 2:an något (40 % mot 44 %).",
    "suggest": [
     0,
     0,
@@ -199,12 +223,24 @@
    ],
    "sources": [
     {
-     "title": "Sports Mole, 10 dec",
-     "url": "https://www.sportsmole.co.uk/football/cardiff-city/preview/cardiff-vs-southampton-prediction-team-news-lineups_610887.html"
+     "title": "the72, 11 dec",
+     "url": "https://the72.co.uk/2026/12/11/cardiff-city-team-news-predicted-xi-southampton/"
     },
     {
-     "title": "BritBrief, 9 dec",
-     "url": "https://britbrief.co.uk/sports/football/will-fish-out-six-weeks-as-cardiff-hit-by-defensive-injuries.html"
+     "title": "Southampton FC, 11 dec",
+     "url": "https://www.southamptonfc.com/en/news/article/match-pack-cardiff-vs-saints-2627"
+    },
+    {
+     "title": "Hayters, 10 dec",
+     "url": "https://hayters.com/eckert-gives-updates-on-southampton-duos-fitness-after-draw-with-burnley/"
+    },
+    {
+     "title": "dave.sport, 11 dec",
+     "url": "https://dave.sport/news/cardiff-v-southampton-injury-news-december-2026"
+    },
+    {
+     "title": "Sports Mole, 10 dec",
+     "url": "https://www.sportsmole.co.uk/football/cardiff-city/preview/cardiff-vs-southampton-prediction-team-news-lineups_610887.html"
     }
    ]
   },
@@ -214,18 +250,26 @@
    "away": "Swansea",
    "impact": "low",
    "notes": [
-    "Hemmalag: Sichenje (knä, säsongen ut) och Chalobah (muskel) är borta.",
-    "Bortalag: Idah, Yeo och Burgess är borta och Franco är tveksam. Den nye tränaren Freyr Alexandersson ersatte Matos i november.",
+    "Hemmalag: Sichenje (knä, säsongen ut) och Chalobah (muskel) är borta. Anfallaren Leaburn missade senaste matchen med ett skärsår i foten och är osäker. Charlton förlorade 0–2 mot Wrexham i tisdags.",
+    "Bortalag: Fulton är borta 3–4 veckor. Franco, Parente, Yeo och Idah (till slutet av januari) är också borta. Vipotnik och Stewart är alternativen på topp. Tränaren Alexandersson väntar sig ”ett krig”.",
     "Form/tabell: Charlton 16:e med 3 raka hemmasegrar. Swansea 6:a, senast 1–2 hemma mot Bolton."
    ],
    "lineup": "",
-   "take": "Inga färska nyheter. Strecket överbetar 1:an (34 % mot 29 %) och underbetar 2:an (39 % mot 44 %).",
+   "take": "Swanseas mittfält har tunnats ut (Fulton och Franco), men det väger lätt. Strecket överbetar 1:an (34 % mot 29 %) och underbetar 2:an (39 % mot 44 %).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Swansea Bay News, 12 dec",
+     "url": "https://swanseabaynews.com/swans-alexandersson-braced-for-a-war-at-in-form-charlton/"
+    },
+    {
+     "title": "Charlton Athletic, 10 dec",
+     "url": "https://www.cafc.co.uk/news/nathan-jones-previews-swansea-city-clash"
+    },
     {
      "title": "Sports Mole, 10 dec",
      "url": "https://www.sportsmole.co.uk/football/charlton-athletic/preview/charlton-vs-swansea-prediction-team-news-lineups_610915.html"
@@ -242,12 +286,12 @@
    "away": "Birmingham",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Mycket lång skadelista, bland annat Colby Bishop, Shaughnessy och Ogilvie. Josh Murphy (hamstring) räknas inte med enligt Mousinho, ett besked som kom sent på onsdagen.",
-    "Bortalag: Laird (knä, cirka 6 v) är borta. Målvakten Beadle är tillbaka efter avstängning.",
-    "Form/tabell: Pompey 11:e, utanför playoff bara på målskillnad, senast 1–0 mot Preston. Birmingham 5:a men bara 1 vinst på de 5 senaste. Birmingham har inte vunnit på Fratton Park sedan 2010."
+    "Hemmalag: Lång skadelista (13–15 borta), bland annat Colby Bishop (knä), Marc Leonard (hälsena), Benjy Arthur, Shaughnessy och Ogilvie. Josh Murphy (hamstring) räknas inte med. Madiodio Dia är tillbaka efter avstängning.",
+    "Bortalag: Laird (knä, cirka 6 v) är borta. Målvakten Beadle är tillbaka efter avstängning. Max Bird (vad) har skötts försiktigt men startade i veckan. Davies kan göra fler ändringar efter 3–3 mot Watford.",
+    "Form/tabell: Pompey 11:e med 18 p på de 8 senaste, senast 1–0 mot Preston. Birmingham 5:a (33 p) men 3 ligamatcher utan seger och bara 3 p på de 5 senaste. Birmingham har inte vunnit på Fratton Park sedan 2010."
    ],
    "lineup": "",
-   "take": "Murphys frånvaro är relativt ny och försvagar ett redan tunt Pompey. Strecket ligger nära oddsen.",
+   "take": "Inga nya avbräck sedan i går. Murphys frånvaro försvagar Pompey något, men Dias återkomst väger delvis upp. Strecket ligger nära oddsen (1:an 36 % mot 33 %, 2:an 36 % mot 39 %), så 2:an är något understreckad.",
    "suggest": [
     -1,
     0,
@@ -265,6 +309,18 @@
     {
      "title": "the72, 7 dec",
      "url": "https://the72.co.uk/2026/12/07/birmingham-city-chris-davies-confirms-ethan-laird-injury/"
+    },
+    {
+     "title": "The News Portsmouth, 11 dec",
+     "url": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-fc-news-pompey-birmingham-predicted-line-up-championship-9500406"
+    },
+    {
+     "title": "The News Portsmouth, 12 dec",
+     "url": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/portsmouth-fc-early-team-injury-news-birmingham-josh-murphy-colby-bishop-keshi-anderson-ethan-laird-marc-leonard-colby-bishop-9499140"
+    },
+    {
+     "title": "the72, 12 dec",
+     "url": "https://the72.co.uk/2026/12/12/birmingham-city-max-bird-must-start-portsmouth/"
     }
    ]
   },
@@ -274,12 +330,12 @@
    "away": "Burnley",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Chong, Donovan, Seriki, Doherty, Rothwell och One är skadade enligt Sports Mole, men några kan vara tillbaka. Bamford missade förra matchen på grund av sjukdom.",
-    "Bortalag: Kyle Walker (hamstring) missar troligen matchen och Sonne ersätter. Vardy är tillbaka i laget enligt Celestini och Ekdal är spelklar. Lång frånvarolista i övrigt.",
-    "Form/tabell: Sheffield U 8:e (29 p) med 5 matcher utan förlust. Burnley under strecket (16 p)."
+    "Hemmalag: Bamford (sjuk mot Millwall) väntas vara tillgänglig. Chong och Donovan tränar igen och kan spela. Shackleton avgörs sent. Rothwell (åter nästa vecka), Doherty (efter nyår) och One är borta.",
+    "Bortalag: Kyle Walker (hamstring) är borta i 'ganska många veckor' enligt Celestini. Sonne eller Connor Roberts ersätter, och Roberts är tillbaka efter tre matchers avstängning. Ekdal är tveksam och kan missa en andra raka match, vilket ändrar gårdagens besked om att han var spelklar. Satpaev, Bruun Larsen, Broja, Hannibal, Barnes, Tresor och Obafemi är borta.",
+    "Form/tabell: Sheffield U 8:e (29 p) med 5 matcher utan förlust, senast 2–2 mot Millwall. Burnley under strecket (16 p) efter 1–1 mot Southampton."
    ],
    "lineup": "",
-   "take": "Walkers frånvaro rapporterades 10 dec och väger lätt, men den drar mot 1:an. Strecket överbetar ändå 1:an (58 % mot 51 %).",
+   "take": "Burnley tappar båda mittbackarna Walker och troligen Ekdal, medan Blades får tillbaka flera spelare. Det drar mot 1:an, men strecket överbetar redan 1:an (58 % mot 51 %), så det finns inget extra värde i 1:an.",
    "suggest": [
     1,
     0,
@@ -291,8 +347,16 @@
      "url": "https://www.sportsmole.co.uk/football/sheffield-united/preview/sheff-utd-vs-burnley-prediction-team-news-lineups_610894.html"
     },
     {
-     "title": "Burnley Express, 10 dec",
-     "url": "https://www.burnleyexpress.net/sport/football/burnley-fc/burnley-team-news-update-southampton-kyle-walker-9496975"
+     "title": "The Star, 11 dec",
+     "url": "https://www.thestar.co.uk/sport/football/sheffield-united/sheffield-united-boss-gives-injury-update-on-patrick-bamford-romelle-donovan-and-others-ahead-of-burnley-clash-9499967"
+    },
+    {
+     "title": "Burnley Express, 11 dec",
+     "url": "https://www.burnleyexpress.net/sport/football/burnley-fc/kyle-walker-burnley-injury-update-sheffield-united-9500972"
+    },
+    {
+     "title": "Burnley Express, 12 dec",
+     "url": "https://www.burnleyexpress.net/sport/football/burnley-fc/sheffield-united-v-burnley-team-news-predicted-teams-tv-details-9501032"
     },
     {
      "title": "Sheff United Way, 10 dec",
@@ -306,12 +370,12 @@
    "away": "Bristol City",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Bowen (underben, upp till 3 mån), Walker-Peters, Lamadrid och Álvarez (baksida lår) är borta. Areola saknas troligen och Pablo Felipe är tveksam.",
-    "Bortalag: Tränaren Skubala sparkades efter 0–3 mot Derby. U21-tränaren Louis Carey leder tillfälligt. McNally, Pring och Tolaj saknas och det är oklart vem som står i mål.",
+    "Hemmalag: Álvarez (baksida lår, minst ett par veckor), Bowen (underben), Walker-Peters och Lamadrid är borta. Areola tränar på gräs men inte fullt. Pablo Felipe är tillbaka i anpassad träning. Magassa ersätter troligen Álvarez, och West Ham World tror på fyra ändringar (Magassa, Pablo Felipe, Ajala, Piroe).",
+    "Bortalag: Tränaren Skubala sparkades efter 0–3 mot Derby och U21-tränaren Louis Carey leder tillfälligt. Tolaj (cirka 4 v till), Pring och McNally saknas.",
     "Form/tabell: West Ham 13:e, med bara 1 vinst på 7 matcher under Parker och senast 0–2 mot Middlesbrough. Bristol City 20:e med 7 matcher utan seger."
    ],
    "lineup": "",
-   "take": "Båda lagen är i dålig form. Bristols tränarbyte kan ge en tillfällig nystart men är inprisat. Strecket ligger nära oddsen.",
+   "take": "Inget nytt sedan i går. Båda lagen är i dålig form och tränarbytet är inprisat. Strecket ligger i linje med oddsen.",
    "suggest": [
     0,
     0,
@@ -324,11 +388,15 @@
     },
     {
      "title": "West Ham World, 11 dec",
+     "url": "https://westhamworld.co.uk/match-preview/west-ham-v-bristol-city-injury-news-predicted-xi-head-to-head-and-key-stats"
+    },
+    {
+     "title": "West Ham World, 11 dec",
      "url": "https://westhamworld.co.uk/team-news-2/nine-players-could-miss-west-ham-v-bristol-city-as-scott-parker-delivers-mixed-injury-update"
     },
     {
      "title": "Claret and Hugh, 10 dec",
-     "url": "https://www.claretandhugh.info/west-ham-v-bristol-city-preview-lineups-as-parker-faces-a-must-win-game/"
+     "url": "https://www.claretandhugh.info/timid-and-frail-parker-confirms-huge-west-ham-blow-ahead-of-bristol-city-clash/"
     },
     {
      "title": "The West Ham Way, 11 dec",
@@ -342,18 +410,30 @@
    "away": "Millwall",
    "impact": "low",
    "notes": [
-    "Hemmalag: Jordan James är tveksam. Jiménez och Konan (knä) är borta.",
-    "Bortalag: Doughty är borta och Kelly (baksida lår) skadades förra matchen. Osei-Tutu, Leonard och Marschall är tveksamma.",
-    "Form/tabell: Wolves 1:a (41 p), obesegrade i 11 och med 5 raka hemmasegrar. Millwall 17:e (22 p), 2–2 mot Sheffield U senast."
+    "Hemmalag: Nytt sedan fredagen är att mittbacken Yerson Mosquera missar matchen med en lättare hamstringskada från träningen. Bellegarde har feber, missade fredagens träning och är tveksam. Neave är tillbaka efter sjukdom. Jordan James, Jiménez och Konan är borta.",
+    "Bortalag: Daniel Kelly (hamstring), Leonard (knä), Osei-Tutu och Doughty är borta. Luongo är inte registrerad förrän i januari och Marschall är nära comeback.",
+    "Form/tabell: Wolves 1:a (41 p), obesegrade i 11 och med 5 raka hemmasegrar, senast 1–0 borta mot QPR. Millwall 17:e (22 p), senast 2–2 mot Sheffield U efter två insläppta mål i slutminuterna."
    ],
    "lineup": "",
-   "take": "Klar favorit utan nya nyheter. Strecket överbetar 1:an (69 % mot 63 %) och underbetar krysset (16 % mot 22 %).",
+   "take": "Mosqueras frånvaro och Bellegardes feber är fredagsnyheter och knappast fullt inprisade, men de väger lätt. Strecket överbetar 1:an (69 % mot 63 %) och underbetar krysset (16 % mot 22 %), så X är en billig gardering.",
    "suggest": [
-    0,
-    0,
+    -1,
+    1,
     0
    ],
    "sources": [
+    {
+     "title": "Express & Star, 11 dec",
+     "url": "https://www.expressandstar.com/sport/football/wolverhampton-wanderers/wolves-defender-ruled-out-as-cesar-peixoto-sweating-on-fitness-of-several-others-9500689"
+    },
+    {
+     "title": "Wolves, 11 dec",
+     "url": "https://www.wolves.co.uk/news/features/20261211-the-preview-wolves-vs-millwall/"
+    },
+    {
+     "title": "Express & Star, 10 dec",
+     "url": "https://www.expressandstar.com/sport/football/wolverhampton-wanderers/millwall-boss-alex-neil-devastated-at-fresh-injury-blow-before-wolves-clash-9496997"
+    },
     {
      "title": "Sports Mole, 10 dec",
      "url": "https://www.sportsmole.co.uk/football/wolves/preview/wolves-vs-millwall-prediction-team-news-lineups_610888.html"
@@ -361,10 +441,6 @@
     {
      "title": "Southwark News, 9 dec",
      "url": "https://southwarknews.co.uk/sport/football/millwall/alfie-wont-make-the-weekend-millwall-boss-gives-injury-update-ahead-of-wolves-clash/"
-    },
-    {
-     "title": "dave.sport, 10 dec",
-     "url": "https://dave.sport/news/millwall-injury-news-doughty-kelly-wolves/"
     }
    ]
   },
@@ -374,12 +450,12 @@
    "away": "Cambridge",
    "impact": "low",
    "notes": [
-    "Hemmalag: MacGillivray är borta. Nombe (fotled) är borta eller tveksam, källorna går isär. Hepburn-Murphy forceras inte.",
-    "Bortalag: Kaikai är troligen på bänken och Watts är tveksam. Eastwood, Bennett, Perry och Ball väntas tillbaka i startelvan.",
-    "Form/tabell: MK Dons 12:e, obesegrade i 7 ligamatcher men med 3 raka oavgjorda. Cambridge 7:a med 2 raka ligasegrar."
+    "Hemmalag: MacGillivray är borta och Nombe (fotled) är borta eller tveksam. Hepburn-Murphy forceras inte. Rush tränar igen och kan vara aktuell. Paterson utgick skadad mot Bradford och har inget nytt besked.",
+    "Bortalag: Kaikai (hamstring) är tillbaka i full träning och beslut togs fredag eftermiddag, men inget besked har publicerats. Watts är tveksam. Eastwood, Bennett, Perry och Ball väntas starta.",
+    "Form/tabell: MK Dons 12:e, obesegrade i 7 ligamatcher men med 3 raka oavgjorda. Cambridge 7–8:e efter 2–3 raka ligasegrar."
    ],
    "lineup": "",
-   "take": "Inga färska nyheter. Strecket ligger nära oddsen, och krysset är rimligt givet MK Dons oavgjorda rad.",
+   "take": "Inga färska nyheter av vikt. Strecket ligger nära oddsen. 2:an är något understreckad (23 % mot 26 %).",
    "suggest": [
     0,
     0,
@@ -393,6 +469,14 @@
     {
      "title": "Squawka, 9 dec",
      "url": "https://www.squawka.com/en/news/previews/mk-dons-vs-cambridge-predictions-betting-tips-12-12-26/"
+    },
+    {
+     "title": "Cambridge Independent, 10 dec",
+     "url": "https://www.cambridgeindependent.co.uk/sport/u-s-boss-to-make-late-call-on-winger-for-dons-trip-9495118/"
+    },
+    {
+     "title": "VAVEL, 10 dec",
+     "url": "https://www.vavel.com/en-us/soccer/2026/12/10/1283203-mk-dons-take-on-cambridge-in-a-thrilling-efl-tie.html"
     }
    ]
   },
@@ -400,14 +484,14 @@
    "n": 13,
    "home": "Notts County",
    "away": "Plymouth",
-   "impact": "low",
+   "impact": "medium",
    "notes": [
-    "Hemmalag: Kanu är avstängd (rött kort). Platt, Lipsiuc, O. Cooper och Acquah är borta.",
-    "Bortalag: Baidoo, Sorinola, Edwards och Irow är borta. Murphy Cooper och Pepple väntas tillbaka. Tränaren Cleverley är under hård press.",
-    "Form/tabell: Notts 19:e med bara 14 ligamål. Plymouth 11:e med 6 ligamatcher utan seger. Tipsen pekar på få mål."
+    "Hemmalag: Kanu är avstängd (sista matchen av tre). Platt, Lipsiuc, O. Cooper, Enoru, Longelo och Acquah är borta. Luka Smyth är tillbaka efter avstängning och Callum Roberts kan vara tillbaka.",
+    "Bortalag: Tre spelare är avstängda, vilket saknades i gårdagens noter. Bradley Ibrahim och Owen Oseni fick rött kort mot Crewe i FA-cupen (3 matcher), och Ronan Curtis har 5 gula kort. Baidoo, Sorinola, Edwards och Irow är borta. Murphy Cooper och Pepple väntas tillbaka. Tränaren Cleverley är under hård press.",
+    "Form/tabell: Notts 19:e med bara 14 ligamål, men bara 1 förlust på de 6 senaste i ligan. Plymouth 11:e med 5–6 ligamatcher utan seger och utslagna ur både FA-cupen och Trophy. Tipsen pekar på få mål (1–1)."
    ],
    "lineup": "",
-   "take": "Två målsnåla lag. Strecket överbetar krysset (30 % mot 26 %) och underbetar 2:an (30 % mot 35 %).",
+   "take": "Plymouths tre avstängningar är kända sedan 7–8 dec och bör vara inprisade. Strecket överbetar krysset (30 % mot 26 %) och underbetar 2:an (30 % mot 35 %).",
    "suggest": [
     0,
     0,
@@ -417,6 +501,18 @@
     {
      "title": "Sports Mole, 10 dec",
      "url": "https://www.sportsmole.co.uk/football/notts-county/preview/notts-county-vs-plymouth-prediction-team-news-lineups_610911.html"
+    },
+    {
+     "title": "Plymouth Live via Yahoo, 7 dec",
+     "url": "https://uk.sports.yahoo.com/news/plymouth-argyle-suffer-consequences-double-121824794.html"
+    },
+    {
+     "title": "Plymouth Live via Yahoo, 8 dec",
+     "url": "https://uk.sports.yahoo.com/news/plymouth-argyle-team-news-suspended-140248554.html"
+    },
+    {
+     "title": "WhoScored, 12 dec",
+     "url": "https://www.whoscored.com/articles/FN8VclD3mUC7JC0NcB6T7A/show/cng111-20261212-notts-county-vs-plymouth-prediction-1797061254"
     },
     {
      "title": "the72, 10 dec",
