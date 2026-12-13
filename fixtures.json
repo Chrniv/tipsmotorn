@@ -1,236 +1,6 @@
 {
  "rounds": [
   {
-   "id": "stryktipset-4983",
-   "game": "Stryktipset",
-   "draw": 4983,
-   "name": "Stryktipset v 50, stänger 2026-12-12 15:59",
-   "close": "2026-12-12T15:59:00+01:00",
-   "matches": [
-    {
-     "n": 1,
-     "home": "Manchester City",
-     "away": "Chelsea",
-     "league": "Premier League",
-     "kickoff": "2026-12-12T18:30:00+01:00",
-     "odds": [
-      1.58,
-      4.8,
-      5.4
-     ],
-     "streck": [
-      57,
-      23,
-      20
-     ]
-    },
-    {
-     "n": 2,
-     "home": "Liverpool",
-     "away": "Leeds",
-     "league": "Premier League",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      1.82,
-      4,
-      4.5
-     ],
-     "streck": [
-      58,
-      24,
-      18
-     ]
-    },
-    {
-     "n": 3,
-     "home": "Ipswich",
-     "away": "Newcastle",
-     "league": "Premier League",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      3.45,
-      3.9,
-      2.1
-     ],
-     "streck": [
-      31,
-      26,
-      43
-     ]
-    },
-    {
-     "n": 4,
-     "home": "Fulham",
-     "away": "Brentford",
-     "league": "Premier League",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      3.05,
-      3.65,
-      2.4
-     ],
-     "streck": [
-      35,
-      28,
-      37
-     ]
-    },
-    {
-     "n": 5,
-     "home": "Blackburn",
-     "away": "Derby",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      2.08,
-      3.5,
-      3.8
-     ],
-     "streck": [
-      60,
-      21,
-      19
-     ]
-    },
-    {
-     "n": 6,
-     "home": "Cardiff",
-     "away": "Southampton",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      3,
-      4.1,
-      2.23
-     ],
-     "streck": [
-      35,
-      25,
-      40
-     ]
-    },
-    {
-     "n": 7,
-     "home": "Charlton",
-     "away": "Swansea",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      3.4,
-      3.5,
-      2.23
-     ],
-     "streck": [
-      34,
-      27,
-      39
-     ]
-    },
-    {
-     "n": 8,
-     "home": "Portsmouth",
-     "away": "Birmingham",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      2.95,
-      3.45,
-      2.45
-     ],
-     "streck": [
-      36,
-      28,
-      36
-     ]
-    },
-    {
-     "n": 9,
-     "home": "Sheffield U",
-     "away": "Burnley",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      1.9,
-      3.8,
-      4.1
-     ],
-     "streck": [
-      58,
-      23,
-      19
-     ]
-    },
-    {
-     "n": 10,
-     "home": "West Ham",
-     "away": "Bristol City",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      1.46,
-      4.9,
-      7
-     ],
-     "streck": [
-      67,
-      18,
-      15
-     ]
-    },
-    {
-     "n": 11,
-     "home": "Wolverhampton",
-     "away": "Millwall",
-     "league": "Championship",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      1.54,
-      4.5,
-      6.4
-     ],
-     "streck": [
-      69,
-      16,
-      15
-     ]
-    },
-    {
-     "n": 12,
-     "home": "Milton Keynes Dons",
-     "away": "Cambridge",
-     "league": "League One",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      1.97,
-      3.65,
-      3.55
-     ],
-     "streck": [
-      49,
-      28,
-      23
-     ]
-    },
-    {
-     "n": 13,
-     "home": "Notts County",
-     "away": "Plymouth",
-     "league": "League One",
-     "kickoff": "2026-12-12T16:00:00+01:00",
-     "odds": [
-      2.43,
-      3.6,
-      2.65
-     ],
-     "streck": [
-      40,
-      30,
-      30
-     ]
-    }
-   ]
-  },
-  {
    "id": "europatipset-2633",
    "game": "Europatipset",
    "draw": 2633,
@@ -244,13 +14,13 @@
      "league": "Premier League",
      "kickoff": "2026-12-13T20:00:00+01:00",
      "odds": [
-      3.45,
-      4,
-      2.07
+      3.2,
+      3.95,
+      2.18
      ],
      "streck": [
-      26,
-      23,
+      25,
+      24,
       51
      ]
     },
@@ -261,13 +31,13 @@
      "league": "Premier League",
      "kickoff": "2026-12-13T15:00:00+01:00",
      "odds": [
-      1.61,
-      4.4,
+      1.64,
+      4.2,
       5.8
      ],
      "streck": [
-      70,
-      19,
+      71,
+      18,
       11
      ]
     },
@@ -278,14 +48,14 @@
      "league": "Premier League",
      "kickoff": "2026-12-13T15:00:00+01:00",
      "odds": [
-      1.67,
-      4.3,
-      5.2
+      1.72,
+      4.1,
+      5
      ],
      "streck": [
       65,
-      22,
-      13
+      21,
+      14
      ]
     },
     {
@@ -295,14 +65,14 @@
      "league": "Premier League",
      "kickoff": "2026-12-13T17:30:00+01:00",
      "odds": [
+      4,
       3.7,
-      3.9,
-      2.02
+      1.98
      ],
      "streck": [
       20,
-      22,
-      58
+      23,
+      57
      ]
     },
     {
@@ -312,14 +82,14 @@
      "league": "Premier League",
      "kickoff": "2026-12-13T15:00:00+01:00",
      "odds": [
-      3.3,
-      3.25,
-      2.43
+      3.95,
+      3.2,
+      2.18
      ],
      "streck": [
-      38,
-      29,
-      33
+      26,
+      28,
+      46
      ]
     },
     {
@@ -330,13 +100,13 @@
      "kickoff": "2026-12-13T15:00:00+01:00",
      "odds": [
       3.55,
-      3.7,
-      2.08
+      3.65,
+      2.12
      ],
      "streck": [
-      26,
+      18,
       23,
-      51
+      59
      ]
     },
     {
@@ -346,14 +116,14 @@
      "league": "Serie A",
      "kickoff": "2026-12-13T20:45:00+01:00",
      "odds": [
-      2.33,
-      3.6,
+      2.35,
+      3.55,
       3.15
      ],
      "streck": [
+      35,
       32,
-      31,
-      37
+      33
      ]
     },
     {
@@ -363,14 +133,14 @@
      "league": "Serie A",
      "kickoff": "2026-12-13T18:00:00+01:00",
      "odds": [
-      5.4,
-      4.3,
-      1.63
+      5.5,
+      4.1,
+      1.64
      ],
      "streck": [
-      21,
-      21,
-      58
+      15,
+      22,
+      63
      ]
     },
     {
@@ -380,14 +150,14 @@
      "league": "La Liga",
      "kickoff": "2026-12-13T16:15:00+01:00",
      "odds": [
-      3.35,
-      3.45,
-      2.25
+      3.55,
+      3.55,
+      2.18
      ],
      "streck": [
-      22,
-      29,
-      49
+      19,
+      28,
+      53
      ]
     },
     {
@@ -397,14 +167,14 @@
      "league": "La Liga",
      "kickoff": "2026-12-13T18:30:00+01:00",
      "odds": [
-      1.6,
-      4.1,
-      6.1
+      1.57,
+      4.4,
+      6.4
      ],
      "streck": [
-      85,
-      8,
-      7
+      78,
+      13,
+      9
      ]
     },
     {
@@ -414,14 +184,14 @@
      "league": "Bundesliga",
      "kickoff": "2026-12-13T19:30:00+01:00",
      "odds": [
-      3.8,
-      4.2,
-      1.89
+      3.75,
+      4.3,
+      1.91
      ],
      "streck": [
-      16,
-      22,
-      62
+      19,
+      23,
+      58
      ]
     },
     {
@@ -433,12 +203,12 @@
      "odds": [
       2.5,
       3.75,
-      2.75
+      2.8
      ],
      "streck": [
-      38,
-      22,
-      40
+      35,
+      28,
+      37
      ]
     },
     {
@@ -447,11 +217,15 @@
      "away": "Marseille",
      "league": "Ligue 1",
      "kickoff": "2026-12-13T20:45:00+01:00",
-     "odds": null,
+     "odds": [
+      2.12,
+      3.8,
+      3.45
+     ],
      "streck": [
       52,
-      27,
-      21
+      26,
+      22
      ]
     }
    ]
