@@ -3,9 +3,9 @@
  "draw": 2633,
  "round": "Europatipset v 50, stänger 2026-12-13 14:59",
  "author": "Claude (schemalagd)",
- "updatedAt": 1797065844374,
+ "updatedAt": 1797151894862,
  "checkedAt": {
-  "d": "2026-12-12T09:57:24+01:00"
+  "d": "2026-12-13T09:51:34+01:00"
  },
  "matches": [
   {
@@ -14,18 +14,26 @@
    "away": "Manchester United",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Thomas Frank tog över i mitten av november efter att Sage fick sparken. Riad (knä), Sarr (ljumske) och Guessand är borta. Mitchell och Tomiyasu är tveksamma (starting11 listar Tomiyasu som borta). Palace spelar ligacupen två dagar senare, så de kan rotera.",
-    "Bortalag: Pochettino är ny tränare sedan 13 nov. Squawka rapporterar inga nya frånvaron. Starting11 listar Ugarte, Sesko, Yoro och Baleba som borta, och Rashford, Mainoo och Maguire som tveksamma. Uppgifterna är osäkra.",
-    "Form/tabell: Palace är sist med 8 p och fyra raka förluster. United är 19:e med 11 p och slog Coventry med 3-1 senast. Det är en ren bottenmatch."
+    "Hemmalag: Riad (knä) och Sarr (ljumske) är borta och Mitchell är tveksam. Chilwell väntas tillbaka i truppen efter sjukdom. Frank hade inte hållit presskonferens på fredagen. Palace spelade 2-2 mot Jagiellonia i Europa League i veckan.",
+    "Bortalag: Martínez och Yoro är inte tillgängliga, och Ugarte, Šeško och Baleba är borta. Rashfords form skulle bedömas på lördagen, och Mainoo är tveksam (sjuk). United spelade 1-1 mot Leipzig i Champions League.",
+    "Form/tabell: Palace är 20:e med 8 p och United 19:e med 11 p. Det är en ren bottenmatch."
    ],
    "lineup": "",
-   "take": "Två svaga lag i botten, och Palace har stor skadelista. Strecket ligger nära oddsen (2: 51 mot 47), så United är något överstreckat. Vi ser inget nytt som inte redan finns i oddsen.",
+   "take": "Inga avgörande nya besked, men United saknar två mittbackar. Tvåan är överstreckad (51 mot 45) och ettan understreckad (25 mot 31), så Palace-ettan har visst värde som gardering.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Khel Now, 11 dec",
+     "url": "https://khelnow.com/football/crystal-palace-vs-manchester-united-preview-premier-league-202612"
+    },
+    {
+     "title": "VAVEL, 11 dec",
+     "url": "https://www.vavel.com/en-us/soccer/2026/12/11/1283311-relegation-clash-in-either-side-needing-three-points.html"
+    },
     {
      "title": "Squawka, 11 dec",
      "url": "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-manchester-united-13-12-26-premier-league/"
@@ -42,18 +50,22 @@
    "away": "Bournemouth",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Saka (lår) är borta. Zubimendi (lår) uppges vara borta men har enligt uppgift tränat igen. Starting11 återger att Arteta kan vila Eze, Havertz och White, och att Gyökeres startar. Uppgifterna går isär.",
-    "Bortalag: Juanlu Sánchez (fotled), Araujo (lår), Tóth och Faivre är borta. Bournemouth spelade Europa League tre dagar före matchen och väntas rotera.",
-    "Form/tabell: Arsenal leder ligan med 31 p men har bara en vinst på fem (V O O O O). Bournemouth är 8:a med 22 p (V V V O F)."
+    "Hemmalag: Arteta säger att Zubimendi troligen är tillgänglig efter full träning. Saka (lår) är fortsatt borta och väntas tillbaka i lagträning först om 7–10 dagar. Saliba belastningsstyrs efter en ryggskada.",
+    "Bortalag: Juanlu Sánchez, Araujo, Tóth och Faivre är borta. Bournemouth vilade flera ordinarie spelare i Europa League-förlusten mot Plzeň och bör vara relativt utvilade.",
+    "Form/tabell: Arsenal leder ligan men har bara en vinst på de fem senaste matcherna (fyra oavgjorda). Bournemouth är 8:a."
    ],
    "lineup": "",
-   "take": "Arsenal saknar Saka och kan rotera, och har spelat oavgjort fyra gånger i rad. 1:an är kraftigt överstreckad (70 mot 61), medan X och 2 är understreckade. Det talar för en gardering.",
+   "take": "Zubimendis återkomst stärker Arsenal något men är väntad. Ettan är kraftigt överstreckad (71 mot 60), medan X (18 mot 23) och 2 (11 mot 17) är understreckade. Det är en bra match att gardera mot folket.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Daily Cannon, 11 dec",
+     "url": "https://dailycannon.com/2026/12/arsenal-bournemouth-injury-update/"
+    },
     {
      "title": "Squawka, 12 dec",
      "url": "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-bournemouth-13-12-26-premier-league/"
@@ -70,29 +82,29 @@
    "away": "Everton",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Hürzeler bekräftar att Dunk (höft) inte är tillgänglig, trots att han tidigare i veckan väntades bli klar. Mitoma, Ferguson, Yalcouyé, Yohanna och Tzimas är borta. O'Riley och Wieffer är tveksamma. Brighton spelade Conference League (Monaco) tre dagar före matchen.",
-    "Bortalag: Tarkowski är avstängd och Nørgaard skadad, och Travers är otillgänglig. Laget har annars varit stabilt.",
-    "Form/tabell: Brighton är 4:a med 24 p men har bara 0-0, 0-0, F, F, V senast och har gjort få mål. Everton är 13:e med 18 p."
+    "Hemmalag: Dunk (höft) är borta och Chema Andrés avstängd (fem gula kort). Mitoma, Ferguson, Yalcouyé och Yohanna är borta, och Tzimas och O'Riley (fotled) är tveksamma. Brighton spelade Conference League i veckan.",
+    "Bortalag: Rättelse mot förra passet: Tarkowski har avtjänat sin avstängning och är tillbaka. Nørgaard (hälsena) är borta. Everton har fyra raka ligamatcher utan vinst.",
+    "Form/tabell: Brighton har sex poäng mer än Everton och har gjort få mål på sistone."
    ],
    "lineup": "",
-   "take": "Dunks frånvaro är ny och Brighton har spelat Europacup mitt i veckan, medan Everton saknar Tarkowski. 1:an är överstreckad (65 mot 58) och 2:an understreckad (13 mot 19).",
+   "take": "Brighton saknar Dunk och Chema Andrés, men Everton får tillbaka Tarkowski. Ettan är överstreckad (65 mot 57) och tvåan understreckad (14 mot 20), så Everton-tvåan och krysset har värde.",
    "suggest": [
-    -1,
     0,
-    1
+    0,
+    0
    ],
    "sources": [
     {
-     "title": "Squawka, 11 dec",
-     "url": "https://www.squawka.com/us/news/premier-league/match-preview-brighton-vs-everton-13-12-26-premier-league/"
+     "title": "The False 9, 12 dec",
+     "url": "https://thefalse9.com/2026/12/brighton-vs-everton-lineups-team-news-tarkowski-dunk-13-december.html"
     },
     {
-     "title": "Sussex Express, 6 dec",
+     "title": "Read Everton, 12 dec",
+     "url": "https://readeverton.com/everton-5pm-news-12-december-2026/"
+    },
+    {
+     "title": "Sussex Express, dec",
      "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/dunk-mitoma-tzimas-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-monaco-and-everton-9488747"
-    },
-    {
-     "title": "Starting11, dec",
-     "url": "https://starting11.com/fixtures/brighton-vs-everton"
     }
    ]
   },
@@ -102,12 +114,12 @@
    "away": "Aston Villa",
    "impact": "low",
    "notes": [
-    "Hemmalag: Awoniyi, Haji Wright, Eccles, Woolfenden och Amenda är borta, och Yirenkyi är tveksam. Coventry har spelat med samma elva två matcher i rad.",
-    "Bortalag: Onana (knä) är borta och Ruggeri tveksam. Mings är tillbaka i full matchform. Villa spelade 1-1 mot PSG i Champions League i veckan.",
-    "Form/tabell: Villa är 11:a med 19 p och har fyra oavgjorda på fem, bland annat 3-3 mot Palace. Coventry är 14:e med 15 p och förlorade med 3-1 mot United senast."
+    "Hemmalag: Awoniyi, Haji Wright, Eccles, Woolfenden och Amenda är borta. Yirenkyi kan vara tillbaka. Coventry har vunnit sina tre senaste hemmamatcher.",
+    "Bortalag: Onana (knä) är borta. Ruggeri (lår) kan vara tillgänglig och Mings tränar igen. Villa spelade 1-1 mot PSG i Champions League i veckan.",
+    "Form/tabell: Villa är 11:a och har bara en vinst på de tio senaste matcherna i alla tävlingar. I ligan har de dock tio matcher utan förlust (fyra vinster, sex oavgjorda). Coventry är 14:e. Opta ger 32/25/43."
    ],
    "lineup": "",
-   "take": "Inga sena nyheter. Villa är överstreckat (58 mot 48) och har svårt att vinna just nu, så X och 1 är understreckade och har värde.",
+   "take": "Inga sena nyheter. Villa är överstreckat (57 mot 49) och har svårt att vinna just nu, så Coventrys hemmaform gör ettan och krysset till värdetecken.",
    "suggest": [
     0,
     0,
@@ -115,16 +127,12 @@
    ],
    "sources": [
     {
-     "title": "Squawka, 11 dec",
-     "url": "https://www.squawka.com/us/news/premier-league/match-preview-coventry-city-vs-aston-villa-13-12-26-premier-league/"
+     "title": "The Analyst, 11 dec",
+     "url": "https://theanalyst.com/articles/coventry-vs-aston-villa-prediction-premier-league-preview-12-2026"
     },
     {
-     "title": "Read Aston Villa, 9 dec",
-     "url": "https://readastonvilla.com/2026/12/09/unai-emery-aston-villa-inconsistency-coventry/index.md"
-    },
-    {
-     "title": "Starting11, dec",
-     "url": "https://starting11.com/fixtures/coventry-vs-aston-villa-20261213"
+     "title": "Read Aston Villa, 11 dec",
+     "url": "https://readastonvilla.com/2026/12/11/aston-villa-face-coventry-test-as-emery-looks-to-turn-draws-into-wins/"
     }
    ]
   },
@@ -134,18 +142,22 @@
    "away": "Nottingham",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Meunier är avstängd (rött kort), och Ballard, Le Fée och Mundle är borta. Xhaka (vad) anges som borta av starting11 och som tveksam av Squawka. Alderete är tveksam (sjuk), liksom Diarra och Brobbey. Sunderland spelade Europa League tre dagar före matchen och väntas rotera.",
-    "Bortalag: Delap är avstängd och McAtee och Domínguez skadade. Savona är borta eller tveksam, och Jesus och Milenković är tveksamma (sjuka). Forest har ett stabilt lag.",
-    "Form/tabell: Forest är 15:e med 14 p och Sunderland 18:e med 12 p. Det är en direkt bottenstrid."
+    "Hemmalag: Xhaka missar enligt Sports Mole nästan säkert matchen. Diarra väntas tillbaka och Brobbey är redo, medan Sadiki är tveksam (smäll). Ballard, Le Fée och Mundle är borta. Sunderland spelade Europa League i veckan.",
+    "Bortalag: Rättelse: Delap har avtjänat sin avstängning på en match och är spelbar enligt Sports Mole. McAtee (lår) är inte klar och Murillo är tillgänglig.",
+    "Form/tabell: Sunderland är 18:e med 12 p och Forest 15:e med 14 p. Det är en direkt bottenstrid."
    ],
    "lineup": "",
-   "take": "Sunderland har den större frånvarolistan, troligen utan Xhaka, och har spelat Europacup mitt i veckan. 1:an är tydligt överstreckad (38 mot 30) och 2:an understreckad (33 mot 40).",
+   "take": "Forest har Delap tillbaka medan Sunderland saknar Xhaka. Strecket ligger mycket nära oddsen (26/28/46 mot 25/31/45), med krysset något understreckat.",
    "suggest": [
-    -1,
     0,
-    1
+    0,
+    0
    ],
    "sources": [
+    {
+     "title": "Sports Mole, 12 dec",
+     "url": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-nottm-forest-prediction-team-news-lineups_611037.html"
+    },
     {
      "title": "Squawka, 11 dec",
      "url": "https://www.squawka.com/us/news/premier-league/match-preview-sunderland-vs-nottingham-forest-13-12-26-premier-league/"
@@ -162,18 +174,22 @@
    "away": "Norwich",
    "impact": "low",
    "notes": [
-    "Hemmalag: Darikwa (korsband) och McGrandles (knä) är borta. Varfolomeev (huvud) och Wheatley (sjuk) är tveksamma.",
-    "Bortalag: Ahmed (korsband), Diallo, Touré och Forsyth är borta, och Schwartau och Mattsson tveksamma. Det är en lång skadelista.",
-    "Form/tabell: Lincoln är 19:e med 19 p och slog Stoke med 2-0 senast. Norwich är 14:e med 28 p och har fyra raka oavgjorda."
+    "Hemmalag: Darikwa (korsband) och McGrandles (knä) är borta. Lincoln har bara gjort 17 mål på 19 matcher.",
+    "Bortalag: Ahmed, Diallo, Touré och Forsyth är borta och Schwartau och Mattsson tveksamma. Kvistgaarden väntas leda anfallet.",
+    "Form/tabell: Lincoln är 19:e med 19 p (F F O F V). Norwich är 14:e och obesegrat i fem (V O O O O)."
    ],
    "lineup": "",
-   "take": "Inget nytt av betydelse. Strecket följer oddsen nära (2: 51 mot 47). Norwichs oavgjorda svit gör att X är något understreckad (23 mot 26).",
+   "take": "Inget nytt av betydelse. Tvåan är kraftigt överstreckad (59 mot 46), och Norwichs oavgjorda svit gör ettan (18 mot 27) och krysset (23 mot 27) till värdetecken.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "ToffeeWeb, dec",
+     "url": "https://www.toffeeweb.com/lincoln-city-v-norwich-city-betting-tips-championship-13-12-2026/"
+    },
     {
      "title": "Squawka, 12 dec",
      "url": "https://www.squawka.com/en/news/previews/lincoln-vs-norwich-predictions-betting-tips-13-12-26/"
@@ -190,12 +206,12 @@
    "away": "Milan",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Neres, Vergara, Meret (rygg) och Buongiorno (knä) är borta. Napoli spelar Coppa Italia tre dagar senare. Trolig elva: Milinkovic-Savic; Di Lorenzo, Beukema, Rrahmani; Politano, Anguissa/De Bruyne, Gilmour, McTominay, Olivera; Lang, Højlund.",
-    "Bortalag: Rabiot, Gila, Loftus-Cheek, Gabbia, Saelemaekers, Chukwueze och Terracciano är borta, vilket är en lång lista. Milan spelade Europa League tre dagar före matchen. Trolig elva: Maignan; Tomori/Pavlovic, De Winter, Diawara; Moreira, Musah, Modric, Bartesaghi; Cissé/Jashari, Pulisic; Gonçalo Ramos.",
-    "Form/tabell: Milan är 4:a med 33 p och har fem raka ligasegrar. Napoli är 9:a med 19 p och förlorade med 1-0 mot Lecce senast."
+    "Hemmalag: Neres, Buongiorno, Vergara och Meret är borta. Lobotka och Alisson Santos är tillbaka i träning men väntas börja på bänken. Trolig elva: Milinković-Savić; Di Lorenzo, Rrahmani, Beukema; Politano, De Bruyne, Gilmour/Anguissa, McTominay, Spinazzola/Olivera; Lang, Højlund.",
+    "Bortalag: Rabiot, Gabbia, Loftus-Cheek, Saelemaekers, Chukwueze och Terracciano är borta. Gila (knä) är tveksam. Milan spelade Europa League i veckan.",
+    "Form/tabell: Milan har fem raka ligasegrar och ligger tre poäng bakom ledaren Lazio. Napoli är 9:a med 19 p."
    ],
    "lineup": "",
-   "take": "Oddsen gör Napoli till favorit trots tabellen, medan folket går på Milans form. 1:an är kraftigt understreckad (32 mot 42) och 2:an överstreckad (37 mot 31), så 1:an har värde.",
+   "take": "Inget nytt sedan i går. Oddsen gör Napoli till favorit medan folket går på Milans form, så ettan är understreckad (35 mot 42) och krysset överstreckat (32 mot 27).",
    "suggest": [
     0,
     0,
@@ -203,20 +219,20 @@
    ],
    "sources": [
     {
+     "title": "Sports Mole, dec",
+     "url": "https://sportsmole.co.uk/football/napoli/preview/napoli-vs-ac-milan-prediction-team-news-lineups_610993.html"
+    },
+    {
+     "title": "SOS Fanta, 11 dec",
+     "url": "https://www.sosfanta.com/news/napoli-milan-probabili-formazioni-cisse-moreira-de-bruyne-hutchinson-spinazzola-fantacalcio/"
+    },
+    {
      "title": "Squawka, 10 dec",
      "url": "https://www.squawka.com/en/news/previews/napoli-vs-ac-milan-predictions-betting-tips-13-12-26/"
     },
     {
      "title": "Fantamaster, 10 dec",
      "url": "https://www.fantamaster.it/probabili-formazioni-napoli-milan-15-giornata-seriea-2026-2027/"
-    },
-    {
-     "title": "Fantacalcio.it, dec",
-     "url": "https://www.fantacalcio.it/serie-a/calendario/15/2026-27/napoli-milan/18102"
-    },
-    {
-     "title": "Starting11, dec",
-     "url": "https://starting11.com/fixtures/napoli-vs-ac-milan-20261213"
     }
    ]
   },
@@ -226,18 +242,22 @@
    "away": "Fiorentina",
    "impact": "low",
    "notes": [
-    "Hemmalag: Fabbian avstängd (rött kort). Britschgi (lår), Romero (axel) och Drobnic (fot) skadade, Valenti ute (tränarbeslut).",
-    "Bortalag: Pongračić, Parisi (korsband), Sottil, Viery och Valde skadade. De Gea (vad) och Fagioli (sjuk) är osäkra. Cupmatch tre dagar senare, så viss rotation väntas.",
-    "Form/tabell: Fiorentina har spelat med samma elva två matcher i rad. Ingen färsk presskonferens hittades."
+    "Hemmalag: Diego Carlos (vänster ben) är borta och Fabbian avstängd. Lontani och Touré gör upp om anfallsplatsen.",
+    "Bortalag: De Gea väntas stå enligt pazzidifanta, och Fagioli finns i truppen men Brescianini är före honom. Valdepeñas är skadad. Viery är tillbaka i truppen.",
+    "Form/tabell: Fiorentina har en cupmatch tre dagar senare, men den troliga elvan ser ut som ordinarie."
    ],
    "lineup": "",
-   "take": "Fiorentina är favoriter men har flera borta och två nyckelspelare osäkra. Strecket ligger nära oddsen, med etta något överstreckad (21 mot 18) och kryss lite understreckat.",
+   "take": "Gårdagens oro för De Gea och Fagioli verkar obefogad. Strecket ligger nära oddsen med tvåan något överstreckad (63 mot 59), så det finns ingen anledning att justera.",
    "suggest": [
-    1,
     0,
-    -1
+    0,
+    0
    ],
    "sources": [
+    {
+     "title": "Pazzidifanta, 12 dec",
+     "url": "https://www.pazzidifanta.com/news/parma-fiorentina-probabili-formazioni-15-giornata-seriea-2026-27-461366"
+    },
     {
      "title": "starting11, 12 dec",
      "url": "https://starting11.com/fixtures/parma-vs-fiorentina-20261213"
@@ -250,18 +270,22 @@
    "away": "Athletic Bilbao",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Noé Carrillo (vad) och Bright Ede (baksida lår) skadade. Copa del Rey tre dagar senare, så rotation kan förekomma.",
-    "Bortalag: Lång skadelista med Guruzeta (korsband, säsongen ut), Egiluz (korsband), Sancet, Sannadi, Vivian (osäker enligt comuniate), en Williams (lår, enligt starting11) och Djaló (sjuk). Yuri osäker. Uppgifterna om huruvida Gerenabarrena är avstängd går isär.",
-    "Form/tabell: Båda lagen roterar mycket (cirka 42–44 % behållen elva). xGenius: 26/28/46."
+    "Hemmalag: Depor väntas köra samma elva som vann mot Racing, men Noé Carrillo och Bright Ede är skadade.",
+    "Bortalag: Gerenabarrena är avstängd (gula kort). Guruzeta, Egiluz och Sancet är borta. Vivian och Sannadi tränade med laget i fredags.",
+    "Form/tabell: Athletic slog Rayo med 5-0 i onsdags, spelade 2-2 mot Real Madrid innan dess och är 6:a. Depor vann senast borta mot Racing."
    ],
    "lineup": "",
-   "take": "Athletic saknar mycket offensiv kvalitet, däribland Sancet och Guruzeta. Folket överstreckar tvåan (49 mot 43) och understreckar ettan (22 mot 29), så Depor-ettan och krysset är värdetecken.",
+   "take": "Athletic är i form men saknar mycket offensiv kvalitet. Tvåan är överstreckad (53 mot 45) och ettan understreckad (19 mot 28), så Depor-ettan har värde.",
    "suggest": [
-    1,
     0,
-    -1
+    0,
+    0
    ],
    "sources": [
+    {
+     "title": "Comuniate, 11 dec",
+     "url": "https://www.comuniate.com/noticias/39649/deportivo-athletic-club-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+    },
     {
      "title": "starting11, 12 dec",
      "url": "https://starting11.com/fixtures/deportivo-la-coruna-vs-athletic-club-20261213"
@@ -278,18 +302,22 @@
    "away": "Getafe",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Zubeldia avstängd (gula kort). Odriozola, Barrenetxea och Óskarsson skadade. Yangel Herrera osäker.",
-    "Bortalag: Kraftigt decimerat. Boselli (rött) och Terrats (gula) är avstängda. Femenía, Abqar, Djené, Dakonam, Carvajal, Juanmi och Uche är skadade och Valou är osäker, så stora delar av backlinjen saknas.",
-    "Form/tabell: starting11 räknar med rotation efter midveckomatcher. Odds 1.53/4.00/5.50, xGenius 59/24/17."
+    "Hemmalag: Real Sociedad har fyra raka ligaförluster och beskrivs vara i en ”situación límite”. Zubeldia är avstängd, och Odriozola, Barrenetxea och Óskarsson är skadade. Europa League väntar på torsdag, så viss rotation är möjlig.",
+    "Bortalag: Boselli och Terrats är avstängda. Djené, Carvajal, Abqar och Femenía är tveksamma eller skadade. Getafe har stora problem att göra mål.",
+    "Form/tabell: Två lag i svag form, där hemmalaget har en förlustsvit."
    ],
    "lineup": "",
-   "take": "Getafes frånvaro talar för ettan, men den är känd och prisad (61 %). Strecket på 85 % överstreckar ettan kraftigt, medan kryss (8 mot 24) och tvåa (7 mot 16) är kraftigt understreckade. Det är en bra match att gardera mot folket.",
+   "take": "Ettan är extremt överstreckad (78 mot 62) trots Reals fyra raka förluster, medan krysset (13 mot 22) och tvåan (9 mot 15) är understreckade. Det är rundans bästa garderingsmatch.",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Comuniate, dec",
+     "url": "https://www.comuniate.com/noticias/39584/real-sociedad-getafe-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga"
+    },
     {
      "title": "starting11, 12 dec",
      "url": "https://starting11.com/fixtures/real-sociedad-vs-getafe"
@@ -306,18 +334,26 @@
    "away": "Bayer Leverkusen",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Lång skadelista med Stage, Musah, Topp (korsband), Agu, Weiser, Njinmah, N'Diaye, Alvero och Deman. Stark osäker (sjuk).",
-    "Bortalag: Medina avstängd (rött kort). Andrich, Terrier, Vázquez och Eichhorn ute. Schick (baksida lår) och Diaby (smäll) osäkra. Europa League tre dagar innan, så rotation är trolig.",
-    "Form/tabell: Bremen stabil elva (80 %), Leverkusen roterar mer (65 %). Odds 3.60/4.00/1.80."
+    "Hemmalag: Deman (fot) är borta året ut. Topp och Agu ligger efter i träningen, och Weiser, N'Diaye, Stage, Musah och Alvero är borta. Arthur är tillbaka och kan starta, medan Njinmah är med men inte startaktuell. Bremen är obesegrat i sex hemmamatcher.",
+    "Bortalag: Andrich, Boniface, Terrier och Eichhorn är borta. Leverkusen vann med 4-0 mot Beşiktaş i Europa League, och den troliga elvan saknar både Schick och Medina, så rotation väntas.",
+    "Form/tabell: Leverkusen är 3:a med 25 p och har bara en förlust på sju matcher."
    ],
    "lineup": "",
-   "take": "Det är oklart om Schick och Diaby spelar, och Leverkusen har både Europa League-trötthet och Medinas avstängning. Folket överstreckar tvåan (62 mot 51) och understreckar ettan (16 mot 26).",
+   "take": "Leverkusen väntas rotera efter Europa League, och Bremen är starkt hemma. Tvåan är överstreckad (58 mot 51) och ettan understreckad (19 mot 26).",
    "suggest": [
-    1,
     0,
-    -1
+    0,
+    0
    ],
    "sources": [
+    {
+     "title": "Deichstube, 12 dec",
+     "url": "https://www.deichstube.de/news/werder-bremen-naechster-ausfall-jahresende-olivier-deman-duo-kehrt-zurueck-bayer-leverkusen-personal-bundesliga-94634505.html"
+    },
+    {
+     "title": "Yahoo/Preview, 11 dec",
+     "url": "https://sports.yahoo.com/soccer/articles/preview-werder-bremen-vs-bayer-173000215.html"
+    },
     {
      "title": "starting11, 12 dec",
      "url": "https://starting11.com/fixtures/werder-bremen-vs-bayer-leverkusen-20261213"
@@ -330,18 +366,22 @@
    "away": "Freiburg",
    "impact": "low",
    "notes": [
-    "Hemmalag: Kohr (fot), Sano, Mwene (fotled), Potulski (baksida lår) och Mvumpa (skenben) ute.",
-    "Bortalag: Endast Scherhant (tå) ute. Conference League tre dagar innan, så rotation är trolig.",
-    "Form/tabell: Odds 2.30/3.40/2.75. Ingen färsk presskonferens hittades."
+    "Hemmalag: Kohr, Mwene, Potulski och Mvumpa är borta. Mainz har två raka ligasegrar, senast 3-1 borta mot Leipzig.",
+    "Bortalag: Bara Scherhant är borta. Freiburg slog Panathinaikos med 2-1 i Conference League i torsdags och kan rotera.",
+    "Form/tabell: Freiburg är 4:a med 24 p och Mainz 12:a med 16 p."
    ],
    "lineup": "",
-   "take": "Matchen är jämn. Mainz har fler frånvarande på mittfältet, medan Freiburg kan rotera efter Europaspel. Strecket ligger nära oddsen men krysset är något understreckat (22 mot 26).",
+   "take": "Matchen är jämn. Mainz är i form och Freiburg har Europaspel i benen. Strecket ligger nära oddsen med ettan något understreckad (35 mot 39).",
    "suggest": [
     0,
     0,
     0
    ],
    "sources": [
+    {
+     "title": "Sportsgambler, 12 dec",
+     "url": "https://www.sportsgambler.com/betting-tips/football/mainz-vs-freiburg-prediction-lineups-odds-2026-12-13/"
+    },
     {
      "title": "starting11, 12 dec",
      "url": "https://starting11.com/fixtures/fsv-mainz-05-vs-sc-freiburg-20261213"
@@ -354,18 +394,22 @@
    "away": "Marseille",
    "impact": "medium",
    "notes": [
-    "Hemmalag: Många borta: Openda (ben), Šulc (knä), Morton (ljumske), Mata, Bidstrup (fot), Gomes Rodriguez (lår, ute året ut), Diarra och Ouédraogo (korsband). Nakamura osäker och Duranville tveksam enligt tränaren Vicens.",
-    "Bortalag: Cornelius (höft) och Emerson (knä) ute, Kondogbia osäker. Højbjerg är tillbaka i träning enligt RotoWire (starting11 listar honom som vilad).",
-    "Form/tabell: Båda spelade Europa League i torsdags, så rotation är möjlig. Bookmakerodds 2.15/3.40/3.10 ger cirka 43/27/30, och RotoWire (Betr) har 44/26/30."
+    "Hemmalag: Šulc, Openda, Morton, Bidstrup och nu även Duranville är borta, liksom Gomes Rodriguez, Diarra och Ouédraogo. Nakamura väntas starta och Himbert kan få chansen på topp.",
+    "Bortalag: Cornelius och Emerson är borta och Højbjerg är osäker (Kondogbia alternativ).",
+    "Form/tabell: OM är 2:a med 24 p, har fyra vinster på fem och två raka nollor bakåt. OL är 4:e med 23 p. Båda spelade Europa League i torsdags."
    ],
    "lineup": "",
-   "take": "Oddsen ger cirka 43/27/30 mot strecket 52/27/21. Folket överstreckar Lyon och understreckar Marseille-tvåan med cirka 9 procentenheter. Lyons långa skadelista, med Openda borta, förstärker att tvåan är ett värdetecken.",
+   "take": "Lyon saknar större delen av sin offensiv, och att Duranville är borta bekräftades först i går. Ettan är överstreckad (52 mot 46) och tvåan understreckad (22 mot 28), så Marseille-tvåan är ett värdetecken.",
    "suggest": [
     -1,
     0,
     1
    ],
    "sources": [
+    {
+     "title": "Football Club de Marseille, 12 dec",
+     "url": "https://www.footballclubdemarseille.fr/om-actualites/ol-om-pourquoi-om-donne-favori-lyon.html"
+    },
     {
      "title": "starting11, 12 dec",
      "url": "https://starting11.com/fixtures/lyon-vs-marseille-20261213"
