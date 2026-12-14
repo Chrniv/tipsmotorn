@@ -15,12 +15,12 @@
      "kickoff": "2026-12-16T21:00:00+01:00",
      "odds": [
       1.82,
-      4.1,
-      4.1
+      4.25,
+      4
      ],
      "streck": [
-      70,
-      18,
+      68,
+      20,
       12
      ]
     },
@@ -31,14 +31,14 @@
      "league": "EFL Cup",
      "kickoff": "2026-12-16T20:30:00+01:00",
      "odds": [
-      2.12,
-      3.65,
-      3.5
+      2.14,
+      3.6,
+      3.45
      ],
      "streck": [
-      52,
-      26,
-      22
+      50,
+      30,
+      20
      ]
     },
     {
@@ -48,14 +48,14 @@
      "league": "Coppa Italia",
      "kickoff": "2026-12-16T21:00:00+01:00",
      "odds": [
-      1.76,
-      3.7,
-      4.3
+      1.75,
+      3.85,
+      4.5
      ],
      "streck": [
-      73,
-      16,
-      11
+      71,
+      21,
+      8
      ]
     },
     {
@@ -64,11 +64,15 @@
      "away": "Deportivo A Coruña",
      "league": "Copa del Rey",
      "kickoff": "2026-12-16T21:00:00+01:00",
-     "odds": null,
+     "odds": [
+      3.6,
+      3.6,
+      1.97
+     ],
      "streck": [
-      23,
-      34,
-      43
+      20,
+      32,
+      48
      ]
     },
     {
@@ -79,9 +83,9 @@
      "kickoff": "2026-12-16T21:00:00+01:00",
      "odds": null,
      "streck": [
-      12,
-      17,
-      71
+      10,
+      18,
+      72
      ]
     },
     {
@@ -92,8 +96,8 @@
      "kickoff": "2026-12-16T21:00:00+01:00",
      "odds": null,
      "streck": [
-      76,
-      17,
+      79,
+      14,
       7
      ]
     },
@@ -105,9 +109,9 @@
      "kickoff": "2026-12-16T21:00:00+01:00",
      "odds": null,
      "streck": [
-      30,
-      28,
-      42
+      25,
+      27,
+      48
      ]
     },
     {
@@ -118,9 +122,9 @@
      "kickoff": "2026-12-16T21:00:00+01:00",
      "odds": null,
      "streck": [
-      39,
-      25,
-      36
+      35,
+      26,
+      39
      ]
     },
     {
@@ -130,13 +134,13 @@
      "league": "Conference League",
      "kickoff": "2026-12-17T21:00:00+01:00",
      "odds": [
-      1.19,
-      7,
+      1.18,
+      7.5,
       14
      ],
      "streck": [
-      90,
-      7,
+      92,
+      5,
       3
      ]
     },
@@ -146,15 +150,11 @@
      "away": "Brighton",
      "league": "Conference League",
      "kickoff": "2026-12-17T21:00:00+01:00",
-     "odds": [
-      4.25,
-      3.5,
-      1.84
-     ],
+     "odds": null,
      "streck": [
-      25,
-      31,
-      44
+      20,
+      30,
+      50
      ]
     },
     {
@@ -169,9 +169,9 @@
       5.1
      ],
      "streck": [
-      77,
-      15,
-      8
+      78,
+      13,
+      9
      ]
     },
     {
@@ -181,14 +181,14 @@
      "league": "Conference League",
      "kickoff": "2026-12-17T21:00:00+01:00",
      "odds": [
-      2.25,
-      3.5,
-      3
+      2.38,
+      3.45,
+      2.85
      ],
      "streck": [
-      30,
-      32,
-      38
+      33,
+      28,
+      39
      ]
     },
     {
@@ -203,9 +203,239 @@
       1.28
      ],
      "streck": [
-      10,
-      20,
-      70
+      8,
+      16,
+      76
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stryktipset-4984",
+   "game": "Stryktipset",
+   "draw": 4984,
+   "name": "Stryktipset v 51, stänger 2026-12-19 15:59",
+   "close": "2026-12-19T15:59:00+01:00",
+   "matches": [
+    {
+     "n": 1,
+     "home": "Liverpool",
+     "away": "Tottenham",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T18:30:00+01:00",
+     "odds": [
+      1.96,
+      3.95,
+      3.85
+     ],
+     "streck": [
+      52,
+      22,
+      26
+     ]
+    },
+    {
+     "n": 2,
+     "home": "Manchester City",
+     "away": "Hull",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      1.23,
+      7.5,
+      13
+     ],
+     "streck": [
+      50,
+      25,
+      25
+     ]
+    },
+    {
+     "n": 3,
+     "home": "Leeds",
+     "away": "Fulham",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      1.84,
+      3.8,
+      4.7
+     ],
+     "streck": [
+      47,
+      24,
+      29
+     ]
+    },
+    {
+     "n": 4,
+     "home": "Bournemouth",
+     "away": "Coventry",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      1.4,
+      5.4,
+      8
+     ],
+     "streck": [
+      48,
+      25,
+      27
+     ]
+    },
+    {
+     "n": 5,
+     "home": "Burnley",
+     "away": "Stoke",
+     "league": "Championship",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      2.38,
+      3.55,
+      3.05
+     ],
+     "streck": [
+      43,
+      28,
+      29
+     ]
+    },
+    {
+     "n": 6,
+     "home": "Derby",
+     "away": "Lincoln",
+     "league": "Championship",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      2.38,
+      3.4,
+      3.15
+     ],
+     "streck": [
+      46,
+      25,
+      29
+     ]
+    },
+    {
+     "n": 7,
+     "home": "Middlesbrough",
+     "away": "Portsmouth",
+     "league": "Championship",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      1.44,
+      4.8,
+      8
+     ],
+     "streck": [
+      45,
+      26,
+      29
+     ]
+    },
+    {
+     "n": 8,
+     "home": "Norwich",
+     "away": "Wolverhampton",
+     "league": "Championship",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      3.05,
+      3.65,
+      2.33
+     ],
+     "streck": [
+      43,
+      28,
+      29
+     ]
+    },
+    {
+     "n": 9,
+     "home": "Southampton",
+     "away": "Blackburn",
+     "league": "Championship",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      1.54,
+      4.6,
+      6.1
+     ],
+     "streck": [
+      47,
+      25,
+      28
+     ]
+    },
+    {
+     "n": 10,
+     "home": "Wrexham",
+     "away": "Queens Park Rangers",
+     "league": "Championship",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      2.55,
+      3.45,
+      2.85
+     ],
+     "streck": [
+      46,
+      26,
+      28
+     ]
+    },
+    {
+     "n": 11,
+     "home": "Leyton Orient",
+     "away": "Notts County",
+     "league": "League One",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      2.25,
+      3.35,
+      3.1
+     ],
+     "streck": [
+      45,
+      26,
+      29
+     ]
+    },
+    {
+     "n": 12,
+     "home": "Reading",
+     "away": "Leicester",
+     "league": "League One",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      2.43,
+      3.7,
+      2.63
+     ],
+     "streck": [
+      45,
+      26,
+      29
+     ]
+    },
+    {
+     "n": 13,
+     "home": "Wigan",
+     "away": "Peterborough ",
+     "league": "League One",
+     "kickoff": "2026-12-19T16:00:00+01:00",
+     "odds": [
+      2.2,
+      3.7,
+      2.95
+     ],
+     "streck": [
+      44,
+      28,
+      28
      ]
     }
    ]
