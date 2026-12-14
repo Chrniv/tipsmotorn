@@ -1,3 +1,214 @@
 {
- "rounds": []
+ "rounds": [
+  {
+   "id": "europatipset-2634",
+   "game": "Europatipset",
+   "draw": 2634,
+   "name": "Europatipset v 51, stänger 2026-12-16 20:29",
+   "close": "2026-12-16T20:29:00+01:00",
+   "matches": [
+    {
+     "n": 1,
+     "home": "Liverpool",
+     "away": "Bournemouth",
+     "league": "EFL Cup",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": [
+      1.82,
+      4.1,
+      4.1
+     ],
+     "streck": [
+      70,
+      18,
+      12
+     ]
+    },
+    {
+     "n": 2,
+     "home": "Crystal Palace",
+     "away": "Sunderland",
+     "league": "EFL Cup",
+     "kickoff": "2026-12-16T20:30:00+01:00",
+     "odds": [
+      2.12,
+      3.65,
+      3.5
+     ],
+     "streck": [
+      52,
+      26,
+      22
+     ]
+    },
+    {
+     "n": 3,
+     "home": "Napoli",
+     "away": "Fiorentina",
+     "league": "Coppa Italia",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": [
+      1.76,
+      3.7,
+      4.3
+     ],
+     "streck": [
+      73,
+      16,
+      11
+     ]
+    },
+    {
+     "n": 4,
+     "home": "Mirandes",
+     "away": "Deportivo A Coruña",
+     "league": "Copa del Rey",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      23,
+      34,
+      43
+     ]
+    },
+    {
+     "n": 5,
+     "home": "Roma",
+     "away": "Real Madrid",
+     "league": "Women´s Champions League",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      12,
+      17,
+      71
+     ]
+    },
+    {
+     "n": 6,
+     "home": "Paris Saint-Germain",
+     "away": "Juventus",
+     "league": "Women´s Champions League",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      76,
+      17,
+      7
+     ]
+    },
+    {
+     "n": 7,
+     "home": "Bayern München",
+     "away": "Barcelona",
+     "league": "Women´s Champions League",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      30,
+      28,
+      42
+     ]
+    },
+    {
+     "n": 8,
+     "home": "Inter",
+     "away": "Arsenal WFC",
+     "league": "Women´s Champions League",
+     "kickoff": "2026-12-16T21:00:00+01:00",
+     "odds": null,
+     "streck": [
+      39,
+      25,
+      36
+     ]
+    },
+    {
+     "n": 9,
+     "home": "Atalanta",
+     "away": "Mjällby",
+     "league": "Conference League",
+     "kickoff": "2026-12-17T21:00:00+01:00",
+     "odds": [
+      1.19,
+      7,
+      14
+     ],
+     "streck": [
+      90,
+      7,
+      3
+     ]
+    },
+    {
+     "n": 10,
+     "home": "Panathinaikos",
+     "away": "Brighton",
+     "league": "Conference League",
+     "kickoff": "2026-12-17T21:00:00+01:00",
+     "odds": [
+      4.25,
+      3.5,
+      1.84
+     ],
+     "streck": [
+      25,
+      31,
+      44
+     ]
+    },
+    {
+     "n": 11,
+     "home": "Midtjylland",
+     "away": "Hajduk Split",
+     "league": "Conference League",
+     "kickoff": "2026-12-17T21:00:00+01:00",
+     "odds": [
+      1.62,
+      4,
+      5.1
+     ],
+     "streck": [
+      77,
+      15,
+      8
+     ]
+    },
+    {
+     "n": 12,
+     "home": "Crvena Zvezda",
+     "away": "Trabzonspor",
+     "league": "Conference League",
+     "kickoff": "2026-12-17T21:00:00+01:00",
+     "odds": [
+      2.25,
+      3.5,
+      3
+     ],
+     "streck": [
+      30,
+      32,
+      38
+     ]
+    },
+    {
+     "n": 13,
+     "home": "Fleetwood",
+     "away": "Everton",
+     "league": "EFL Cup",
+     "kickoff": "2026-12-17T21:00:00+01:00",
+     "odds": [
+      11.5,
+      6.25,
+      1.28
+     ],
+     "streck": [
+      10,
+      20,
+      70
+     ]
+    }
+   ]
+  }
+ ]
 }
