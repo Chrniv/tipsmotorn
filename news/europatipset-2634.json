@@ -1,0 +1,440 @@
+{
+ "game": "Europatipset",
+ "draw": 2634,
+ "round": "Europatipset v 51, stänger 2026-12-16 20:29",
+ "author": "Claude (schemalagd)",
+ "updatedAt": 1797325042116,
+ "checkedAt": {
+  "d": "2026-12-15T09:57:22+01:00"
+ },
+ "matches": [
+  {
+   "n": 1,
+   "home": "Liverpool",
+   "away": "Bournemouth",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Van Dijk (knä) är tveksam och bedöms dag för dag. Gravenberch, Bradley, Ekitike och Leoni är borta. Mac Allister och Barcola är tillbaka efter avstängning. Stor rotation väntas, med Tottenham i ligan på lördag.",
+    "Bortalag: Araujo (lår), Tóth (baksida lår) och Juanlu Sánchez (fotled) är borta. Rose har roterat mycket på sistone.",
+    "Form/tabell: Liverpool har tre raka utan vinst och två mål på fyra matcher (0-0 mot Leeds senast). Bournemouth har fyra raka utan vinst och förlorade med 4-1 mot Arsenal."
+   ],
+   "lineup": "",
+   "take": "Ettan är kraftigt överstreckad (68 mot 53 enligt oddsen) och tvåan understreckad (12 mot 24). Väntad rotation och målfattig form hos Liverpool gör Bournemouth och krysset till bra garderingar.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "The False 9, 15 dec",
+     "url": "https://thefalse9.com/2026/12/liverpool-vs-bournemouth-lineups-team-news-barcola-mac-allister-16-december.html"
+    },
+    {
+     "title": "Empire of the Kop, 15 dec",
+     "url": "https://www.empireofthekop.com/2026/12/15/gerrard-iraola-carabao-cup-selection-plea/"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "home": "Crystal Palace",
+   "away": "Sunderland",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Riad (knä) är borta och Sarr (ljumske) väntas saknas. Mitchell (knä) är tveksam, liksom Mingueza som skadades mot Manchester United. Mateta kan vilas.",
+    "Bortalag: Isidor och Talbi (baksida lår) är mycket tveksamma efter söndagens match och väntar på besked. Xhaka, Le Fée, Ballard, Mundle och Browne är borta. Sadiki (vad) och Alderete (sjuk) är tveksamma. Meunier är tillbaka från avstängning, och Brobbey och Diarra från skada.",
+    "Form/tabell: Palace slog Manchester United med 2-1 men är sist i ligan med 11 p. Sunderland spelade 2-2 mot Nottingham och är 17:e med 13 p. Lagen möts igen i ligan på söndag."
+   ],
+   "lineup": "",
+   "take": "Sunderland har den tyngre skadelistan. Ettan är något överstreckad (50 mot 45) och tvåan understreckad (20 mot 28), så en gardering med Sunderland har visst värde.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sunderland Echo, 14 dec",
+     "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-news-crystal-palace-carabao-cup-9504557"
+    },
+    {
+     "title": "The False 9, 15 dec",
+     "url": "https://thefalse9.com/2026/12/crystal-palace-vs-sunderland-lineups-team-news-isidor-talbi-16-december.html"
+    },
+    {
+     "title": "Football Whispers, dec",
+     "url": "https://footballwhispers.com/blog/crystal-palace-vs-sunderland-prediction-16-12-2026/"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "home": "Napoli",
+   "away": "Fiorentina",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: De Bruyne (fotled) uppges missa matchen. Meret, Buongiorno och Vergara är borta, och Beukema (baksida lår) och Neres är osäkra eller borta. Allegri väntas rotera, och enligt Viola News kan han få sparken vid förlust.",
+    "Bortalag: Parisi och Pongračić är borta. Pedro Gonçalves, Njie och Valdepeñas är tveksamma. Vanoli väntas också rotera, med Christensen i mål i stället för De Gea.",
+    "Form/tabell: Napoli spelade 1-1 mot Milan och ligger utanför Europaplatserna i Serie A. Fiorentina förlorade mot Parma senast."
+   ],
+   "lineup": "",
+   "take": "Napoli har flera tunga avbräck men kallar cupen ett stort mål. Ettan är kraftigt överstreckad (71 mot 54) och tvåan klart understreckad (8 mot 21), så matchen är värd att gardera.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "TuttoNapoli, dec",
+     "url": "https://www.tuttonapoli.net/zoom/napoli-fiorentina-probabili-formazioni-allegri-prepara-turnover-de-bruyne-da-forfait-664750"
+    },
+    {
+     "title": "Sport in TV Oggi, 15 dec",
+     "url": "https://www.sportintvoggi.it/calcio/napoli-fiorentina-dove-vederla-tv-streaming-orario-probabili-formazioni/15/12/2026/"
+    },
+    {
+     "title": "Viola News, 14 dec",
+     "url": "https://www.violanews.com/altre-news/coppa-italia-allegri-in-emergenza-ma-avvisa-vanoli-per-noi-grande-obiettivo/"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "home": "Mirandes",
+   "away": "Deportivo A Coruña",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Anfallaren Uzkudun skadades i senaste ligamatchen och kan vara enda frånvarande.",
+    "Bortalag: Noé Carrillo (vad) är borta, Bright Ede (baksida lår) tränar bara delvis och Nsongo har en känning. Truppen tränade i två grupper inför cupen, så rotation är trolig.",
+    "Form/tabell: Mirandés är 7:a i sin grupp i tredjedivisionen och slog ut Leganés i förra cupomgången. Deportivo är i La Liga och spelade 1-1 mot Athletic i söndags."
+   ],
+   "lineup": "",
+   "take": "Tvåan är rätt streckad (48 mot 48). Krysset är något överstreckat (32 mot 26) och Mirandés understreckat (20 mot 26), vilket ger ettan visst värde om Deportivo roterar.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FútbolFantasy, 14 dec",
+     "url": "https://futbolfantasy.com/copa-del-rey/noticias/157464-el-depor-prepara-la-copa-en-dos-grupos-y-bright-ede-sigue-a-medias"
+    },
+    {
+     "title": "MightyTips, 14 dec",
+     "url": "https://www.mightytips.com/football-predictions/mirandes-vs-deportivo-a-coruna-prediction-16-12-2026/"
+    },
+    {
+     "title": "MinutoNoventa, 11 dec",
+     "url": "https://minutonoventa.com/manuel-pablo-fabril-anduva-mirandes-pistas-depor-copa/"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "home": "Roma",
+   "away": "Real Madrid",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Greggi, Babajide och Thøgersen uppges vara skadade.",
+    "Bortalag: Senss är tveksam, medan Holmgaard och Beerensteyn saknas.",
+    "Form/tabell: Roma är 9:a med 7 p och säkrar topp 12 med ett kryss, men förlorade med 4-0 mot Inter i lördags. Real är 6:a med 9 p, har fyra raka segrar och behöver vinna för att kunna nå topp 4."
+   ],
+   "lineup": "",
+   "take": "Real är i bättre form och har mer att vinna. Kupongen saknar odds, men externa odds (cirka 8,00–4,75–1,36) ger ungefär 12/20/69, så strecken ligger rätt.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "The Real Champs, 15 dec",
+     "url": "https://therealchamps.com/roma-vs-real-madrid-womens-champions-league-preview-predictions-team-news-and-tv-info"
+    },
+    {
+     "title": "MightyTips, 14 dec",
+     "url": "https://www.mightytips.com/football-predictions/as-roma-vs-real-madrid-prediction-16-12-2026/"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "home": "Paris Saint-Germain",
+   "away": "Juventus",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Lagkaptenen Karchaoui och Ebayilin är skadade. Matchen spelas på Parc des Princes.",
+    "Bortalag: Capeta och Copelli saknas. Beccari är på väg tillbaka.",
+    "Form/tabell: PSG är 11:a med 5 p och bara en poäng före Inter på 14:e plats, så laget behöver poäng för att säkra playoff. Juventus är 7:a med 9 p, har fyra raka segrar och kan ännu nå topp 4."
+   ],
+   "lineup": "",
+   "take": "Båda har mycket att spela för. Kupongen saknar odds, men externa odds (cirka 1,61–4,33–4,75) ger ungefär 58/22/20. Ettan är därmed kraftigt överstreckad (79), och både X och 2 har värde.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "MightyTips, 14 dec",
+     "url": "https://www.mightytips.com/football-predictions/paris-saint-germain-w-vs-juventus-w-prediction-16-12-2026/"
+    },
+    {
+     "title": "FC Bayern (tabell), 14 dec",
+     "url": "https://fcbayern.com/frauen/en/news/2026/12/what-are-fc-bayern-women-possible-qualification-outcomes-against-barcelona"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "home": "Bayern München",
+   "away": "Barcelona",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Damnjanović (muskelbesvär) och Amani (sjuk) är tveksamma. Gilles tränar igen, och Oberdorf är tillbaka med korta inhopp.",
+    "Bortalag: Vicky López (lår) är borta. Guijarro är osäker efter en fotledssmäll och spelade inte mot Valencia. Bonmatí och Pina började på bänken i lördags.",
+    "Form/tabell: Bayern är 3:a med 11 p och klart för kvartsfinal vid vinst. Barcelona leder med 13 p och är redan klart för kvartsfinal. Bayern har vunnit alla sina tolv ligamatcher."
+   ],
+   "lineup": "",
+   "take": "Bayern har mer att spela för. Externa odds (cirka 4,60–4,40–1,55) ger ändå ungefär 20/21/59, så Barcelona är understreckat (48) medan 1 och X är något överstreckade.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FC Bayern, 14 dec",
+     "url": "https://fcbayern.com/frauen/en/news/2026/12/what-are-fc-bayern-women-possible-qualification-outcomes-against-barcelona"
+    },
+    {
+     "title": "Tipsterio, 13 dec",
+     "url": "https://tipsterio.de/sportwetten-tipps/fc-bayern-muenchen-frauen-vs-fc-barcelona-frauen-wett-tipp-prognose-16-12-2026"
+    },
+    {
+     "title": "Crónica Global, 9 dec",
+     "url": "https://cronicaglobal.elespanol.com/culemania/secciones/20261209/barca-femenino-bayern-munich-champions-league-enfermeria/1003742819147_0.html"
+    },
+    {
+     "title": "Bulinews, dec",
+     "url": "https://bulinews.com/uefa-women-champions-league-preview-bayern-frauen-barcelona-femeni-1?bn_feed_preview=1797296520.6449ee97719d59fccfab95b9551baa82c0aafd09be0694f296587ae35c232e4d"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "home": "Inter",
+   "away": "Arsenal WFC",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Vilhjálmsdóttir är avstängd efter rött kort mot Real Madrid. Garcia och Le Bihan är tillgängliga igen.",
+    "Bortalag: Caldentey, Cerci, Blackstenius, Agyemang och Reid är borta. Kelly och Batlle är tillbaka från skada. Clarke-Reed är tillförordnad tränare sedan Slegers fått sparken.",
+    "Form/tabell: Inter är 14:e med 4 p och måste i praktiken vinna. Laget har tre raka förluster i turneringen men slog Roma med 4-0 i ligan. Arsenal är 8:a med 8 p och slog Everton med 4-1."
+   ],
+   "lineup": "",
+   "take": "Inter måste anfalla men har haft det svårt mot topplagen. Marknaden har Arsenal som klar favorit (X2 cirka 1,16), så Inter-ettan ser kraftigt överstreckad ut (35) och Arsenal understreckat (39).",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, dec",
+     "url": "https://www.sportsmole.co.uk/football/inter-milano-w/women-champions-league/preview/inter-milan-vs-arsenal-prediction-team-news-lineups_611189.html"
+    },
+    {
+     "title": "Pain in the Arsenal, 15 dec",
+     "url": "https://paininthearsenal.com/inter-milan-vs-arsenal-womens-champions-league-preview-predictions-team-news-and-tv-info"
+    },
+    {
+     "title": "Scores24, dec",
+     "url": "https://scores24.live/en/soccer/m-16-12-2026-inter-w-arsenal-w--prediction"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "home": "Atalanta",
+   "away": "Mjällby",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Målvakten Carnesecchi (menisk) är borta. Kessié klev av mot Genoa med känning i låret och undersöks, men det verkar inte allvarligt. Hien, Raspadori och Gaetano är osäkra.",
+    "Bortalag: Bergström är tillbaka efter lårproblem och hoppade in mot Pafos. Det är Brännströms sista match som tränare.",
+    "Form/tabell: Atalanta är i topp 8 med 10 p och behöver troligen vinna för att stanna där. Laget slog Genoa med 3-0 i måndags. Mjällby är 20:e med 7 p efter två raka 1-0-förluster, och ett kryss bör räcka för topp 24."
+   ],
+   "lineup": "",
+   "take": "Atalanta har både form och motivation, så en stor vilorotation är mindre trolig. Ettan är överstreckad (92 mot 81) men svår att gå emot. Krysset (5 mot 13) är mest en chansning.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Pianeta Atalanta, 14 dec",
+     "url": "https://www.pianetatalanta.it/news/kessie-infortunio-atalanta-genoa-parole-sarri-5232"
+    },
+    {
+     "title": "Agimeg, dec",
+     "url": "https://www.agimeg.it/atalanta-mjallby-conference-league-2026-pronostico/"
+    },
+    {
+     "title": "Fotbollskanalen, 10 dec",
+     "url": "https://www.fotbollskanalen.se/artiklar/conference-league/mjallby-avancemang-kan-bli-tufft"
+    },
+    {
+     "title": "TVmatchen, 14 dec",
+     "url": "https://www.tvmatchen.nu/betting/speltips/atalanta-mjallby-17-12-conference-league/"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "home": "Panathinaikos",
+   "away": "Brighton",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Van Drongelen (lår) är borta till januari. Ounahi, Ingason, Pantelidis och Andino är också listade som skadade.",
+    "Bortalag: Dunk, Mitoma, Ferguson, Yalcouyé, Yohanna och Tzimas är listade som skadade. O'Riley (fotled) är osäker.",
+    "Form/tabell: Panathinaikos är 11:a med 9 p och kan ännu nå topp 8. Laget slog PAOK borta med 2-1 i söndags. Brighton är 5:a med 11 p och slog Everton med 2-1."
+   ],
+   "lineup": "",
+   "take": "Båda har långa skadelistor och något att spela för. Kupongen saknar odds, så strecken (20/30/50) kan inte jämföras, men Panathinaikos hemma i fin form gör en Brighton-spik riskabel.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "FotMob, dec",
+     "url": "https://www.fotmob.com/matches/panathinaikos-vs-brighton-hove-albion/3fy29q"
+    },
+    {
+     "title": "Thitanews, 7 dec",
+     "url": "https://www.thitanews.gr/paok-panathinaikos-megali-apousia-gia-tous-prasinous-stin-touba/"
+    },
+    {
+     "title": "Sofascore, 13 dec",
+     "url": "https://www.sofascore.com/football/match/paok-panathinaikos-fc/Yobsbpb"
+    },
+    {
+     "title": "Football Italia (tabell), 10 dec",
+     "url": "https://football-italia.net/conference-league-table-atalanta-play-off-spot/"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "home": "Midtjylland",
+   "away": "Hajduk Split",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Inga färska skadebesked hittades.",
+    "Bortalag: Yttrarna Šotiček (svår knäskada) och Bamba (axel) skadades mot Rijeka och är borta, vilket klubben bekräftade på måndagskvällen. Hadžikadunić blev utvisad mot Nordsjælland och bör vara avstängd.",
+    "Form/tabell: Midtjylland är 21:a med 7 p och har vunnit fyra av de fem senaste. Hajduk är 22:a med 6 p, har tre raka Europaförluster och föll med 2-0 hemma mot Rijeka. Tränaren García säger att laget måste gå för vinst."
+   ],
+   "lineup": "",
+   "take": "Hajduks avbräck stärker Midtjylland något. Ettan är ändå kraftigt överstreckad (78 mot 58), medan X (13 mot 24) och 2 (9 mot 18) är understreckade.",
+   "suggest": [
+    1,
+    0,
+    -1
+   ],
+   "sources": [
+    {
+     "title": "tportal, 14 dec",
+     "url": "https://www.tportal.hr/sport/clanak/hajduk-potvrdio-tezinu-ozljeda-soticeka-i-bambe-garcia-u-problemima-20261214"
+    },
+    {
+     "title": "Indkast, 12 dec",
+     "url": "https://indkast.dk/efter-tre-europaeiske-nederlag-hajduk-traener-stiller-krav-foer-fc-midtjylland/"
+    },
+    {
+     "title": "Svijet klađenja, 11 dec",
+     "url": "https://www.svijetkladjenja.com/vijesti/midtjylland-hajduk-uzivo-gdje-gledati-prijenos-arena-sport-cetvrtak-2100/"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "home": "Crvena Zvezda",
+   "away": "Trabzonspor",
+   "impact": "high",
+   "notes": [
+    "Hemmalag: Elšnik och Dieng är tillbaka i träning efter lårskador. Ristić (muskelskada) väntades i slutet av november vara borta 3–4 veckor och är osäker.",
+    "Bortalag: Salah (lår) väntas enligt turkiska uppgifter på tisdagen missa matchen och fortsätta behandlingen i England. Fabinho (vad) skadades mot Fenerbahçe och uppges vara borta resten av året.",
+    "Form/tabell: Zvezda är 16:e med 8 p och redan klart för slutspel, men topp 8 är osannolikt. Trabzonspor är 3:a med 12 p och förlorade med 3-1 mot Fenerbahçe i söndags efter fem raka segrar."
+   ],
+   "lineup": "",
+   "take": "Salah (14 mål, 8 assist) och Fabinho är tunga avbräck, och Salah-beskedet är troligen inte helt inräknat i oddsen. Ettan är dessutom understreckad (33 mot 40) och tvåan överstreckad (39 mot 33), så Zvezda är spelvärt.",
+   "suggest": [
+    3,
+    0,
+    -3
+   ],
+   "sources": [
+    {
+     "title": "Haberlisin, 15 dec",
+     "url": "https://www.haberlisin.com/salah-iki-macta-yok"
+    },
+    {
+     "title": "Fotospor, 13 dec",
+     "url": "https://www.fotospor.com.tr/trabzonspor/sadece-salah-degil-fabinho-da-gitti-719117"
+    },
+    {
+     "title": "Kurir, 13 dec",
+     "url": "https://www.kurir.rs/sport/fudbal/10191020/trabzon-porazen-pred-zvezdu"
+    },
+    {
+     "title": "Hotsport, 8 dec",
+     "url": "https://hotsport.rs/2026/12/08/dvostruke-dobre-vesti-za-rijeru-crvena-zvezda-dobila-velika-pojacanja-pred-evropski-izazov/"
+    },
+    {
+     "title": "Sportklub, 10 dec",
+     "url": "https://sportklub.rs/fudbal/europa-conference-league/zvezda-nokaut-faza-lige-konferencije-evropsko-prolece/"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "home": "Fleetwood",
+   "away": "Everton",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Johnson är borta till slutet av januari och Thompson-Summers är på väg tillbaka efter operation. Helm och Andrew var osäkra före helgen. I övrigt är skadeläget klart bättre än i höstas.",
+    "Bortalag: Nørgaard (hälsena) är enda kända skadefrånvaro och missar större delen av säsongen. Tarkowski är tillbaka från avstängning.",
+    "Form/tabell: Fleetwood har två raka ligasegrar utan insläppt mål. Everton är 13:e i Premier League, har fem raka matcher utan vinst och förlorade med 2-1 mot Brighton. Nottingham väntar på söndag."
+   ],
+   "lineup": "",
+   "take": "Everton är nära fulltaligt men ur form. Strecken (8/16/76) följer oddsen nästan exakt, så det finns inget tydligt värde åt något håll.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "The Sports Bank, 14 dec",
+     "url": "https://www.thesportsbank.net/football/everton/norgaard-tarkowski/"
+    },
+    {
+     "title": "The False 9, 14 dec",
+     "url": "https://thefalse9.com/2026/12/everton-news-today-14-december-2026.html"
+    },
+    {
+     "title": "Fleetwood Town, 14 dec",
+     "url": "https://www.fleetwoodtownfc.com/match-pack-everton-h/"
+    },
+    {
+     "title": "Fleetwood Town, 10 dec",
+     "url": "https://www.fleetwoodtownfc.com/ftfcotter614c3ead186f9bfafb31bfb96145b2f0a490993d8ddcf094e00712e9c6ee61a2/"
+    }
+   ]
+  }
+ ]
+}
