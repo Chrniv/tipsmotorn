@@ -3,9 +3,9 @@
  "draw": 2637,
  "round": "Europatipset v 53, stänger 2026-12-29 20:29",
  "author": "Claude (schemalagd)",
- "updatedAt": 1798571537500,
+ "updatedAt": 1798571576793,
  "checkedAt": {
-  "l": "2026-12-29T19:12:17+00:00"
+  "l": "2026-12-29T19:12:56+00:00"
  },
  "matches": [
   {
@@ -36,23 +36,27 @@
    "n": 2,
    "home": "Tottenham",
    "away": "Brighton",
-   "impact": "low",
+   "impact": "medium",
    "notes": [
     "Hemmalag: Simons, Odobert, Savio, Adarabioyo, Dubravka och Mudryk borta; Marmoush osäker, Maddison kan börja på bänken.",
     "Bortalag: Dunk, Ferguson, Mitoma, Yalcouye och Yohanna borta; Tzimas osäker.",
     "Form/tabell: Spurs 11:a (23 p), Brighton 3:a (33 p) med tre raka segrar."
    ],
-   "lineup": "Startelvor ej släppta vid kontrollen.",
-   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Strecket ligger i linje med oddsen.",
+   "lineup": "Spurs: Kinský; Porro, Van Hecke, Van de Ven, Robertson; Gallagher, Fernandes; Gray, Bergvall, Tel; Marmoush. Sex ändringar – Maddison och Solanke på bänken. Brightons elva ej kontrollerad.",
+   "take": "Kraftig rotation hos Spurs med Maddison och Solanke på bänken, troligen inte fullt prisat. Strecket ligger i linje med oddsen; liten flytt bort från 1.",
    "suggest": [
-    0,
-    0,
-    0
+    -2,
+    1,
+    1
    ],
    "sources": [
     {
      "title": "Sports Mole, 2026-12-29",
      "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+    },
+    {
+     "title": "SportsJOE, 2026-12-29",
+     "url": "https://www.sportsjoe.ie/football/omar-marmoush-brighton-368352"
     }
    ]
   },
@@ -66,8 +70,8 @@
     "Bortalag: Ampadu tillbaka efter avstängning; Stach och Gudmundsson osäkra, Aaronson och Joseph långtidsskadade.",
     "Form/tabell: Leeds två poäng före Hull."
    ],
-   "lineup": "Startelvor ej släppta vid kontrollen.",
-   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Streck 38% på 2 mot oddsens 53% – understreckat.",
+   "lineup": "Hull: Tzolakis; McNair, Ajayi, Egan, Giles; Crooks, Gelhardt, Slater, Belloumi; Ansah, Thomas. Leeds: Trafford; Rodon, Elvedi, Muharemović, Bogle, Justin; Ampadu, Tanaka; Longstaff, Okafor; Calvert-Lewin (Stach, Gudmundsson på bänken).",
+   "take": "Elvorna som väntat – Giles spelar för Hull, Ampadu tillbaka för Leeds. Inga överraskningar. Streck 38% på 2 mot oddsens 53% – understreckat.",
    "suggest": [
     0,
     0,
@@ -77,6 +81,14 @@
     {
      "title": "Sports Mole, 2026-12-28",
      "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html"
+    },
+    {
+     "title": "dave.sport, 2026-12-29",
+     "url": "https://dave.sport/news/hull-vs-leeds-confirmed-line-ups/"
+    },
+    {
+     "title": "LUFC News, 2026-12-29",
+     "url": "https://www.lufcnews.co.uk/leeds-confirmed-line-up-hull-city/"
     }
    ]
   },
