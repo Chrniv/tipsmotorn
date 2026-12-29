@@ -1,0 +1,275 @@
+{
+ "game": "Europatipset",
+ "draw": 2637,
+ "round": "Europatipset v 53, stänger 2026-12-29 20:29",
+ "author": "Claude (schemalagd)",
+ "updatedAt": 1798571537500,
+ "checkedAt": {
+  "l": "2026-12-29T19:12:17+00:00"
+ },
+ "matches": [
+  {
+   "n": 1,
+   "home": "Everton",
+   "away": "Manchester City",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Grealish får inte spela mot moderklubben, Norgaard skadad till våren; Garner tillbaka från avstängning.",
+    "Bortalag: Bara Kovacic skadad. Donnarumma kan petas efter fyra mål-misstag, Rulli tippas i mål.",
+    "Form/tabell: Everton utan seger i sju ligamatcher; City obesegrat i sex."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Streck 78% på 2 mot oddsens 60% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 2026-12-29",
+     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "home": "Tottenham",
+   "away": "Brighton",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Simons, Odobert, Savio, Adarabioyo, Dubravka och Mudryk borta; Marmoush osäker, Maddison kan börja på bänken.",
+    "Bortalag: Dunk, Ferguson, Mitoma, Yalcouye och Yohanna borta; Tzimas osäker.",
+    "Form/tabell: Spurs 11:a (23 p), Brighton 3:a (33 p) med tre raka segrar."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Strecket ligger i linje med oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 2026-12-29",
+     "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "home": "Hull",
+   "away": "Leeds",
+   "impact": "medium",
+   "notes": [
+    "Hemmalag: Stort skadeläge – Coyle, Targett, Stroud, Morita, McBurnie, Matazo, Iroegbunam borta, Gourna-Douath avstängd, Giles och Mendy osäkra.",
+    "Bortalag: Ampadu tillbaka efter avstängning; Stach och Gudmundsson osäkra, Aaronson och Joseph långtidsskadade.",
+    "Form/tabell: Leeds två poäng före Hull."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Streck 38% på 2 mot oddsens 53% – understreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 2026-12-28",
+     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 29% på X mot oddsens 24% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 5,
+   "home": "Fulham",
+   "away": "Arsenal",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 82% på 2 mot oddsens 65% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 6,
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 78% på 2 mot oddsens 62% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 7,
+   "home": "Newcastle",
+   "away": "Nottingham",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 66% på 1 mot oddsens 45% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 8,
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 70% på 1 mot oddsens 62% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 9,
+   "home": "Coventry",
+   "away": "Brentford",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 62% på 2 mot oddsens 55% – överstreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 10,
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "impact": "none",
+   "notes": [
+    "Spelas 30 dec – nyheter ej kontrollerade i detta pass (kort tid före spelstopp)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Ingen ny info. Streck 39% på 2 mot oddsens 47% – understreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": []
+  },
+  {
+   "n": 11,
+   "home": "Derby",
+   "away": "Sheffield U",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Forsyth, Taylor, Ozoh, Murkin, Clarke och Langås skadade.",
+    "Bortalag: Seriki, Burrows, Doherty, One och Chong skadade.",
+    "Form/tabell: Derby 21:a men obesegrat i sex; Sheffield U 9:a, utan seger i fyra bortamatcher."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Strecket ligger i linje med oddsen.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "Sports Mole, 2026-12-29",
+     "url": "https://www.sportsmole.co.uk/football/derby-county/preview/derby-vs-sheff-utd-prediction-team-news-lineups_611887.html"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "home": "Southampton",
+   "away": "West Ham",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Bree, Downes, Akachukwu och Welington borta.",
+    "Bortalag: Bowen, Areola, Álvarez, Walker-Peters m.fl. borta.",
+    "Form/tabell: Båda på 35 poäng (7:a och 8:a); Southampton vann senaste ligamötet 3–2."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Streck 32% på 2 mot oddsens 38% – understreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, 2026-12-29",
+     "url": "https://starting11.com/fixtures/southampton-vs-west-ham-20261229"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "home": "Swansea",
+   "away": "Queens Park Rangers",
+   "impact": "low",
+   "notes": [
+    "Hemmalag: Burgess, Idah, Yeo, Parente, Fulton, Stamenić och Franco borta.",
+    "Bortalag: Mbengue, Cirkin, Dunne, Lloyd, Clarke-Salter och Poku borta.",
+    "Form/tabell: QPR vann senaste mötet 5–0 (okt)."
+   ],
+   "lineup": "Startelvor ej släppta vid kontrollen.",
+   "take": "Inga bekräftade startelvor ännu, skadeläget är känt sedan dagar och prisat. Streck 19% på 2 mot oddsens 30% – understreckat.",
+   "suggest": [
+    0,
+    0,
+    0
+   ],
+   "sources": [
+    {
+     "title": "starting11, 2026-12-29",
+     "url": "https://starting11.com/fixtures/swansea-vs-qpr"
+    }
+   ]
+  }
+ ]
+}
