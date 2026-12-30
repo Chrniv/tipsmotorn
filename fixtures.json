@@ -1,236 +1,6 @@
 {
  "rounds": [
   {
-   "id": "europatipset-2637",
-   "game": "Europatipset",
-   "draw": 2637,
-   "name": "Europatipset v 53, stänger 2026-12-29 20:29",
-   "close": "2026-12-29T20:29:00+01:00",
-   "matches": [
-    {
-     "n": 1,
-     "home": "Everton",
-     "away": "Manchester City",
-     "league": "Premier League",
-     "kickoff": "2026-12-29T21:15:00+01:00",
-     "odds": [
-      5.4,
-      4.5,
-      1.63
-     ],
-     "streck": [
-      7,
-      15,
-      78
-     ]
-    },
-    {
-     "n": 2,
-     "home": "Tottenham",
-     "away": "Brighton",
-     "league": "Premier League",
-     "kickoff": "2026-12-29T20:30:00+01:00",
-     "odds": [
-      2.95,
-      3.5,
-      2.5
-     ],
-     "streck": [
-      31,
-      29,
-      40
-     ]
-    },
-    {
-     "n": 3,
-     "home": "Hull",
-     "away": "Leeds",
-     "league": "Premier League",
-     "kickoff": "2026-12-29T20:30:00+01:00",
-     "odds": [
-      4.7,
-      3.7,
-      1.86
-     ],
-     "streck": [
-      31,
-      31,
-      38
-     ]
-    },
-    {
-     "n": 4,
-     "home": "Aston Villa",
-     "away": "Liverpool",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T21:15:00+01:00",
-     "odds": [
-      2.63,
-      4,
-      2.55
-     ],
-     "streck": [
-      35,
-      29,
-      36
-     ]
-    },
-    {
-     "n": 5,
-     "home": "Fulham",
-     "away": "Arsenal",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T20:30:00+01:00",
-     "odds": [
-      7,
-      4.7,
-      1.5
-     ],
-     "streck": [
-      5,
-      13,
-      82
-     ]
-    },
-    {
-     "n": 6,
-     "home": "Ipswich",
-     "away": "Chelsea",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T21:15:00+01:00",
-     "odds": [
-      5.8,
-      4.7,
-      1.57
-     ],
-     "streck": [
-      7,
-      15,
-      78
-     ]
-    },
-    {
-     "n": 7,
-     "home": "Newcastle",
-     "away": "Nottingham",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T20:30:00+01:00",
-     "odds": [
-      2.17,
-      3.65,
-      3.5
-     ],
-     "streck": [
-      66,
-      22,
-      12
-     ]
-    },
-    {
-     "n": 8,
-     "home": "Manchester United",
-     "away": "Sunderland",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T20:30:00+01:00",
-     "odds": [
-      1.58,
-      4.6,
-      5.75
-     ],
-     "streck": [
-      70,
-      19,
-      11
-     ]
-    },
-    {
-     "n": 9,
-     "home": "Coventry",
-     "away": "Brentford",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T20:30:00+01:00",
-     "odds": [
-      4.5,
-      4.3,
-      1.77
-     ],
-     "streck": [
-      16,
-      22,
-      62
-     ]
-    },
-    {
-     "n": 10,
-     "home": "Crystal Palace",
-     "away": "Bournemouth",
-     "league": "Premier League",
-     "kickoff": "2026-12-30T20:30:00+01:00",
-     "odds": [
-      3.55,
-      3.9,
-      2.08
-     ],
-     "streck": [
-      34,
-      27,
-      39
-     ]
-    },
-    {
-     "n": 11,
-     "home": "Derby",
-     "away": "Sheffield U",
-     "league": "Championship",
-     "kickoff": "2026-12-29T20:45:00+01:00",
-     "odds": [
-      3.45,
-      3.45,
-      2.23
-     ],
-     "streck": [
-      24,
-      29,
-      47
-     ]
-    },
-    {
-     "n": 12,
-     "home": "Southampton",
-     "away": "West Ham",
-     "league": "Championship",
-     "kickoff": "2026-12-29T21:15:00+01:00",
-     "odds": [
-      2.7,
-      3.75,
-      2.55
-     ],
-     "streck": [
-      39,
-      29,
-      32
-     ]
-    },
-    {
-     "n": 13,
-     "home": "Swansea",
-     "away": "Queens Park Rangers",
-     "league": "Championship",
-     "kickoff": "2026-12-29T20:45:00+01:00",
-     "odds": [
-      2.23,
-      3.6,
-      3.25
-     ],
-     "streck": [
-      53,
-      28,
-      19
-     ]
-    }
-   ]
-  },
-  {
    "id": "stryktipset-4986",
    "game": "Stryktipset",
    "draw": 4986,
@@ -249,9 +19,9 @@
       3.15
      ],
      "streck": [
-      50,
-      23,
-      27
+      43,
+      25,
+      32
      ]
     },
     {
@@ -266,9 +36,9 @@
       16
      ],
      "streck": [
-      51,
-      25,
-      24
+      69,
+      16,
+      15
      ]
     },
     {
@@ -278,14 +48,14 @@
      "league": "Premier League",
      "kickoff": "2027-01-02T16:00:00+01:00",
      "odds": [
-      1.64,
+      1.63,
       4.3,
-      5.3
+      5.4
      ],
      "streck": [
-      46,
+      53,
       25,
-      29
+      22
      ]
     },
     {
@@ -295,14 +65,14 @@
      "league": "Premier League",
      "kickoff": "2027-01-02T16:00:00+01:00",
      "odds": [
-      1.28,
-      6.5,
-      10
+      1.25,
+      7,
+      11
      ],
      "streck": [
-      49,
-      24,
-      27
+      68,
+      16,
+      16
      ]
     },
     {
@@ -317,9 +87,9 @@
       4.35
      ],
      "streck": [
-      45,
-      28,
-      27
+      51,
+      27,
+      22
      ]
     },
     {
@@ -329,13 +99,13 @@
      "league": "Premier League",
      "kickoff": "2027-01-02T16:00:00+01:00",
      "odds": [
-      2.08,
-      3.35,
+      2.07,
+      3.4,
       3.9
      ],
      "streck": [
-      45,
-      25,
+      43,
+      27,
       30
      ]
     },
@@ -346,14 +116,14 @@
      "league": "League One",
      "kickoff": "2027-01-02T16:00:00+01:00",
      "odds": [
-      3,
-      3.7,
-      2.17
+      3.6,
+      3.65,
+      1.92
      ],
      "streck": [
-      42,
-      27,
-      31
+      36,
+      28,
+      36
      ]
     },
     {
@@ -368,9 +138,9 @@
       3.05
      ],
      "streck": [
-      46,
-      26,
-      28
+      54,
+      25,
+      21
      ]
     },
     {
@@ -381,13 +151,13 @@
      "kickoff": "2027-01-02T16:00:00+01:00",
      "odds": [
       1.24,
-      6.25,
+      6.1,
       11
      ],
      "streck": [
-      46,
-      25,
-      29
+      63,
+      19,
+      18
      ]
     },
     {
@@ -402,9 +172,9 @@
       2.5
      ],
      "streck": [
-      45,
-      26,
-      29
+      43,
+      27,
+      30
      ]
     },
     {
@@ -419,9 +189,9 @@
       2.9
      ],
      "streck": [
-      45,
-      26,
-      29
+      47,
+      28,
+      25
      ]
     },
     {
@@ -432,13 +202,13 @@
      "kickoff": "2027-01-02T16:15:00+01:00",
      "odds": [
       2.65,
-      3.4,
-      2.75
+      3.45,
+      2.8
      ],
      "streck": [
-      44,
+      37,
       27,
-      29
+      36
      ]
     },
     {
@@ -453,9 +223,239 @@
       2.65
      ],
      "streck": [
-      43,
-      28,
-      29
+      35,
+      27,
+      38
+     ]
+    }
+   ]
+  },
+  {
+   "id": "europatipset-2638",
+   "game": "Europatipset",
+   "draw": 2638,
+   "name": "Europatipset v 53, stänger 2027-01-03 14:59",
+   "close": "2027-01-03T14:59:00+01:00",
+   "matches": [
+    {
+     "n": 1,
+     "home": "Manchester City",
+     "away": "Tottenham",
+     "league": "Premier League",
+     "kickoff": "2027-01-03T17:30:00+01:00",
+     "odds": [
+      1.63,
+      4.4,
+      5.2
+     ],
+     "streck": [
+      73,
+      17,
+      10
+     ]
+    },
+    {
+     "n": 2,
+     "home": "Chelsea",
+     "away": "Newcastle",
+     "league": "Premier League",
+     "kickoff": "2027-01-03T15:00:00+01:00",
+     "odds": [
+      1.87,
+      4,
+      4
+     ],
+     "streck": [
+      56,
+      27,
+      17
+     ]
+    },
+    {
+     "n": 3,
+     "home": "Bologna",
+     "away": "Juventus",
+     "league": "Serie A",
+     "kickoff": "2027-01-03T20:45:00+01:00",
+     "odds": [
+      4,
+      3.4,
+      2.05
+     ],
+     "streck": [
+      17,
+      31,
+      52
+     ]
+    },
+    {
+     "n": 4,
+     "home": "Parma",
+     "away": "Napoli",
+     "league": "Serie A",
+     "kickoff": "2027-01-03T18:00:00+01:00",
+     "odds": [
+      8.5,
+      5,
+      1.41
+     ],
+     "streck": [
+      12,
+      21,
+      67
+     ]
+    },
+    {
+     "n": 5,
+     "home": "Udinese",
+     "away": "Atalanta",
+     "league": "Serie A",
+     "kickoff": "2027-01-03T15:00:00+01:00",
+     "odds": [
+      3.3,
+      3.75,
+      2.16
+     ],
+     "streck": [
+      17,
+      31,
+      52
+     ]
+    },
+    {
+     "n": 6,
+     "home": "Como",
+     "away": "Lecce",
+     "league": "Serie A",
+     "kickoff": "2027-01-03T15:00:00+01:00",
+     "odds": [
+      1.28,
+      6.5,
+      10.5
+     ],
+     "streck": [
+      90,
+      6,
+      4
+     ]
+    },
+    {
+     "n": 7,
+     "home": "Racing Santander",
+     "away": "Athletic Bilbao",
+     "league": "La Liga",
+     "kickoff": "2027-01-03T18:30:00+01:00",
+     "odds": [
+      4.35,
+      4.1,
+      1.81
+     ],
+     "streck": [
+      18,
+      29,
+      53
+     ]
+    },
+    {
+     "n": 8,
+     "home": "Celta de Vigo",
+     "away": "Deportivo A Coruña",
+     "league": "La Liga",
+     "kickoff": "2027-01-03T21:00:00+01:00",
+     "odds": [
+      1.91,
+      3.7,
+      4.4
+     ],
+     "streck": [
+      50,
+      30,
+      20
+     ]
+    },
+    {
+     "n": 9,
+     "home": "Real Madrid",
+     "away": "Getafe",
+     "league": "La Liga",
+     "kickoff": "2027-01-03T16:15:00+01:00",
+     "odds": [
+      1.11,
+      11,
+      26
+     ],
+     "streck": [
+      85,
+      10,
+      5
+     ]
+    },
+    {
+     "n": 10,
+     "home": "Málaga",
+     "away": "Elche",
+     "league": "La Liga",
+     "kickoff": "2027-01-03T18:30:00+01:00",
+     "odds": [
+      2.6,
+      3.55,
+      2.8
+     ],
+     "streck": [
+      37,
+      30,
+      33
+     ]
+    },
+    {
+     "n": 11,
+     "home": "Le Mans",
+     "away": "Lyon",
+     "league": "Ligue 1",
+     "kickoff": "2027-01-03T15:00:00+01:00",
+     "odds": [
+      4.1,
+      3.75,
+      1.94
+     ],
+     "streck": [
+      11,
+      20,
+      69
+     ]
+    },
+    {
+     "n": 12,
+     "home": "Lens",
+     "away": "Paris Saint-Germain",
+     "league": "Ligue 1",
+     "kickoff": "2027-01-03T20:45:00+01:00",
+     "odds": [
+      5,
+      4.5,
+      1.67
+     ],
+     "streck": [
+      8,
+      14,
+      78
+     ]
+    },
+    {
+     "n": 13,
+     "home": "Lille",
+     "away": "Strasbourg",
+     "league": "Ligue 1",
+     "kickoff": "2027-01-03T17:15:00+01:00",
+     "odds": [
+      1.89,
+      3.8,
+      4.35
+     ],
+     "streck": [
+      63,
+      27,
+      10
      ]
     }
    ]
